@@ -1,0 +1,27 @@
+# Penble
+
+> Penble is a dating app for people who would rather meet than scroll. Send the smile someone gave you instead of a heart, book a seat at a dinner table near you, and see who likes you free. Verified people, real dates.
+
+## What it does
+
+- Tables: pick an evening and Penble seats four to six verified people near you at dinner, brunch, drinks or an activity.
+- Date games for two, right in the chat, and date ideas you both like.
+- Real Smile: when someone makes you smile, send that smile instead of a heart.
+- See who likes you, free: five open every day and none expire.
+- Photo verification, end-to-end encrypted one-to-one chats and a safety check-in before you meet.
+
+## Facts
+
+- Price: free to use, with optional plans
+- App languages: English
+- Adults only: 18 and over
+- App Store: https://apps.apple.com/app/id6835264388
+- Support: contactprautof@gmail.com
+- Privacy policy: https://penble-api.duckdns.org/legal/privacy
+
+## Free tools
+
+- [Date ideas picker](https://prautoforge.github.io/penble/date-ideas/): Filter by cost, place and mood, or let it choose. Good for first dates and the hundredth.
+- [Conversation starters](https://prautoforge.github.io/penble/conversation-starters/): Opening lines, playful questions and gentle ways to restart a chat that went quiet.
+- [This or That for two](https://prautoforge.github.io/penble/this-or-that/): Answer, send the link, and see where you match.
+- [First date safety note](https://prautoforge.github.io/penble/first-date-safety/): Who, where, when and a check-in time, ready to send to someone you trust.

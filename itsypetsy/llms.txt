@@ -1,0 +1,26 @@
+# itsyPetsy
+
+> itsyPetsy is an app to find and book pet care near you and keep your pets' health records. Find vets, groomers, walkers and sitters near you, book in the app, keep your pets' records, and join communities for your kind of pet.
+
+## What it does
+
+- Find and book vets, groomers, dog walkers, pet sitters, boarding, daycare and trainers near you, and read reviews from other owners.
+- Emergency Vet shows clinics around you with those open now at the top. Call or get directions with one tap.
+- A health record for each pet: vaccinations, due dates, weight, notes and photos, with appointment reminders.
+- Communities by animal and breed: ask other owners, run a poll, share photos.
+- Adoption and Lost & Found listings are free, and selling animals isn't allowed.
+
+## Facts
+
+- Price: free for pet owners
+- App languages: English, العربية, Kiswahili
+- Not in the stores yet
+- Support: contactprautof@gmail.com
+- Privacy policy: https://itsypetsy-api.duckdns.org/privacy
+
+## Free tools
+
+- [Can my pet eat this?](https://prautoforge.github.io/itsypetsy/can-my-pet-eat/): Search a food and see whether it is safe for dogs and cats, and why.
+- [Vaccination planner](https://prautoforge.github.io/itsypetsy/vaccine-planner/): Enter a birth date and get the usual core vaccination dates, with reminders for your calendar.
+- [Lost pet poster maker](https://prautoforge.github.io/itsypetsy/lost-pet-poster/): Add a photo and a phone number, then save or print the poster.
+- [Pet age calculator](https://prautoforge.github.io/itsypetsy/pet-age/): A better answer than times seven, by species and size.
