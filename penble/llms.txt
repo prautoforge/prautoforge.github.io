@@ -16,6 +16,7 @@
 - App languages: English
 - Adults only: 18 and over
 - App Store: https://apps.apple.com/app/id6835264388
+- YouTube: https://www.youtube.com/@penbledating
 - Support: contactprautof@gmail.com
 - Privacy policy: https://penble-api.duckdns.org/legal/privacy
 
