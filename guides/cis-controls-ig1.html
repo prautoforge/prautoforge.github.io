@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIS Controls Implementation Group 1: the 56 safeguards to start with | PrautoForge</title>
+  <meta name="description" content="What CIS Controls v8.1 Implementation Group 1 covers, why CIS calls it essential cyber hygiene, and the order a small team can work through it in.">
+  <meta name="theme-color" content="#0c0c0b">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CIS Controls Implementation Group 1: the 56 safeguards to start with">
+  <meta property="og:description" content="What CIS Controls v8.1 Implementation Group 1 covers, why CIS calls it essential cyber hygiene, and the order a small team can work through it in.">
+  <meta property="og:url" content="https://prautoforge.github.io/guides/cis-controls-ig1.html">
+  <meta property="og:image" content="https://prautoforge.github.io/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://prautoforge.github.io/guides/cis-controls-ig1.html">
+  <link rel="icon" href="../assets/icon.png">
+  <script src="../assets/theme.js"></script>
+  <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CIS Controls Implementation Group 1: the 56 safeguards to start with","description":"What CIS Controls v8.1 Implementation Group 1 covers, why CIS calls it essential cyber hygiene, and the order a small team can work through it in.","author":{"@type":"Organization","name":"PrautoForge"},"publisher":{"@type":"Organization","name":"PrautoForge"},"dateModified":"2026-11-28","mainEntityOfPage":"https://prautoforge.github.io/guides/cis-controls-ig1.html"}</script><script src="../assets/navigation.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many safeguards are in IG1?", "acceptedAnswer": {"@type": "Answer", "text": "56, in CIS Controls v8.1."}}, {"@type": "Question", "name": "Are the CIS Controls free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. CIS publishes the Controls and several assessment and mapping tools at no charge."}}, {"@type": "Question", "name": "Is IG1 enough for a SOC 2 report?", "acceptedAnswer": {"@type": "Answer", "text": "It covers much of the technical ground, but SOC 2 also expects governance, risk assessment and evidence that controls operated over time."}}]}</script></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="shell nav-shell"><a class="brand" href="../index.html" aria-label="PrautoForge home"><img src="../assets/icon.png" alt="" width="34" height="34"><span>PrautoForge</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav class="main-nav" id="primary-nav" aria-label="Primary navigation"><a href="../index.html">Product</a><a href="../workflow.html">Workflow</a><a href="../pricing.html">Pricing</a><a href="../user-guide.html">User guide</a><a href="../guides/index.html">Articles</a><a class="nav-support" href="../support.html">Support</a></nav><a class="nav-cta" href="../index.html#buy">Get the app</a><button class="theme-switch" type="button" aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
+<main id="main" class="shell doc-shell article"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Product</a><span aria-hidden="true">/</span><a href="index.html">Articles</a><span aria-hidden="true">/</span><span>Guide</span></nav>
+  <p class="eyebrow">CIS Controls</p>
+  <h1>CIS Controls Implementation Group 1: the 56 safeguards to start with</h1>
+  <p class="doc-lede">CIS Controls v8.1 has 18 controls and 153 safeguards. Implementation Group 1 picks the 56 that every organization should have, whatever its size, and it is the most practical starting list a small team can find.</p>
+<h2>How the CIS Controls are organized</h2>
+<p>The Center for Internet Security publishes the CIS Controls free of charge. Version 8.1, released in June 2024, has 18 controls broken into 153 specific safeguards. Each safeguard is assigned to one of three Implementation Groups:</p>
+<ul>
+<li><strong>IG1</strong>: 56 safeguards. CIS calls this essential cyber hygiene, the minimum for everyone.</li>
+<li><strong>IG2</strong>: adds 74 for organizations with more complex systems or sensitive data.</li>
+<li><strong>IG3</strong>: adds the rest, for organizations facing determined attackers.</li>
+</ul>
+<p>Version 8.1 also added a <em>Govern</em> function to line up with NIST CSF 2.0, and a "documentation" asset class, which means CIS now expects key processes to be written down.</p>
+<h2>What IG1 covers</h2>
+<p>IG1 safeguards come from 15 of the 18 controls: inventories of devices and software, data protection, secure configuration, account management, access control, continuous vulnerability management, audit logs, email and browser protections, malware defences, data recovery, security awareness training, service provider management and incident response. The three controls with no IG1 safeguards (network monitoring, application software security and penetration testing) start at IG2.</p>
+<h2>An order that works</h2>
+<ol>
+<li><strong>Inventories first</strong> (Controls 1 and 2). You cannot patch, protect or back up what you have not listed. A spreadsheet of laptops, servers, cloud accounts and the software on them is enough to start.</li>
+<li><strong>Accounts and access</strong> (5 and 6). Remove unused accounts, turn on multi-factor authentication, and separate admin accounts from daily ones.</li>
+<li><strong>Patching and secure configuration</strong> (7 and 4). Automatic updates, screen locks, disk encryption and firewalls on every device.</li>
+<li><strong>Backups</strong> (11). Automated, with one copy isolated, and a restore actually tested.</li>
+<li><strong>The rest</strong>: email and browser protections, anti-malware, logging, awareness training, a vendor list, and a one-page incident plan.</li>
+</ol>
+<h2>Recording progress</h2>
+<p>Mark each safeguard as in place, partly in place or not in place, with a link to the evidence: an export, a screenshot, a policy section. CIS offers free tools for this, including a self-assessment and mappings to other frameworks. Because the safeguards map to SOC 2, ISO 27001 and NIST CSF, this record does double duty when a customer sends a questionnaire.</p>
+  <h2>Questions</h2>
+  <h3>How many safeguards are in IG1?</h3>
+  <p>56, in CIS Controls v8.1.</p>
+  <h3>Are the CIS Controls free?</h3>
+  <p>Yes. CIS publishes the Controls and several assessment and mapping tools at no charge.</p>
+  <h3>Is IG1 enough for a SOC 2 report?</h3>
+  <p>It covers much of the technical ground, but SOC 2 also expects governance, risk assessment and evidence that controls operated over time.</p>
+<aside class="article-cta">
+  <p class="eyebrow">Questionnaire Autopilot</p>
+  <p><strong>Questionnaire Autopilot shows CIS Controls readiness from the same safeguard assessment it uses for SOC 2 and ISO 27001.</strong> It runs on your own computer: $99 once, with a free 14-day trial.</p>
+  <a class="button button-primary" href="../index.html#buy">Try it free for 14 days <span aria-hidden="true">→</span></a>
+</aside>
+  <p class="article-meta">Last updated 28 November 2026. PrautoForge makes Questionnaire Autopilot. This guide is general information, not legal or compliance advice. Check the official source before acting. Free tool: <a href="../tools/email-security-check.html">email security check</a>.</p>
+</main>
+<footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32"><span>PrautoForge</span></a><p>Questionnaire Autopilot<br>Security, compliance and questionnaires, on your own computer.</p></div><div><p class="footer-label">Explore</p><a href="../workflow.html">Workflow</a><a href="../pricing.html">Pricing &amp; requirements</a><a href="../user-guide.html">User guide</a><a href="../guides/index.html">Articles &amp; template</a></div><div><p class="footer-label">Help &amp; policies</p><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms &amp; refunds</a><a href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a></div><div class="footer-base"><nav class="socials" aria-label="Social media"><a href="https://www.instagram.com/prautofautoq/" rel="me noopener" target="_blank" aria-label="PrautoForge on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></nav><p class="copyright">© 2026 PrautoForge.</p></div></div></footer>
+</body>
+</html>
