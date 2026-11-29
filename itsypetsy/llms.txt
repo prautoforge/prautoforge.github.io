@@ -15,6 +15,7 @@
 - Price: free for pet owners
 - App languages: English, العربية, Kiswahili
 - App Store: https://apps.apple.com/app/id6838554228
+- Google Play: https://play.google.com/store/apps/details?id=com.itsypetsy.app
 - YouTube: https://www.youtube.com/@itsypetsy
 - Support: contactprautof@gmail.com
 - Privacy policy: https://itsypetsy-api.duckdns.org/privacy
