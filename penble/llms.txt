@@ -22,7 +22,7 @@
 
 ## Free tools
 
-- [Date ideas picker](https://prautoforge.github.io/penble/date-ideas/): Filter by cost, place and mood, or let it choose. Good for first dates and the hundredth.
-- [Conversation starters](https://prautoforge.github.io/penble/conversation-starters/): Opening lines, playful questions and gentle ways to restart a chat that went quiet.
-- [This or That for two](https://prautoforge.github.io/penble/this-or-that/): Answer, send the link, and see where you match.
-- [First date safety note](https://prautoforge.github.io/penble/first-date-safety/): Who, where, when and a check-in time, ready to send to someone you trust.
+- [Date ideas picker](https://prautoforge.com/penble/date-ideas/): Filter by cost, place and mood, or let it choose. Good for first dates and the hundredth.
+- [Conversation starters](https://prautoforge.com/penble/conversation-starters/): Opening lines, playful questions and gentle ways to restart a chat that went quiet.
+- [This or That for two](https://prautoforge.com/penble/this-or-that/): Answer, send the link, and see where you match.
+- [First date safety note](https://prautoforge.com/penble/first-date-safety/): Who, where, when and a check-in time, ready to send to someone you trust.

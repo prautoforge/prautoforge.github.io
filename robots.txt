@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prautoforge.github.io/sitemap.xml
+Sitemap: https://prautoforge.com/sitemap.xml

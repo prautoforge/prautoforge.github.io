@@ -22,7 +22,7 @@
 
 ## Free tools
 
-- [Can my pet eat this?](https://prautoforge.github.io/itsypetsy/can-my-pet-eat/): Search a food and see whether it is safe for dogs and cats, and why.
-- [Vaccination planner](https://prautoforge.github.io/itsypetsy/vaccine-planner/): Enter a birth date and get the usual core vaccination dates, with reminders for your calendar.
-- [Lost pet poster maker](https://prautoforge.github.io/itsypetsy/lost-pet-poster/): Add a photo and a phone number, then save or print the poster.
-- [Pet age calculator](https://prautoforge.github.io/itsypetsy/pet-age/): A better answer than times seven, by species and size.
+- [Can my pet eat this?](https://prautoforge.com/itsypetsy/can-my-pet-eat/): Search a food and see whether it is safe for dogs and cats, and why.
+- [Vaccination planner](https://prautoforge.com/itsypetsy/vaccine-planner/): Enter a birth date and get the usual core vaccination dates, with reminders for your calendar.
+- [Lost pet poster maker](https://prautoforge.com/itsypetsy/lost-pet-poster/): Add a photo and a phone number, then save or print the poster.
+- [Pet age calculator](https://prautoforge.com/itsypetsy/pet-age/): A better answer than times seven, by species and size.
