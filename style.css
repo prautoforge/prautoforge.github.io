@@ -372,3 +372,14 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 @media (max-width: 860px) { .local-features { grid-template-columns: minmax(0, 1fr); } .nav-shell .lang-switch { display: none; } }
 .hero h1 { overflow-wrap: break-word; hyphens: auto; }
 :lang(ja) .hero h1 { line-break: strict; word-break: normal; }
+
+/* What's new (changelog.html) */
+.changelog { margin-top: 32px; display: grid; gap: 8px; }
+.changelog-version { border-top: 1px solid var(--rule); padding-block: 24px; }
+.changelog-version h2 { font-size: 1.4rem; font-stretch: 108%; }
+.changelog-date { font-size: .95rem; font-weight: 400; color: var(--muted, inherit); margin-left: 8px; }
+.changelog-version h3 { font-size: 1rem; margin: 18px 0 6px; }
+.changelog-version ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; max-width: 80ch; }
+.changelog-version li { line-height: 1.55; }
+.changelog-version code { font-size: .9em; }
+.eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
