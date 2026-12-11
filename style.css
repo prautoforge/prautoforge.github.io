@@ -256,6 +256,21 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 .guide-card { display: grid; gap: 6px; padding: 24px 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
 .guide-card:hover h2, .guide-card:hover h3 { color: var(--accent); }
 .guide-card p { color: var(--muted); }
+/* User manual: the reading notes, "Where / You need" lines, glossary, and lists nested in a step. */
+.guide-howto { display: grid; gap: 10px; margin-top: 14px; padding: 18px 20px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg-2); max-width: 80ch; }
+.guide-howto p { margin: 0; font-size: .95rem; }
+.guide-meta { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; margin: 4px 0 14px; padding: 10px 14px; border-left: 2px solid var(--rule-strong); background: var(--bg-2); font-size: .92rem; max-width: 76ch; }
+.guide-meta dt { color: var(--muted); font-weight: 600; }
+.guide-meta dd { margin: 0; }
+.guide-terms { display: grid; grid-template-columns: minmax(130px, max-content) minmax(0, 1fr); gap: 0; margin: 14px 0; max-width: 80ch; border-top: 1px solid var(--rule); }
+.guide-terms dt, .guide-terms dd { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); margin: 0; }
+.guide-terms dt { font-weight: 600; color: var(--heading); }
+.guide-list-plain { margin: 10px 0; padding-left: 20px; display: grid; gap: 8px; max-width: 76ch; }
+.steps li ul { margin: 8px 0 2px; padding-left: 20px; list-style: disc; display: grid; gap: 4px; }
+.steps li li { counter-increment: none; padding-left: 0; min-height: 0; }
+.steps li li::before { content: none; }
+.guide-clip.narrow { max-width: 360px; }
+@media (max-width: 600px) { .guide-terms, .guide-meta { grid-template-columns: minmax(0, 1fr); } .guide-terms dt { border-bottom: 0; padding-bottom: 0; } }
 .section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
 .section-nav a { border: 1px solid var(--rule); border-radius: 6px; padding: 7px 12px; text-decoration: none; font-size: .9rem; }
 

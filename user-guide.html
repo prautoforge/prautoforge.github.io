@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>User guide, Questionnaire Autopilot</title>
-  <meta name="description" content="Step by step instructions for every part of Questionnaire Autopilot, each with a short video: installing, your answer library, answering and checking questionnaires, trust packs and AI drafting.">
+  <meta name="description" content="The complete user manual for Questionnaire Autopilot: installation and license, answering and checking questionnaires, portal questionnaires, customers and contracts, the answer library, verifiable packs, the security program, AI drafting and the command line, step by step.">
   <meta name="theme-color" content="#0c0c0b">
   <link rel="canonical" href="https://prautoforge.com/user-guide.html">
   <link rel="icon" href="assets/icon.png">
@@ -13,260 +13,830 @@
 <body>
 <a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="shell nav-shell"><a class="brand" href="index.html" aria-label="PrautoForge home"><img src="assets/icon.png" alt="" width="34" height="34"><span>PrautoForge</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav class="main-nav" id="primary-nav" aria-label="Primary navigation"><a href="index.html">Product</a><a href="workflow.html">Workflow</a><a href="pricing.html">Pricing</a><a href="user-guide.html" aria-current="page">User guide</a><a href="guides/index.html">Articles</a><a class="nav-support" href="support.html">Support</a></nav><a class="nav-cta" href="index.html#buy">Get the app</a><button class="theme-switch" type="button" aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
 
+
 <main id="main" class="shell guide-shell">
   <div class="guide-intro">
     <p class="eyebrow">User guide, version 1.7.5</p>
-    <h1>How to use Questionnaire Autopilot.</h1>
-    <p class="doc-lede">Each section below covers one task. The steps come first, followed by a short video of the same steps in the app. The videos use Examplify Inc., a fictional company whose sample files are included with the app, so you can follow along before using your own files.</p>
-    <p class="guide-note">The videos have no sound. Windows that belong to your operating system, such as the file picker, are not shown in the videos: where a file is chosen, the video shows it appearing in the app.</p>
+    <h1>Questionnaire Autopilot user guide.</h1>
+    <p class="doc-lede">This guide explains every part of Questionnaire Autopilot, from installation to the command line. It is written for the person who answers security questionnaires and for the person who looks after security, whether or not either of them works in IT.</p>
+    <div class="guide-howto">
+      <p><b>How this guide is organized.</b> Part 1 explains what the app does and the terms it uses; read it first if the app is new to you. Parts 2 and 3 cover installation and the layout of the window. Parts 4 to 10 follow the menu on the left of the app, group by group, so each section is found in the same order as on screen. Part 11 is reference material: commands, statuses, shortcuts, file types and troubleshooting.</p>
+      <p><b>How each section is written.</b> A section describes one task. It opens with where to find the page in the app and what you need before you start, followed by numbered steps and, where useful, a picture or short video of the same steps. Words in <b>bold</b> are the exact labels you see on screen. Words in <code>this style</code> are file names, folder names or commands to type.</p>
+      <p><b>The sample company.</b> The pictures and videos use Examplify Inc., a fictional company whose sample files are included with the app, so you can follow every section before you use your own files. Some videos were recorded with an earlier version; where a screen has changed since, the written steps are correct for version 1.7.5. The videos have no sound, and windows that belong to your operating system, such as the file picker, are not shown in them.</p>
+    </div>
   </div>
 
   <div class="guide-layout">
     <nav class="guide-toc" aria-label="User guide sections">
-      <p class="footer-label">Getting started</p>
-      <a href="#install">Install and uninstall</a>
-      <a href="#trial">Free trial</a>
-      <a href="#activate">Activate your license</a>
-      <a href="#first-run">First run and the sample company</a>
-      <a href="#appearance-and-shortcuts">Appearance and quick actions</a>
-      <p class="footer-label">Security program</p>
-      <a href="#overview">The security program overview</a>
-      <a href="#company-profile">Company profile</a>
-      <a href="#frameworks">Framework readiness</a>
-      <a href="#standards">Standards and updates</a>
-      <a href="#safeguards">Assess safeguards</a>
-      <a href="#policies">Security policies</a>
-      <a href="#risks">Risk register</a>
-      <a href="#vendors">Vendor risk</a>
-      <a href="#incidents">Incident response</a>
-      <a href="#calendar-reports">Calendar and reports</a>
-      <p class="footer-label">Evidence and operations</p>
-      <a href="#team-workspace">Team workspace and My work</a>
-      <a href="#evidence">Evidence and the audit package</a>
-      <a href="#automated-checks">Automated checks</a>
-      <a href="#vulnerabilities">Vulnerabilities</a>
-      <a href="#access-reviews">Access reviews</a>
-      <a href="#people-training">People and training</a>
-      <a href="#privacy-ai">Privacy, AI and the trust center</a>
-      <p class="footer-label">Your approved answers</p>
-      <a href="#create-library">Create your answer library</a>
-      <a href="#build-library">Build your library from past questionnaires</a>
-      <a href="#library-health">Check library health</a>
-      <a href="#guard-terms">Guard terms</a>
-      <a href="#library-atlas">The library atlas</a>
-      <p class="footer-label">Answering questionnaires</p>
-      <a href="#answer-questionnaire">Answer a questionnaire</a>
-      <a href="#review-and-edit">Review and edit answers</a>
-      <a href="#export-final">Export the final file</a>
-      <a href="#check-before-sending">Check before sending</a>
-      <p class="footer-label">Sharing with customers</p>
-      <a href="#trust-pack">Customer trust pack</a>
-      <p class="footer-label">Intellinaire</p>
-      <a href="#ai-local">AI on your computer</a>
-      <a href="#ai-cloud">AI with a cloud service</a>
-      <a href="#ai-off">Turn AI drafting off</a>
-      <a href="#intellinaire">Intellinaire, the assistant</a>
-      <p class="footer-label">More</p>
-      <a href="#command-line">Command line</a>
-      <a href="#troubleshooting">Troubleshooting</a>
+      <p class="footer-label">1. Before you begin</p>
+      <a href="#about">1.1 What the app does</a>
+      <a href="#terms">1.2 Terms used in this guide</a>
+      <a href="#requirements">1.3 System requirements</a>
+      <a href="#data">1.4 Where your information is kept</a>
+      <a href="#roadmap">1.5 Recommended first steps</a>
+      <p class="footer-label">2. Installation and license</p>
+      <a href="#install">2.1 Install and uninstall</a>
+      <a href="#trial">2.2 Free trial</a>
+      <a href="#activate">2.3 Activate and manage your license</a>
+      <p class="footer-label">3. Finding your way around</p>
+      <a href="#layout">3.1 The window and the menu</a>
+      <a href="#first-run">3.2 First run with the sample company</a>
+      <a href="#appearance-and-shortcuts">3.3 Appearance and quick actions</a>
+      <p class="footer-label">4. Security program</p>
+      <a href="#overview">4.1 Overview</a>
+      <a href="#company-profile">4.2 Company profile and backups</a>
+      <a href="#team-workspace">4.3 Team workspace, My work and the activity log</a>
+      <p class="footer-label">5. Questionnaires</p>
+      <a href="#library-atlas">5.1 The Workspace page and the library atlas</a>
+      <a href="#interview">5.2 Your first questionnaire</a>
+      <a href="#answer-questionnaire">5.3 Answer a questionnaire</a>
+      <a href="#review-and-edit">5.4 Review and edit answers</a>
+      <a href="#truth-check">5.5 Truth Check findings</a>
+      <a href="#export-final">5.6 Export the final file</a>
+      <a href="#check-before-sending">5.7 Check before sending</a>
+      <a href="#portal">5.8 Portal questionnaires and the companion</a>
+      <a href="#customers">5.9 Customers, contracts and change alerts</a>
+      <a href="#standard-memory">5.10 Yearly questionnaires: SIG, CAIQ, HECVAT and VSA</a>
+      <p class="footer-label">6. Answer library</p>
+      <a href="#create-library">6.1 Create your answer library</a>
+      <a href="#build-library">6.2 Build your library from past questionnaires</a>
+      <a href="#approve-proposals">6.3 Approve proposed statements</a>
+      <a href="#library-health">6.4 Check library health</a>
+      <a href="#guard-terms">6.5 Guard terms</a>
+      <a href="#trust-pack">6.6 Customer trust pack</a>
+      <a href="#signing-key">6.7 The signing key</a>
+      <a href="#verify-pack">6.8 How a customer checks a verifiable pack</a>
+      <p class="footer-label">7. Compliance</p>
+      <a href="#frameworks">7.1 Framework readiness</a>
+      <a href="#standards">7.2 Standards and updates</a>
+      <a href="#safeguards">7.3 Assess safeguards</a>
+      <a href="#policies">7.4 Security policies</a>
+      <a href="#evidence">7.5 Evidence and the audit package</a>
+      <a href="#privacy-ai">7.6 Privacy, AI and the trust center</a>
+      <p class="footer-label">8. Risk</p>
+      <a href="#risks">8.1 Risk register</a>
+      <a href="#vendors">8.2 Vendor risk</a>
+      <a href="#vulnerabilities">8.3 Vulnerabilities</a>
+      <a href="#access-reviews">8.4 Access reviews</a>
+      <p class="footer-label">9. Operations</p>
+      <a href="#incidents">9.1 Incident response</a>
+      <a href="#calendar-reports">9.2 Calendar and reports</a>
+      <a href="#people-training">9.3 People and training</a>
+      <a href="#automated-checks">9.4 Automated checks</a>
+      <p class="footer-label">10. Intellinaire and AI</p>
+      <a href="#ai-local">10.1 AI on your computer</a>
+      <a href="#ai-cloud">10.2 AI with a cloud service</a>
+      <a href="#ai-off">10.3 Turn AI drafting off</a>
+      <a href="#mcp">10.4 Connect an AI assistant (MCP)</a>
+      <a href="#intellinaire">10.5 Intellinaire, the assistant</a>
+      <p class="footer-label">11. Reference</p>
+      <a href="#command-line">11.1 Command line</a>
+      <a href="#statuses">11.2 Statuses and ratings</a>
+      <a href="#shortcuts">11.3 Keyboard shortcuts</a>
+      <a href="#file-types">11.4 Supported files</a>
+      <a href="#troubleshooting">11.5 Troubleshooting and support</a>
     </nav>
 
     <div class="guide-body">
 
-      <h2 class="guide-cat">Getting started</h2>
+      <h2 class="guide-cat">1. Before you begin</h2>
+      <p class="guide-cat-lede">Read this part once before you start. It explains what the app does, the words used throughout this guide, and where your information is stored.</p>
+
+      <section class="guide-section guide-ref" id="about">
+        <h3>1.1 What the app does</h3>
+        <p>Questionnaire Autopilot helps a company answer the security questionnaires its customers send, and run the security program that those answers describe. It has three main areas, which match the groups in the app's menu.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Area</th><th>What it is for</th><th>Where in this guide</th></tr></thead>
+          <tbody>
+            <tr><td>Questionnaires</td><td>Fill a customer's questionnaire from answers your company has already approved, review the result, check it before it is sent, and keep a record of what each customer was told.</td><td>Part 5</td></tr>
+            <tr><td>Answer library</td><td>Keep the approved answers that every questionnaire is filled from, check that they are current, and share the ones you choose with customers.</td><td>Part 6</td></tr>
+            <tr><td>Security program</td><td>Track readiness for frameworks such as SOC 2 and ISO 27001, with safeguards, policies, evidence, risks, vendors, incidents and reports.</td><td>Parts 4, 7, 8 and 9</td></tr>
+          </tbody>
+        </table></div>
+        <p>Three principles apply everywhere in the app:</p>
+        <ul class="guide-list-plain">
+          <li><b>Only approved wording is used.</b> An answer is filled only from your approved answers. Where none applies, the question is set aside for a person. Nothing is invented.</li>
+          <li><b>Every answer is checked.</b> Before a file goes to a customer, each answer is compared with your approved answers and with your own security program records. Anything it claims that they do not support is reported.</li>
+          <li><b>Your work stays on your computer.</b> The app runs on your computer and sends nothing anywhere by itself. The only exceptions are ones you turn on: a cloud AI service, web search in the assistant, the license check, and the standards update check. Each is described where it is set up.</li>
+        </ul>
+      </section>
+
+      <section class="guide-section guide-ref" id="terms">
+        <h3>1.2 Terms used in this guide</h3>
+        <dl class="guide-terms">
+          <dt>Questionnaire</dt><dd>The list of security questions a customer or prospect sends you, usually as an Excel or Word file, or in a web portal. The customer is also called the buyer.</dd>
+          <dt>Answer library</dt><dd>A spreadsheet of answers your company has approved, one answer per row, each with who approved it, when, and where the proof is kept. Also called your approved answers.</dd>
+          <dt>Approved statement</dt><dd>One row of the answer library. Questionnaire answers are built only from approved statements.</dd>
+          <dt>Evidence</dt><dd>The proof behind a statement or safeguard, such as a policy, an audit report, a configuration export or a ticket. Its reference is written in the library; files can be stored on the Evidence page.</dd>
+          <dt>Claim guard</dt><dd>The check that compares the wording of an answer with your approved statements, so an answer cannot claim more than they say.</dd>
+          <dt>Truth Check</dt><dd>The check that compares answers with the records of your security program, such as safeguards, training, access reviews and evidence dates. It finds answers that were once true but no longer are.</dd>
+          <dt>Guard terms</dt><dd>Words you choose, such as a certification or regulation, that may only appear in an answer when an approved statement supports them.</dd>
+          <dt>Results folder</dt><dd>The folder where the app saves the files it produces. Its location is shown as <b>Save results in</b> on each page that writes files.</dd>
+          <dt>Program folder</dt><dd>The folder that holds your security program: safeguards, policies, risks, vendors, evidence files, customer records and proposals. See <a href="#data">1.4</a>.</dd>
+          <dt>Framework</dt><dd>A published set of security requirements, such as SOC 2, ISO 27001 or NIST CSF 2.0.</dd>
+          <dt>Safeguard</dt><dd>A security measure, such as multi-factor authentication or backups. The app has 52 safeguards; each framework requirement is mapped to the safeguards that meet it.</dd>
+          <dt>Trust pack</dt><dd>A security overview page for customers, built only from statements you marked as shareable.</dd>
+          <dt>Trust center</dt><dd>A small website about your security, built by the app, which you publish on a web host of your choice.</dd>
+          <dt>Verifiable pack</dt><dd>A <code>.qaproof</code> file created with a completed questionnaire. It is signed by your company, so the customer can check that the answers are exactly what you sent.</dd>
+          <dt>Signing key</dt><dd>The key your company uses to sign verifiable packs and the trust center. It is created on your computer and never leaves it unless you back it up.</dd>
+          <dt>Obligation</dt><dd>A promise found in a customer contract, such as a notification deadline or a data location, that you approve on the Customers page.</dd>
+          <dt>Intellinaire</dt><dd>The assistant built into the app. It uses an AI model you choose and never changes anything without your approval.</dd>
+          <dt>MCP</dt><dd>Model Context Protocol, the standard that lets AI assistants such as Claude Desktop or Cursor use tools on your computer. See <a href="#mcp">10.4</a>.</dd>
+        </dl>
+      </section>
+
+      <section class="guide-section guide-ref" id="requirements">
+        <h3>1.3 System requirements</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Computer</th><th>Requirement</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 or 11, 64-bit. No administrator rights are needed to install.</td></tr>
+            <tr><td>macOS</td><td>macOS 11 or later, on Apple silicon or Intel.</td></tr>
+            <tr><td>Linux</td><td>64-bit, with the <code>.deb</code> package or the AppImage. On Linux the app opens in your web browser and still runs only on your computer.</td></tr>
+            <tr><td>Internet</td><td>Needed to activate a store license key, to confirm the license at most once a week, and for the optional features that use it. The app keeps working offline for 30 days between confirmations.</td></tr>
+            <tr><td>AI model</td><td>Optional. A model on your own computer (llama.cpp, Ollama or LM Studio) or your own key for a cloud service. No model is included with the app.</td></tr>
+          </tbody>
+        </table></div>
+        <p>One license key activates the app on up to three computers that your organization owns or controls.</p>
+      </section>
+
+      <section class="guide-section guide-ref" id="data">
+        <h3>1.4 Where your information is kept</h3>
+        <p>Everything the app stores is kept in ordinary folders on your computer. Nothing is kept in an online account.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>What</th><th>Where</th></tr></thead>
+          <tbody>
+            <tr><td>Settings, license and conversations with Intellinaire</td><td>The settings folder: <code>%APPDATA%\Questionnaire Autopilot</code> on Windows, <code>~/Library/Application Support/Questionnaire Autopilot</code> on macOS, <code>~/.config/Questionnaire Autopilot</code> on Linux. Conversations are in its <code>chats</code> folder.</td></tr>
+            <tr><td>Security program, evidence files, customer records, questionnaire memory and proposals</td><td>The program folder. It is the settings folder above, unless you chose a shared folder under <b>Team workspace</b> (see <a href="#team-workspace">4.3</a>). Proposals waiting for approval are in its <code>proposals</code> folder.</td></tr>
+            <tr><td>Files the app produces: completed questionnaires, reports, trust packs, policies</td><td>The results folder, by default a folder named <code>Questionnaire Autopilot</code> in your home folder. Change it with <b>Change</b> beside <b>Save results in</b>.</td></tr>
+            <tr><td>Your answer library</td><td>Wherever you saved the file. The app reads it from there and never moves it.</td></tr>
+            <tr><td>API keys and the signing key</td><td>Stored on this computer only, protected by your Windows account on Windows, or in a file only your user account can read on macOS and Linux.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="guide-note">The app makes a backup of the program every day and before any large change. See <a href="#company-profile">4.2</a> to restore one.</p>
+      </section>
+
+      <section class="guide-section" id="roadmap">
+        <h3>1.5 Recommended first steps</h3>
+        <p>If you are new to the app, follow this order. Each step links to the section that explains it.</p>
+        <ol class="steps">
+          <li>Install the app and start the free trial or activate your license. See <a href="#install">2.1</a> to <a href="#activate">2.3</a>.</li>
+          <li>Run the sample company once to see a complete questionnaire from start to finish. See <a href="#first-run">3.2</a>.</li>
+          <li>Create your answer library. If your company has never answered a questionnaire, use <a href="#interview">5.2 Your first questionnaire</a>. If it has, recover past answers with <a href="#build-library">6.2</a>. Otherwise start from the template in <a href="#create-library">6.1</a>.</li>
+          <li>Answer your first real questionnaire, review it and export the final file. See <a href="#answer-questionnaire">5.3</a> to <a href="#export-final">5.6</a>.</li>
+          <li>When you are ready, set up the security program: the company profile, then the safeguards. Readiness, policies and reports follow from them. See Parts 4 and 7.</li>
+          <li>Optionally, set up AI drafting and the assistant. See Part 10.</li>
+        </ol>
+      </section>
+
+      <h2 class="guide-cat">2. Installation and license</h2>
 
       <section class="guide-section" id="install">
-        <h3>Install and uninstall</h3>
-        <p>Your download is one ZIP named for your computer, for example <code>QuestionnaireAutopilot-1.7.5-Windows-x64.zip</code>. It contains the installer, a START HERE guide, these guides as files, the command line version and a checksum list.</p>
+        <h3>2.1 Install and uninstall</h3>
+        <dl class="guide-meta"><dt>You need</dt><dd>The ZIP file for your computer, from the free trial download or your purchase receipt.</dd></dl>
+        <p>Your download is one ZIP named for your computer, for example <code>QuestionnaireAutopilot-1.7.5-Windows-x64.zip</code>. It contains the installer, a <code>START HERE</code> file, these guides as files, and a checksum list.</p>
         <h4>Windows 10 and 11</h4>
         <ol class="steps">
           <li>Open the ZIP and double-click <code>QuestionnaireAutopilot-Setup-1.7.5.exe</code>.</li>
-          <li>If Windows shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>. This appears once because the installer is not yet code-signed.</li>
-          <li>Keep the suggested folder and click <b>Next</b>. The app installs for your user account only and does not need administrator rights.</li>
-          <li>Tick <b>Create a desktop shortcut</b> if you want one and click <b>Next</b>, then click <b>Install</b>.</li>
+          <li>If Windows shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>. This appears because the installer is not yet code-signed.</li>
+          <li>Keep the suggested folder and click <b>Next</b>. The app installs for your user account only.</li>
+          <li>Tick <b>Create a desktop shortcut</b> if you want one, click <b>Next</b>, then click <b>Install</b>.</li>
           <li>Click <b>Finish</b>. The app opens. Later, open it from the Start menu or the desktop shortcut.</li>
-          <li>To uninstall, open <b>Settings</b>, then <b>Apps</b>, find Questionnaire Autopilot and choose <b>Uninstall</b>.</li>
+          <li>To uninstall, open Windows <b>Settings</b>, then <b>Apps</b>, find Questionnaire Autopilot and choose <b>Uninstall</b>.</li>
+        </ol>
+        <h4>macOS</h4>
+        <ol class="steps">
+          <li>Open the ZIP so you see <b>Questionnaire Autopilot.app</b>.</li>
+          <li>Drag Questionnaire Autopilot onto the <b>Applications</b> folder in Finder, then double-click it in Applications.</li>
+          <li>The first time, macOS says it cannot check the app. Click <b>Done</b>, open <b>System Settings</b>, then <b>Privacy and Security</b>, scroll down and click <b>Open Anyway</b> next to Questionnaire Autopilot. Confirm with your password. macOS asks only once.</li>
+          <li>To uninstall, drag Questionnaire Autopilot from Applications to the Trash.</li>
         </ol>
         <h4>Linux</h4>
         <ol class="steps">
           <li>On Ubuntu, Debian and similar systems, double-click the <code>.deb</code> file and click <b>Install</b> in the Software or App Center. Uninstall it from the same place.</li>
           <li>On other systems, right-click the <code>.AppImage</code> file, choose <b>Properties</b>, then <b>Permissions</b>, and allow it to run as a program. Double-click it to start. Delete the file to uninstall.</li>
-          <li>On Linux the app opens in your web browser. It still runs only on your computer.</li>
         </ol>
-        <h4>macOS</h4>
-        <ol class="steps">
-          <li>Open the ZIP if your Mac has not already, so you see <b>Questionnaire Autopilot.app</b>. It runs on Apple silicon and Intel Macs with macOS 11 or later.</li>
-          <li>Drag Questionnaire Autopilot onto the <b>Applications</b> folder in Finder, then double-click it in Applications.</li>
-          <li>The first time, macOS says it cannot check the app. Click <b>Done</b>, open <b>System Settings</b>, then <b>Privacy and Security</b>, scroll down and click <b>Open Anyway</b> next to Questionnaire Autopilot. Confirm with your password. macOS asks only once.</li>
-          <li>To uninstall, drag Questionnaire Autopilot from Applications to the Trash.</li>
-        </ol>
-        <p class="guide-note">Your settings are kept when you uninstall. To remove them too, delete the folder <code>%APPDATA%\Questionnaire Autopilot</code> on Windows, <code>~/Library/Application Support/Questionnaire Autopilot</code> on macOS or <code>~/.config/Questionnaire Autopilot</code> on Linux.</p>
+        <p class="guide-note">Uninstalling keeps your settings and program. To remove them as well, delete the settings folder listed in <a href="#data">1.4</a>.</p>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/install.jpg"><source src="assets/guide/install.mp4" type="video/mp4"></video><figcaption>Install and uninstall on Windows</figcaption></figure>
       </section>
 
       <section class="guide-section" id="trial">
-        <h3>Free trial</h3>
-        <p>The free trial download is the same app. When it first opens, click <b>Start free trial</b> on the activation screen. Every feature works for 14 days on that computer, with no card and no account.</p>
+        <h3>2.2 Free trial</h3>
+        <p>The trial is the full app. Every feature works for 14 days on one computer, with no card and no account.</p>
         <ol class="steps">
-          <li>Click <b>Start free trial</b>. The app opens on the Overview page.</li>
-          <li>The top right shows <b>Free trial</b> and the time left, for example <b>9 days left</b>, and on the last day the hours left. Click it to enter a license key at any time.</li>
-          <li>To keep going after the trial, buy a license, then paste the key from the receipt into the License window or the activation screen. Everything you made stays exactly as it is.</li>
+          <li>Open the app. On the activation screen, click <b>Start free trial</b>. The app opens on the Overview page.</li>
+          <li>The top right of the window shows <b>Free trial</b> and the time left, for example <b>9 days left</b>. On the last day it shows the hours left.</li>
+          <li>To keep your work after the trial, buy a license and enter the key: click the trial indicator at the top right, paste the key and click <b>Activate</b>. Everything you made stays exactly as it is.</li>
         </ol>
-        <p>When the trial ends, the app opens only on the activation screen until a license key is entered. Your work stays on the computer. If you decide not to buy, open <b>Not buying? Remove your work from this computer</b> on that screen to delete it; on Windows, uninstalling the app after the trial asks the same question first. A trial runs once per computer: removing the app or its data does not start a new one.</p>
+        <p>When the trial ends, the app opens on the activation screen until a license key is entered. Your work stays on the computer. If you decide not to buy, open <b>Not buying? Remove your work from this computer</b> on that screen to delete it. A trial runs once per computer; removing the app or its data does not start a new one.</p>
         <figure class="guide-clip"><img src="assets/guide/trial.jpg" alt="The activation screen with Start free trial and Buy a license above the license key field" width="1920" height="1080" loading="lazy"><figcaption>The activation screen offers the free trial</figcaption></figure>
       </section>
 
       <section class="guide-section" id="activate">
-        <h3>Activate your license</h3>
-        <p>The first time the app opens, it asks for your license key, or offers the free trial. The key is in your purchase receipt email and on the My Orders page of Lemon Squeezy, under your order. One key activates up to three computers.</p>
+        <h3>2.3 Activate and manage your license</h3>
+        <dl class="guide-meta"><dt>You need</dt><dd>Your license key, from your purchase receipt email.</dd></dl>
+        <p>There are two kinds of key. A PrautoForge key starts with <code>QA2</code> and is checked on your computer, so it activates without internet. A Lemon Squeezy key is checked online, so the computer must be online to activate it. Both work the same way afterwards.</p>
         <ol class="steps">
-          <li>Copy the license key from the receipt.</li>
-          <li>Paste it into <b>License key</b> and click <b>Activate</b>. The computer must be online for this step.</li>
-          <li>The app opens on the Overview page. The top right shows your license and its devices, for example <b>Devices 1/3</b>; the bottom of the menu shows the version and a <b>License</b> link.</li>
+          <li>Copy the license key from the receipt. Spaces, dashes and line breaks are accepted, so copy it as it appears.</li>
+          <li>On the activation screen, paste it into <b>License key</b> and click <b>Activate</b>.</li>
+          <li>The app opens on the Overview page. The top right shows the license and its computers, for example <b>Devices 1/3</b>.</li>
         </ol>
-        <p>Activation sends only the license key and a label for the computer, such as “Windows computer 3F2A9C”, to Lemon Squeezy. Your questionnaires, library and files are never sent. While the computer is online, the app confirms the license at most once a week. Without internet, it keeps working for 30 days after the last confirmation.</p>
-        <p>The License window (click <b>License</b> at the bottom of the menu, or the devices button at the top right) shows <b>Devices</b>: how many computers the key is active on out of its limit, for example 2/3, refreshed from Lemon Squeezy each time the window opens.</p>
+        <p>Activation sends only the key and a label for the computer, such as "Windows computer 3F2A9C". Your questionnaires, library and files are never sent. While the computer is online, the app confirms the license at most once a week; without internet, it keeps working for 30 days after the last confirmation.</p>
+        <h4>The License window</h4>
+        <ol class="steps">
+          <li>Click <b>License</b> at the bottom of the menu, or the devices indicator at the top right.</li>
+          <li>The window shows who the app is licensed to, the type of license, the key, <b>Devices</b> (how many computers the key is active on out of its limit), this computer's name and code and, for store keys, when the license was last confirmed.</li>
+          <li>Click <b>Check now</b> to confirm the license immediately, for example after the computer has been offline for a long time.</li>
+        </ol>
         <h4>Move the license to another computer</h4>
         <ol class="steps">
-          <li>On the old computer, click <b>License</b> at the bottom of the menu.</li>
-          <li>Click <b>Deactivate this computer</b>, then click it again to confirm.</li>
-          <li>Activate the new computer with the same key.</li>
+          <li>On the old computer, open the License window and click <b>Deactivate this computer</b>, then click it again to confirm.</li>
+          <li>On the new computer, activate the app with the same key.</li>
         </ol>
-        <p class="guide-note">If a computer was replaced or lost before you could deactivate it, email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your order number. For computers without internet access, the email can ask for an offline license file: include the computer code shown under <b>Use a license file</b> on the activation screen. When the file arrives, open <b>Use a license file</b> again and drop the file on the box, or click <b>Choose file</b>. A license file works only on the computer it was issued for.</p>
+        <h4>Computers without internet access</h4>
+        <ol class="steps">
+          <li>On the activation screen, open <b>Use a license file (offline computers and owner licenses)</b> and note the computer code shown there.</li>
+          <li>Email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your order number and that computer code.</li>
+          <li>When the license file arrives, open the same section again and drop the file on the box, or click <b>Choose file</b>. A license file works only on the computer it was issued for.</li>
+        </ol>
+        <p class="notice">From 31 March 2027 the app no longer contacts Lemon Squeezy, the store that issued license keys before that date. Computers activated before then stay licensed. To activate a new computer with a Lemon Squeezy key after that date, email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your receipt for a replacement key.</p>
+        <p class="guide-note">If a computer was replaced or lost before you could deactivate it, email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your order number.</p>
+      </section>
+
+      <h2 class="guide-cat">3. Finding your way around</h2>
+
+      <section class="guide-section" id="layout">
+        <h3>3.1 The window and the menu</h3>
+        <p>The app has one window. The menu is on the left, the page you are working on fills the middle, and the top bar shows where you are and the quick action search.</p>
+        <ol class="steps">
+          <li>Find the page you need in the menu. It is grouped as follows:
+            <ul>
+              <li><b>Security program</b> (no heading, at the top): Overview, My work, Company profile.</li>
+              <li><b>Questionnaires</b>: Workspace, Answer a questionnaire, Review and edit, Check before sending, Portal questionnaire, Customers.</li>
+              <li><b>Answer library</b>: Build your library, Library health, Customer trust pack.</li>
+              <li><b>Compliance</b>: Frameworks, Standards and updates, Safeguards, Policies, Evidence, Privacy and AI.</li>
+              <li><b>Risk</b>: Risk register, Vendors, Vulnerabilities, Access reviews.</li>
+              <li><b>Operations</b>: Incidents, Calendar, People and training, Automated checks, Reports, Activity log.</li>
+              <li><b>Intellinaire</b>: AI drafting, Chat.</li>
+            </ul>
+          </li>
+          <li>A number beside a menu item shows something waiting: the questions in the last review, or open items such as vulnerabilities past their fix-by date.</li>
+          <li>The line at the top of the page shows the group and the page, for example <b>Questionnaires</b>, <b>Review and edit</b>.</li>
+          <li>The bottom of the menu has the <b>Dark mode</b> switch, <b>Ask Intellinaire</b>, the version number and <b>License</b>.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/app/workspace-light.webp" alt="The app window with the menu on the left, grouped by area, and the Workspace page" width="3200" height="2000" loading="lazy"><figcaption>The window, with the menu grouped by area</figcaption></figure>
       </section>
 
       <section class="guide-section" id="first-run">
-        <h3>First run and the sample company</h3>
-        <p>The Workspace page, under Questionnaires in the menu, is where questionnaire work starts. The menu on the left lists every task, grouped by area.</p>
+        <h3>3.2 First run with the sample company</h3>
+        <p>The sample company shows a complete questionnaire from start to finish, with nothing to set up. It uses only the fictional sample files.</p>
         <ol class="steps">
-          <li>Open Questionnaire Autopilot.</li>
-          <li>Click <b>Start with the sample company</b>. The app answers a 40 question sample questionnaire for Examplify Inc., a fictional company, using its sample library.</li>
+          <li>Open <b>Workspace</b> under Questionnaires.</li>
+          <li>Click <b>Start with the sample company</b>. The app reads a 40 question sample questionnaire, shows the questions it found, and answers them from the sample library.</li>
           <li>Wait for the run to finish. The summary shows how many questions have a proposed answer and how many need a person.</li>
-          <li>Click <b>Review answers</b> to look through the results. See <a href="#review-and-edit">Review and edit answers</a>.</li>
+          <li>Click <b>Review answers</b> to look through the results. Continue with <a href="#review-and-edit">5.4 Review and edit answers</a>.</li>
         </ol>
+        <p class="guide-note">To see the security program pages with sample content, click <b>Explore the sample company</b> on the Overview page. See <a href="#overview">4.1</a>.</p>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/first-run.jpg"><source src="assets/guide/first-run.mp4" type="video/mp4"></video><figcaption>First run and the sample company</figcaption></figure>
       </section>
 
       <section class="guide-section" id="appearance-and-shortcuts">
-        <h3>Appearance and quick actions</h3>
+        <h3>3.3 Appearance and quick actions</h3>
         <ol class="steps">
           <li>Use the <b>Dark mode</b> switch at the bottom of the menu to change between dark and light. The app remembers your choice.</li>
           <li>Press <kbd>Ctrl</kbd> and <kbd>K</kbd> (<kbd>Command</kbd> and <kbd>K</kbd> on a Mac), or click the search box at the top of the window, to open the quick action list.</li>
-          <li>Type part of a task name, for example "health", and press <kbd>Enter</kbd> to open it. Use the arrow keys to move through the list and <kbd>Esc</kbd> to close it.</li>
+          <li>Type part of a page or task name, for example "health", and press <kbd>Enter</kbd> to open it. Use the arrow keys to move through the list and <kbd>Esc</kbd> to close it.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/appearance-and-shortcuts.jpg"><source src="assets/guide/appearance-and-shortcuts.mp4" type="video/mp4"></video><figcaption>Appearance and quick actions</figcaption></figure>
       </section>
 
-      <h2 class="guide-cat">Security program</h2>
-      <p class="guide-cat-lede">The security program pages track your readiness for each framework, your safeguards, policies, risks, vendors and incidents. Everything is stored on your computer, in the app's settings folder.</p>
+      <h2 class="guide-cat">4. Security program</h2>
+      <p class="guide-cat-lede">The pages at the top of the menu give the state of your whole security program and hold the company details that the other pages use.</p>
 
       <section class="guide-section" id="overview">
-        <h3>The security program overview</h3>
-        <p>Overview is the first page of the app. It shows your posture score out of 100, readiness for each framework you track, open risks, vendors due for review, open incidents and the next deadlines.</p>
+        <h3>4.1 Overview</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Overview</b>, at the top of the menu.</dd></dl>
+        <p>The Overview shows your posture score out of 100, readiness for each framework you track, open risks, vendors due for review, open incidents, the next deadlines, and figures for evidence, findings, training, access reviews and automated checks.</p>
         <ol class="steps">
-          <li>Click <b>Overview</b> at the top of the menu.</li>
-          <li>Before your own program is set up, click <b>Explore the sample company</b> to load the program of Examplify Inc., a fictional company, or <b>Set up my company</b> to start your own.</li>
-          <li>Click any number in the top row, any framework, deadline or next step to open its page.</li>
-          <li>To return to an empty program later, open <b>Company profile</b> and click <b>Remove all program data</b> twice.</li>
+          <li>Click <b>Overview</b>.</li>
+          <li>Before your own program is set up, click <b>Explore the sample company</b> to load the program of Examplify Inc., or <b>Set up my company</b> to start your own.</li>
+          <li>Click any figure, framework, deadline or next step to open its page.</li>
+          <li>If a card reads, for example, <b>1 customer affected by changes</b>, something you told a customer is no longer supported by your library or program. Click <b>Customers</b> on that card. See <a href="#customers">5.9</a>.</li>
+          <li>To return to an empty program later, open <b>Company profile</b> and click <b>Remove all program data</b> twice. A backup is made first.</li>
         </ol>
-        <p>The posture score weighs each safeguard by how much it reduces real risk: multi-factor authentication, backups and patching count more than a clean desk.</p>
+        <p>The posture score weighs each safeguard by how much it reduces real risk: multi-factor authentication, backups and patching count for more than a clean desk policy.</p>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/overview.jpg"><source src="assets/guide/overview.mp4" type="video/mp4"></video><figcaption>The security program overview</figcaption></figure>
       </section>
 
       <section class="guide-section" id="company-profile">
-        <h3>Company profile</h3>
-        <p>The profile decides which frameworks are suggested, which notification deadlines apply to an incident, and the names used in your policies.</p>
+        <h3>4.2 Company profile and backups</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Company profile</b>, at the top of the menu.</dd></dl>
+        <p>The profile decides which frameworks are suggested, which notification deadlines apply to an incident, and the names used in your policies. Each field is saved when you leave it.</p>
         <ol class="steps">
-          <li>Open <b>Company profile</b>. Enter the company name, industry, security owner and where people report incidents. Each field is saved when you leave it.</li>
+          <li>Enter the company name, industry, security owner and where people report incidents.</li>
           <li>Choose the data you hold (personal, customer, health, payment card, financial account data) and where you operate.</li>
-          <li>Choose what applies to you: selling to businesses, a US public company, a NIS2 entity, an EU financial entity under DORA or regulation by NY DFS.</li>
+          <li>Choose what applies to you: selling to businesses, a US public company, a NIS2 entity, an EU financial entity under DORA, or regulation by NY DFS.</li>
           <li>Enter the notice period in your customer contracts, in hours. Incidents involving customer data use it as a deadline.</li>
           <li>Under <b>Frameworks to track</b>, click each framework to add or remove it.</li>
-          <li>Under <b>Team workspace</b>, enter your name for the activity log and, to share the program, choose a shared folder with <b>Choose folder</b>, then press <b>Save workspace</b>.</li>
-          <li>Under <b>Backups</b>, press <b>Back up now</b> before a large change. A copy is also made every day and before loading the sample company, removing the program or restoring. To go back, press <b>Restore</b> beside a backup, then press it again to confirm; the version it replaces is backed up first.</li>
+          <li>Under <b>Backups</b>, click <b>Back up now</b> before a large change. A copy is also made every day, and before loading the sample company, removing the program or restoring.</li>
+          <li>To go back to a backup, click <b>Restore</b> beside it, then click it again to confirm. The version it replaces is backed up first.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/company-profile.jpg"><source src="assets/guide/company-profile.mp4" type="video/mp4"></video><figcaption>Company profile</figcaption></figure>
       </section>
 
-      <section class="guide-section" id="frameworks">
-        <h3>Framework readiness</h3>
-        <p>Frameworks lists every requirement of each framework you track, with the safeguards that cover it and its state: met, partly met, gap or not assessed. A requirement is met when all of its safeguards are in place; partly in place counts half.</p>
+      <section class="guide-section" id="team-workspace">
+        <h3>4.3 Team workspace, My work and the activity log</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Company profile</b>, <b>Team workspace</b>; <b>My work</b>; <b>Activity log</b> under Operations.</dd><dt>You need</dt><dd>A folder your team shares, such as OneDrive, Google Drive, Dropbox or a network drive, if more than one person will work on the program.</dd></dl>
         <ol class="steps">
-          <li>Open <b>Frameworks</b> and choose a framework tab: SOC 2, ISO 27001, NIST CSF 2.0, CIS Controls, HIPAA Security, PCI DSS 4.0, NIS2 or Cyber insurance.</li>
-          <li>Click <b>Gaps</b> to list only the requirements not covered yet.</li>
-          <li>Click a safeguard name under a requirement to assess it on the Safeguards page.</li>
-          <li>Click <b>Export readiness workbook</b> to save an Excel workbook with every framework, your safeguards and the ISO 27001 Statement of Applicability, or <b>Export mapping</b> to save one framework's requirements and safeguards as a spreadsheet.</li>
+          <li>Open <b>Company profile</b> and find <b>Team workspace</b>.</li>
+          <li>Enter your name for the activity log.</li>
+          <li>To share the program, click <b>Choose folder</b> beside Program folder, pick the shared folder, then click <b>Save workspace</b>. The program is copied there.</li>
+          <li>On each other computer, choose the same folder. Saves are locked while they are written, so two people never overwrite each other's changes.</li>
+          <li>Open <b>My work</b> to see the safeguards, risks, vendor reviews, access reviews and incidents whose owner field has your name.</li>
+          <li>Open <b>Activity log</b> to see every change with the time and the person's name, including each use by a connected AI assistant. Choose a person under <b>Show changes by</b> to see only theirs.</li>
         </ol>
-        <p class="notice">Readiness is your own assessment. It shows how prepared you are for an audit or assessment; the auditor decides the outcome.</p>
+        <figure class="guide-clip"><img src="assets/app/overview-light.webp" alt="The overview with My work and Activity log in the menu" width="3200" height="2000" loading="lazy"><figcaption>My work and the overview</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">5. Questionnaires</h2>
+      <p class="guide-cat-lede">The usual order is: answer the questionnaire (5.3), review the answers (5.4), deal with any Truth Check findings (5.5), export the final file (5.6), and send it yourself. The app never sends anything to a customer.</p>
+
+      <section class="guide-section" id="library-atlas">
+        <h3>5.1 The Workspace page and the library atlas</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Workspace</b>, under Questionnaires.</dd></dl>
+        <p>The Workspace is the starting point for questionnaire work. It shows your approved answers as an atlas: each point is one answer, and answers on the same topic sit together in a band with the topic name beside it. Below it, <b>Get set up</b> shows three steps: your approved answers, AI drafting and your first questionnaire.</p>
+        <ol class="steps">
+          <li>Under <b>Your approved answers</b>, click <b>Choose file</b> to select your library, or <b>Create a new one</b> to start from the template.</li>
+          <li>Drag the atlas to turn it. Point at an answer to see its question.</li>
+          <li>Click an answer to open a card with the full answer, its evidence reference, who approved it and when, its expiry date, whether it is shareable, and how many questions in the last run used it.</li>
+          <li>Click <b>Ask Intellinaire</b> on the card to ask the assistant about that answer.</li>
+          <li>Click a topic below the atlas to show only its answers. Click it again to show all.</li>
+          <li>Type in <b>Find an answer</b> to highlight every answer that contains the text.</li>
+          <li>Use the <b>+</b> and <b>&minus;</b> buttons to zoom, or hold <kbd>Ctrl</kbd> and scroll. The last button resets the view.</li>
+        </ol>
+        <p>Expired answers are drawn as rings, and answers set aside are drawn smaller and grey. While a questionnaire is answered, each question travels to the answers it used, in the color of its result.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/library-atlas.jpg"><source src="assets/guide/library-atlas.mp4" type="video/mp4"></video><figcaption>The library atlas</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="interview">
+        <h3>5.2 Your first questionnaire</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Workspace</b>, <b>First questionnaire? Build answers in 15 minutes</b>.</dd><dt>Use it when</dt><dd>Your company has no answer library and no SOC 2 report yet.</dd></dl>
+        <p>The app asks plain questions about how your company works and turns your answers into statements for you to approve. Where your cloud provider is responsible for something, the statement says so. Where something is not in place yet, the statement says "Not yet, planned by" a date you choose, and a risk is added to the Risk register so it gets done.</p>
+        <ol class="steps">
+          <li>On the Workspace page, click <b>First questionnaire? Build answers in 15 minutes</b>.</li>
+          <li>Answer each question by clicking the choice that is true today: where your systems run, how staff sign in, multi-factor authentication, laptops, encryption, backups, logs, code review, joiners and leavers, vendors, the security contact and AI use. Some choices ask for one more detail, such as the months logs are kept.</li>
+          <li>Where you choose an answer other than the first, enter the <b>Planned date</b> by which it will be in place.</li>
+          <li>Click <b>Create my statements</b>. The result shows how many statements are ready for your review and how many risks were added.</li>
+          <li>Click <b>Open the statements</b>. Read every statement, correct anything that is not exactly true, and approve the ones you accept. See <a href="#approve-proposals">6.3</a>.</li>
+          <li>Use the approved file as your answer library, then answer your questionnaire. See <a href="#answer-questionnaire">5.3</a>.</li>
+        </ol>
+        <p class="notice">The statements describe only what you told the app. Read each one before you approve it; once approved, it can appear in answers to customers.</p>
+        <figure class="guide-clip"><img src="assets/guide/interview.webp" alt="Your first questionnaire: plain questions about where systems run, how staff sign in and multi-factor authentication, each with choices" width="3200" height="2000" loading="lazy"><figcaption>Your first questionnaire</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="answer-questionnaire">
+        <h3>5.3 Answer a questionnaire</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Answer a questionnaire</b>, under Questionnaires.</dd><dt>You need</dt><dd>The customer's questionnaire as they sent it (Excel, Word or CSV; see <a href="#file-types">11.4</a>) and your answer library.</dd></dl>
+        <ol class="steps">
+          <li>Click the <b>Buyer's questionnaire</b> card and choose the customer's file.</li>
+          <li>Click the <b>Approved answers</b> card and choose your library, if it is not already shown.</li>
+          <li>Check <b>Save results in</b>. Click <b>Change</b> to choose another folder.</li>
+          <li>Check <b>AI drafting</b>. It reads <b>Off</b> unless you set up a model (Part 10). Without AI, answers are matched, never drafted.</li>
+          <li>Click <b>Preview questions</b>. The app shows how many questions it found and, for each one, its ID, the question, where it is in the file and where the answer will be written.</li>
+          <li>Compare the preview with the file. If questions are missing or the wrong column is used, open <b>Correct the intake mapping</b>, enter the sheet, table or page and the question, answer or ID column (a header, a letter or a number, counting from 1), then click <b>Preview questions</b> again.</li>
+          <li>When the preview is right, click <b>Use these questions</b> and wait for the run to finish.</li>
+          <li>Read the summary. It shows how many questions have a proposed answer, how many need a person, and the Truth Check result. Click <b>Review answers</b> to continue.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/guide/answer-preview.webp" alt="The preview: 40 questions found, each with its ID, question, source row and answer location, above the Use these questions button" width="3200" height="2000" loading="lazy"><figcaption>Step 5: the preview, before anything is answered</figcaption></figure>
+        <p>Each question receives one status:</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Status</th><th>Meaning</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Matched</td><td>Your approved answer, copied word for word.</td><td>Check that it fits the customer's wording.</td></tr>
+            <tr><td>Drafted</td><td>Written by the AI model from approved statements and checked against them. Only with AI drafting on.</td><td>Read it against the cited statements, then approve it.</td></tr>
+            <tr><td>Suggested</td><td>Related approved answers were found, but none answers the question exactly.</td><td>Choose or combine the suggested answers.</td></tr>
+            <tr><td>Needs evidence</td><td>No approved answer covers the question. Nothing was made up.</td><td>Ask the owner for an approved answer and add it to your library.</td></tr>
+            <tr><td>Legal review</td><td>A contract, liability or legal question. Never drafted.</td><td>Send it to whoever owns contracts.</td></tr>
+            <tr><td>Flagged</td><td>The cell contains instructions or a formula, so it was not processed.</td><td>Read the cell yourself and answer it.</td></tr>
+            <tr><td>Draft blocked</td><td>An AI draft claimed more than the statements say, so it was discarded.</td><td>Write the answer from the listed statements.</td></tr>
+          </tbody>
+        </table></div>
+        <p>The results folder receives a filled copy of the customer's file (the original is never changed), a review report, a review queue and a list of missing evidence. Excel drop-down answers are filled only where an approved answer clearly says yes, no or not applicable; anything less clear is left for a person.</p>
+        <figure class="guide-clip"><img src="assets/guide/answer-result.webp" alt="The summary after a run: 12 of 40 questions answered, the count for each status and the Truth Check result" width="3200" height="2000" loading="lazy"><figcaption>Step 8: the summary after the run</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="review-and-edit">
+        <h3>5.4 Review and edit answers</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Review and edit</b>, under Questionnaires, or <b>Review answers</b> after a run.</dd></dl>
+        <ol class="steps">
+          <li>Use the filters (<b>All</b>, <b>Needs a person</b>, <b>Drafted</b>, <b>Matched</b>, <b>Edited</b>) or the search box to find questions. Start with <b>Needs a person</b>.</li>
+          <li>Click a question. Its answer is shown beside the approved statements it comes from. Use the arrow keys to move between questions.</li>
+          <li>Edit the answer in the box. The verdict under it updates as you type.</li>
+          <li>For a drafted answer you accept, click <b>Approve this wording</b>.</li>
+          <li>Click <b>Use approved wording</b> to put back the approved text, <b>Clear</b> to empty the answer, or <b>Revert to original</b> to undo your edits.</li>
+          <li>Read any Truth Check finding shown under the verdict. See <a href="#truth-check">5.5</a>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Verdict</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Approved wording</td><td>Exactly your approved answer.</td></tr>
+            <tr><td>Consistent</td><td>Edited wording that stays within your approved statements.</td></tr>
+            <tr><td>Not in library</td><td>Nothing in your library covers the answer, so it cannot be checked.</td></tr>
+            <tr><td>Legal to confirm</td><td>A legal or contractual question has an answer. Confirm that counsel approved it.</td></tr>
+            <tr><td>At risk</td><td>The answer claims something your approved answers do not support.</td></tr>
+            <tr><td>Unanswered</td><td>No answer has been entered yet.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/review-and-edit.jpg"><source src="assets/guide/review-and-edit.mp4" type="video/mp4"></video><figcaption>Review and edit answers</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="truth-check">
+        <h3>5.5 Truth Check findings</h3>
+        <p>Truth Check compares each answer with the records of your security program: safeguards, policies, training, access reviews, automated checks, evidence dates and the AI inventory. An answer that was true when it was approved can stop being true; for example, an answer says all staff use multi-factor authentication, but the last access review found an administrator without it.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Severity</th><th>Meaning</th><th>Effect</th></tr></thead>
+          <tbody>
+            <tr><td>Blocker</td><td>Your own records contradict the answer.</td><td>The final file is not exported until you acknowledge the blockers.</td></tr>
+            <tr><td>Should fix</td><td>The answer is not wrong, but the records behind it are incomplete, for example no current evidence file.</td><td>Reported; export continues.</td></tr>
+            <tr><td>Note</td><td>Information to consider.</td><td>Reported; export continues.</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>In <b>Review and edit</b>, select a question with a finding. Each finding names the record it comes from, for example an access review or a training record.</li>
+          <li>Decide which is wrong: the answer or the record. Correct the answer, or correct the record on its own page (for example record the missing training on People and training).</li>
+          <li>Where a finding offers new wording, click <b>Use and approve proposed wording</b> to use it.</li>
+          <li>If blockers remain when you export, the app lists them and offers <b>Acknowledge blockers and export</b>. Acknowledging records that you saw them; it does not change or approve any answer. If any answer or record changes afterwards, you are asked again.</li>
+        </ol>
+        <p class="notice">A verifiable pack records that blockers were acknowledged and by whom, and the customer sees this when they check the pack. Fix blockers where you can before you send.</p>
+        <figure class="guide-clip"><img src="assets/guide/export-blockers.webp" alt="Not ready. Truth Check: 3 blockers, each naming the question and the record behind it, with the Acknowledge blockers and export button" width="3200" height="2000" loading="lazy"><figcaption>Blockers listed before export</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="export-final">
+        <h3>5.6 Export the final file</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Review and edit</b>, <b>Export final file</b> at the top right.</dd></dl>
+        <ol class="steps">
+          <li>Above the questions, type the customer's name in <b>Customer</b>. The export is then recorded on the Customers page (<a href="#customers">5.9</a>).</li>
+          <li>Leave <b>Also create a verifiable pack</b> ticked to create a signed <code>.qaproof</code> file the customer can check (<a href="#verify-pack">6.8</a>). Untick it if the customer does not need one.</li>
+          <li>Click <b>Export final file</b>. Every answer is checked once more, in the file as it will be sent.</li>
+          <li>If blockers are listed, deal with them as described in <a href="#truth-check">5.5</a>.</li>
+          <li>Read the result. <b>Ready to send</b> means no answer claims more than your library supports; otherwise the answers to fix are listed. Click a question reference to go straight to it.</li>
+          <li>Click <b>Open folder</b>. The <code>final</code> folder holds the completed questionnaire in the customer's own format, <code>final_answers.csv</code> and, if you ticked it, the verifiable pack. Click <b>Open pre-send report</b> to keep a record of the check.</li>
+          <li>Send the completed questionnaire, and the pack if you made one, to the customer yourself.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/guide/review-export.webp" alt="Review and edit: the Customer field with Northwind Bank entered, the Also create a verifiable pack box ticked, and the Export final file button" width="3200" height="2000" loading="lazy"><figcaption>Steps 1 to 3: the customer, the verifiable pack option and Export final file</figcaption></figure>
+        <p>For Excel files, the completed copy keeps the customer's layout, formatting and any answers they had already entered. For Word files, tables, numbered paragraphs and content controls are kept, and review notes go in a column or a Word comment. AI proposals that you did not approve are never written into the file.</p>
+        <figure class="guide-clip"><img src="assets/guide/export-result.webp" alt="The export result with the Truth Check summary, the name of the verifiable pack file, and the Open pre-send report and Open folder buttons" width="3200" height="2000" loading="lazy"><figcaption>The export result, with the verifiable pack</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="check-before-sending">
+        <h3>5.7 Check before sending</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Check before sending</b>, under Questionnaires.</dd><dt>Use it when</dt><dd>The final file was edited outside the app, for example by colleagues in Excel.</dd></dl>
+        <ol class="steps">
+          <li>Click the <b>Final questionnaire</b> card and choose the file you are about to send.</li>
+          <li>Click the <b>Approved answers</b> card and choose your library.</li>
+          <li>Click <b>Run the check</b>. Confirm the preview of questions and answer locations, as in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>Fix every answer marked <b>At risk</b> in the file, then run the check again until it reports <b>Ready to send</b>.</li>
+          <li>Click <b>Open pre-send report</b> to keep a record of the check with the questionnaire. New wording your team wrote is saved to <code>library_candidates.csv</code>, ready to approve into your library (<a href="#approve-proposals">6.3</a>).</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/check-before-sending.jpg"><source src="assets/guide/check-before-sending.mp4" type="video/mp4"></video><figcaption>Check before sending</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="portal">
+        <h3>5.8 Portal questionnaires and the companion</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Portal questionnaire</b>, under Questionnaires.</dd><dt>Use it when</dt><dd>The customer's questionnaire is in a web portal such as OneTrust, Whistic, ServiceNow, Ariba or Coupa.</dd></dl>
+        <p>The app cannot log in to a portal and never types into it. Instead, you copy the portal page's text into the app, the app answers the questions from your library, and a small companion window stays on top of the portal so you can copy each answer in.</p>
+        <ol class="steps">
+          <li>In the portal, open the questionnaire page. Press <kbd>Ctrl</kbd> and <kbd>A</kbd>, then <kbd>Ctrl</kbd> and <kbd>C</kbd>, to copy all its text (<kbd>Command</kbd> on a Mac). A plain list of questions also works.</li>
+          <li>In the app, open <b>Portal questionnaire</b>. Enter the <b>Customer</b> and the <b>Portal</b> name, and paste the text into the large box.</li>
+          <li>Click <b>Find questions</b>. The questions found are listed with any choices under them, such as Yes, No and Not applicable.</li>
+          <li>Untick anything that is not a question, then click <b>Answer these</b>. The companion window opens.</li>
+          <li>In the companion, read the question. Where a choice is shown after <b>Choose</b>, select that choice in the portal. Click <b>Copy answer</b> and paste the answer into the portal's answer field.</li>
+          <li>Click <b>Mark done</b> to move to the next question, or <b>Next</b> and <b>Back</b> to move without marking. The keys <kbd>C</kbd> (copy), <kbd>D</kbd> (mark done and next), <kbd>N</kbd> (next) and <kbd>B</kbd> (back) do the same.</li>
+          <li>Where the companion says no approved answer covers a question, answer it yourself in the portal or leave it for your security owner. Truth Check findings are shown under the answer.</li>
+          <li>When you have finished, click <b>Finish and record</b>. The answers marked done are recorded for that customer on the Customers page.</li>
+        </ol>
+        <p>A choice is selected for you only when an approved answer clearly says yes, no or not applicable. To continue later, open <b>Portal questionnaire</b> and click <b>Open companion</b> beside the session under <b>Portal sessions</b>.</p>
+        <figure class="guide-clip"><img src="assets/guide/portal.webp" alt="Portal questionnaire: the customer and portal names, the pasted portal text, and five questions found with their choices" width="3200" height="2000" loading="lazy"><figcaption>Steps 2 to 4: the questions found in the pasted text</figcaption></figure>
+        <figure class="guide-clip narrow"><img src="assets/guide/companion.webp" alt="The companion window: the question, the choice to select, the approved answer, Truth Check findings and the Copy answer, Mark done and Next buttons" width="880" height="1360" loading="lazy"><figcaption>The companion window</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="customers">
+        <h3>5.9 Customers, contracts and change alerts</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Customers</b>, under Questionnaires.</dd></dl>
+        <p>The Customers page records what each customer was told and what each contract promises. When something changes, it lists the customers affected and can draft a notice. Nothing is ever sent for you.</p>
+        <p>An entry is recorded each time you export with a customer name: a completed questionnaire, a portal session, a trust pack or the trust center. It holds the date, a checksum of the file and the exact answers sent.</p>
+        <h4>Import a contract</h4>
+        <ol class="steps">
+          <li>Under <b>Import a contract</b>, enter the <b>Customer</b>.</li>
+          <li>Click <b>Choose a contract file</b> and choose the contract, data processing agreement or security addendum (Word or text), or paste its text into the box and click <b>Find obligations in pasted text</b>.</li>
+          <li>Each obligation found is listed with the sentence it came from and marked <b>proposed</b>. The app looks for incident notice deadlines, subprocessor notice, data location, encryption, penetration tests, deletion, audit rights, insurance, background checks, multi-factor authentication and log retention.</li>
+          <li>Read each sentence. Click <b>Approve</b> for obligations that apply, or <b>Remove</b> for those that do not.</li>
+        </ol>
+        <h4>Act on change alerts</h4>
+        <ol class="steps">
+          <li>Read the alerts under each customer. An alert appears when an approved statement you sent is edited, expires or is retired; when your program no longer supports what you told the customer; or when an approved obligation conflicts with your program, for example a contract requires notice within 24 hours but your incident playbooks give 72.</li>
+          <li>Decide on the cause: correct your program or library, tell the customer, or both.</li>
+          <li>To tell the customer, click <b>Draft a notice</b>. A Word letter is written to your results folder and opened. Edit it before you send it.</li>
+        </ol>
+        <p>Penetration tests promised in contracts, and a yearly review of each customer's commitments, appear on the Calendar.</p>
+        <figure class="guide-clip"><img src="assets/guide/customers.webp" alt="The Customers page: one customer affected by changes, with blockers for a 24 hour notice deadline, an expired penetration test report and a missing multi-factor authentication, followed by the contract obligations" width="3200" height="2000" loading="lazy"><figcaption>A customer with change alerts and approved obligations</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="standard-memory">
+        <h3>5.10 Yearly questionnaires: SIG, CAIQ, HECVAT and VSA</h3>
+        <p>Many customers send the same standard questionnaire every year. The app recognizes SIG (Lite and Core), CAIQ (versions 4.0 and 4.1), HECVAT 4 and VSA files from their sheet names and question IDs, and remembers the answers you send, question by question.</p>
+        <ol class="steps">
+          <li>Answer and export a standard questionnaire as usual (<a href="#answer-questionnaire">5.3</a> to <a href="#export-final">5.6</a>). The summary after the run says, for example, <b>Recognised as CAIQ</b>, and the answers you export are remembered.</li>
+          <li>When next year's edition arrives, answer it the same way. A question is answered again automatically only when its ID and meaning are unchanged and the approved statements behind last year's answer are still approved with the same wording.</li>
+          <li>The summary shows how many were answered again and how many are to review. In <b>Review and edit</b>, read the notes on the others: <b>Reworded</b> (the ID is the same but the question changed), <b>Renumbered</b> (the same question has a new ID), or an answer you wrote by hand last time, offered as a suggestion.</li>
+        </ol>
+        <p class="guide-note">The app contains no content from these questionnaires. Only your own completed answers are remembered, in the <code>memory</code> folder of the program folder.</p>
+      </section>
+
+      <h2 class="guide-cat">6. Answer library</h2>
+      <p class="guide-cat-lede">The library is the only source of questionnaire answers. Keeping it accurate and current is the most important task in the app.</p>
+
+      <section class="guide-section" id="create-library">
+        <h3>6.1 Create your answer library</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Workspace</b>, <b>Create a new one</b> under Your approved answers.</dd><dt>You need</dt><dd>Excel, or any program that edits CSV files.</dd></dl>
+        <ol class="steps">
+          <li>On the Workspace page, click <b>Create a new one</b>. The file <code>my_approved_answers.csv</code> is created in your results folder, and the folder opens.</li>
+          <li>Open the file in Excel. Add one row per approved answer, using the columns below, and replace the example row.</li>
+          <li>Save the file as CSV or Excel. The Workspace page now shows your library. To use a different file later, click <b>Change</b>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Column</th><th>What to enter</th></tr></thead>
+          <tbody>
+            <tr><td><code>id</code></td><td>A stable reference for the answer, for example ENC-001.</td></tr>
+            <tr><td><code>topic</code></td><td>A short topic, for example Encryption.</td></tr>
+            <tr><td><code>question</code></td><td>The question this answer responds to.</td></tr>
+            <tr><td><code>answer</code></td><td>The exact text your security owner approved.</td></tr>
+            <tr><td><code>evidence_ref</code></td><td>Where the proof is kept, for example a policy section or audit report.</td></tr>
+            <tr><td><code>approved_by</code>, <code>approved_at</code></td><td>Who approved the answer, and the date as YYYY-MM-DD.</td></tr>
+            <tr><td><code>expires_at</code></td><td>Optional. After this date the answer is no longer used.</td></tr>
+            <tr><td><code>keywords</code></td><td>Optional. Other words customers use for this subject, to help the app find the answer.</td></tr>
+            <tr><td><code>owner</code></td><td>Optional. The person or team who keeps the answer current.</td></tr>
+            <tr><td><code>applies_to</code></td><td>Optional. The product, region or environment where the answer is true.</td></tr>
+            <tr><td><code>shareable</code></td><td>Optional. <code>yes</code> only if the answer may appear in a customer trust pack. Otherwise it stays private.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/create-library.jpg"><source src="assets/guide/create-library.mp4" type="video/mp4"></video><figcaption>Create your answer library</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="build-library">
+        <h3>6.2 Build your library from past questionnaires</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Build your library</b>, under Answer library.</dd><dt>You need</dt><dd>A questionnaire your team already completed, in Excel, Word or CSV.</dd></dl>
+        <ol class="steps">
+          <li>Click the <b>Completed questionnaire</b> card and choose the file.</li>
+          <li>Click <b>Recover answers</b> and confirm the preview of questions and answer locations, as in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>The answers are saved to <code>approval_candidates.csv</code> in your results folder. Questions without an answer, and answers that were formulas, are left out.</li>
+          <li>Approve the answers you accept, as described in <a href="#approve-proposals">6.3</a>, and use the file as your library.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/build-library.jpg"><source src="assets/guide/build-library.mp4" type="video/mp4"></video><figcaption>Build your library from past questionnaires</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="approve-proposals">
+        <h3>6.3 Approve proposed statements</h3>
+        <p>Several features propose statements instead of writing them into your library. None of them is used in an answer until a person approves it. The proposals are CSV files with the same columns as the library and an extra <code>decision</code> column.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Proposals from</th><th>File</th></tr></thead>
+          <tbody>
+            <tr><td>Build your library (<a href="#build-library">6.2</a>)</td><td><code>approval_candidates.csv</code> in the results folder</td></tr>
+            <tr><td>Check before sending (<a href="#check-before-sending">5.7</a>)</td><td><code>library_candidates.csv</code> in the results folder</td></tr>
+            <tr><td>Your first questionnaire (<a href="#interview">5.2</a>)</td><td><code>proposals/first_library.csv</code> in the program folder</td></tr>
+            <tr><td>AI answer kit (<a href="#privacy-ai">7.6</a>)</td><td><code>proposals/ai_answer_kit.csv</code> in the program folder</td></tr>
+            <tr><td>AI assistants (<a href="#mcp">10.4</a>)</td><td><code>proposals/mcp_proposals.csv</code> in the program folder</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>Open the file in Excel. The app opens it for you where a page offers a button such as <b>Open the statements</b> or <b>Open proposals</b>.</li>
+          <li>Read each row's <code>answer</code>. Correct the wording until it is exactly true.</li>
+          <li>For each row you accept, set <code>decision</code> to <code>APPROVED</code> and fill in <code>approved_by</code>, <code>approved_at</code> (YYYY-MM-DD) and <code>evidence_ref</code>.</li>
+          <li>Save the file. Then either use it as your library (for your first library), or copy the approved rows into your existing library file. Rows whose decision is not <code>APPROVED</code> are never used.</li>
+          <li>Open <b>Library health</b> and click <b>Check library</b> to confirm the new rows were read (<a href="#library-health">6.4</a>).</li>
+        </ol>
+      </section>
+
+      <section class="guide-section" id="library-health">
+        <h3>6.4 Check library health</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Library health</b>, under Answer library.</dd><dt>When</dt><dd>Before a busy period, and whenever answers change.</dd></dl>
+        <ol class="steps">
+          <li>Choose your library on the <b>Approved answers</b> card.</li>
+          <li>Click <b>Check library</b>.</li>
+          <li>Read the counts: <b>Active</b>, <b>Shareable</b>, <b>Expiring</b> within 30 days, <b>Expired</b>, and <b>Set aside</b>.</li>
+          <li>Work through each note below the counts: renew expired approvals, resolve answers that contradict each other, and fix rows that were set aside.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/library-health.jpg"><source src="assets/guide/library-health.mp4" type="video/mp4"></video><figcaption>Check library health</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="guard-terms">
+        <h3>6.5 Guard terms</h3>
+        <p>Guard terms are words your team wants treated like certifications, such as a regulation, a product name or a service level. An answer that uses one is accepted only if your approved answers support it.</p>
+        <ol class="steps">
+          <li>Create a text file named <code>guard_terms.txt</code> in the same folder as your library.</li>
+          <li>Write one term per line. Lines that start with <code>#</code> are ignored.</li>
+          <li>Open <b>Library health</b> and click <b>Check library</b>. The terms found are listed under the notes.</li>
+          <li>From then on, an answer that uses a guard term your approved answers do not support is marked <b>At risk</b>, in review and in the check before sending.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/guard-terms.jpg"><source src="assets/guide/guard-terms.mp4" type="video/mp4"></video><figcaption>Guard terms</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="trust-pack">
+        <h3>6.6 Customer trust pack</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Customer trust pack</b>, under Answer library.</dd><dt>You need</dt><dd>A library with <code>shareable</code> set to <code>yes</code> on the answers that customers may see.</dd></dl>
+        <ol class="steps">
+          <li>In your library, set <code>shareable</code> to <code>yes</code> for each answer that is safe to share.</li>
+          <li>Open <b>Customer trust pack</b>, choose your library and enter your <b>Company name</b> as customers know it.</li>
+          <li>Click <b>Build trust pack</b>. Private and expired answers are left out automatically. If Truth Check finds blockers, they are listed first, as in <a href="#truth-check">5.5</a>.</li>
+          <li>Click <b>Open trust pack</b> and read it before you send it. The page works offline and makes no network requests.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/trust-pack.jpg"><source src="assets/guide/trust-pack.mp4" type="video/mp4"></video><figcaption>Customer trust pack</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="signing-key">
+        <h3>6.7 The signing key</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Customer trust pack</b>, the <b>Signing key for verifiable answer packs</b> card.</dd></dl>
+        <p>Verifiable packs and your trust center are signed with your company's signing key. The key is created on your computer the first time you export a verifiable pack. Its <b>fingerprint</b>, a short code shown on the card, is what customers compare to confirm a pack came from you.</p>
+        <ol class="steps">
+          <li>Open <b>Customer trust pack</b> and find the signing key card. If no key exists yet, click <b>Create key</b>, or export your first verifiable pack.</li>
+          <li>Publish the fingerprint where customers can find it. Building the trust center (<a href="#privacy-ai">7.6</a>) does this for you.</li>
+          <li>Back up the key: click <b>Back up key</b>, then click it again to confirm. Keep the backup file as carefully as a password; anyone who has it can sign as your company.</li>
+          <li>To use the key on another computer, for example a colleague's, click <b>Restore from backup</b> there and choose the backup file.</li>
+          <li>If the key may have been exposed, click <b>Replace key</b>, then click it again to confirm, and rebuild your trust center. The old key is listed as retired, so packs signed with it still check correctly.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/guide/signing-key.webp" alt="The signing key card with the key fingerprint and the Back up key, Restore from backup and Replace key buttons" width="3200" height="2000" loading="lazy"><figcaption>The signing key card</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="verify-pack">
+        <h3>6.8 How a customer checks a verifiable pack</h3>
+        <p>Send this section to a customer who receives a <code>.qaproof</code> file from you. The check happens entirely in the customer's web browser; nothing is uploaded.</p>
+        <ol class="steps">
+          <li>Open the checking page. It is <code>verify.html</code> on the company's trust center website. It is also inside the pack: a <code>.qaproof</code> file is a ZIP archive, so save a copy of it with the ending <code>.zip</code>, open that copy, and open <code>verify.html</code> from it.</li>
+          <li>Drop the <code>.qaproof</code> file on the page, or press <kbd>Enter</kbd> to choose it.</li>
+          <li>Read the result. <b>Signature valid</b> means the answers are exactly what the company signed. The page lists each answer with the approved statements behind it, who approved them and when, the evidence references, and the Truth Check counts at the time of sending.</li>
+          <li>Compare the fingerprint shown with the one on the company's trust page, or one the company gave you separately. A valid signature proves who signed only if the fingerprint is theirs.</li>
+          <li>To confirm a file is the one listed, drop the completed questionnaire or an evidence file on <b>Check a file against the pack</b>. The page says whether it matches.</li>
+        </ol>
+        <p>The same check is available on the command line: <code>qa verify pack.qaproof</code>.</p>
+      </section>
+
+      <h2 class="guide-cat">7. Compliance</h2>
+      <p class="guide-cat-lede">Compliance pages track your readiness for each framework. Everything starts with the safeguards: assess them once, and readiness, policies and reports follow.</p>
+
+      <section class="guide-section" id="frameworks">
+        <h3>7.1 Framework readiness</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Frameworks</b>, under Compliance.</dd></dl>
+        <p>The app covers 16 frameworks: SOC 2, ISO 27001, NIST CSF 2.0, CIS Controls, HIPAA Security, PCI DSS 4.0, NIS2, cyber insurance requirements, GDPR, ISO 42001, the NIST AI RMF, the EU AI Act, CMMC Level 1, NIST 800-171, Cyber Essentials and the Essential Eight. Frameworks lists every requirement of each framework you track, with the safeguards that cover it and its state: met, partly met, gap or not assessed.</p>
+        <ol class="steps">
+          <li>Open <b>Frameworks</b> and choose the tab of a framework you track. Add or remove frameworks under <b>Frameworks to track</b> in the Company profile.</li>
+          <li>Click <b>Gaps</b> to list only the requirements not yet covered.</li>
+          <li>Click a safeguard name under a requirement to assess it on the Safeguards page.</li>
+          <li>Click <b>Export readiness workbook</b> to save an Excel workbook with every framework, your safeguards and the ISO 27001 Statement of Applicability, or <b>Export mapping</b> to save one framework's requirements and safeguards.</li>
+        </ol>
+        <p>A requirement is met when all of its safeguards are in place; a safeguard that is partly in place counts as half.</p>
+        <p class="notice">Readiness is your own assessment of how prepared you are for an audit or assessment. The auditor decides the outcome.</p>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/frameworks.jpg"><source src="assets/guide/frameworks.mp4" type="video/mp4"></video><figcaption>Framework readiness</figcaption></figure>
       </section>
 
       <section class="guide-section" id="standards">
-        <h3>Standards and updates</h3>
-        <p>Standards change: new editions, deadlines that move, rules that are proposed or paused. <b>Standards and updates</b> shows the edition each framework follows, every dated change and what it means, and lets you add frameworks of your own.</p>
+        <h3>7.2 Standards and updates</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Standards and updates</b>, under Compliance.</dd></dl>
+        <p>Standards change: new editions are published, deadlines move, rules are proposed or paused. This page shows the edition each framework follows and every dated change, and lets you add frameworks of your own.</p>
         <ol class="steps">
-          <li>Open <b>Standards and updates</b>. <b>What is changing</b> lists the frameworks you track, each with its edition, the official source and a timeline marked In force, Coming, Proposed or Paused. Coming dates also appear in the Overview deadlines and the Calendar.</li>
-          <li>Press <b>Check for updates</b>. If PrautoForge has published a signed standards update, the app shows each framework it changes: requirements added, removed, changed or renumbered, and your readiness before and after. Press <b>Install update</b> to apply it, or <b>Not now</b>. On a computer without internet, choose <b>Updates</b>, then <b>Open an update file</b>.</li>
-          <li>To add a customer's security requirements or an internal standard, choose <b>Your frameworks</b>, then <b>Import from a spreadsheet</b> (one requirement per row, in a column named Requirement, with an optional ID column) or <b>New framework</b>.</li>
-          <li>The app suggests the safeguards each requirement means. Check every suggestion: remove a safeguard that does not fit, add one from <b>Add a safeguard</b>, or press <b>Suggested, confirm</b>. Then press <b>Save framework</b>. It appears on the Frameworks page with its readiness.</li>
-          <li><b>Readiness history</b> shows your posture score over the last year. Name a record before an audit or a board meeting with <b>Record now</b>. A record is also made before and after each standards update.</li>
+          <li>Read <b>What is changing</b>. Each framework you track is shown with its edition, the official source and a timeline marked In force, Coming, Proposed or Paused. Coming dates also appear in the Overview deadlines and the Calendar.</li>
+          <li>Click <b>Check for updates</b>. If PrautoForge has published a signed standards update, the app shows each framework it changes and your readiness before and after. Click <b>Install update</b> to apply it, or <b>Not now</b>. On a computer without internet, choose <b>Updates</b>, then <b>Open an update file</b>.</li>
+          <li>To add a customer's requirements or an internal standard, choose <b>Your frameworks</b>, then <b>Import from a spreadsheet</b> (one requirement per row, in a column named Requirement, with an optional ID column) or <b>New framework</b>.</li>
+          <li>Check the safeguards the app suggests for each requirement: remove one that does not fit, add one from <b>Add a safeguard</b>, or click <b>Suggested, confirm</b>. Then click <b>Save framework</b>. It appears on the Frameworks page with its readiness.</li>
+          <li>Under <b>Readiness history</b>, see your posture score over the last year. Before an audit or a board meeting, name a record with <b>Record now</b>.</li>
         </ol>
-        <p class="notice">Installing an update never changes your safeguard assessments. Updates are signed by PrautoForge; the app refuses any file that is not.</p>
-        <figure class="guide-clip"><img src="assets/app/standards-light.webp" alt="Standards and updates: CMMC Phase 2 marked paused and the EU AI Act high-risk dates moved to 2027 and 2028, each with its official source" width="3200" height="2000" loading="lazy"><figcaption>Standards and updates</figcaption></figure>
+        <p class="notice">Installing an update never changes your safeguard assessments. Updates are signed by PrautoForge, and the app refuses any file that is not.</p>
+        <figure class="guide-clip"><img src="assets/app/standards-light.webp" alt="Standards and updates: each framework with its edition, official source and dated changes" width="3200" height="2000" loading="lazy"><figcaption>Standards and updates</figcaption></figure>
       </section>
 
       <section class="guide-section" id="safeguards">
-        <h3>Assess safeguards</h3>
-        <p>52 safeguards cover what the frameworks ask for, grouped by area. You assess each one once.</p>
+        <h3>7.3 Assess safeguards</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Safeguards</b>, under Compliance.</dd></dl>
+        <p>52 safeguards, grouped by area, cover what the frameworks ask for. You assess each one once, and every framework uses the result.</p>
         <ol class="steps">
           <li>Open <b>Safeguards</b>. The tabs filter by status: not assessed, not in place, partly or in place.</li>
-          <li>Click a safeguard. The panel shows the question and what in place means.</li>
+          <li>Click a safeguard. The panel shows the question and what "in place" means for it.</li>
           <li>Choose <b>In place</b>, <b>Partly</b>, <b>Planned</b>, <b>Not in place</b> or <b>N/A</b>.</li>
-          <li>Enter the owner and the evidence (a document, report or ticket) and any notes.</li>
-          <li>If you chose an answer library, <b>Use my library</b> marks the unassessed safeguards your approved answers describe as partly in place, citing those answers. Confirm each one before marking it in place.</li>
+          <li>Enter the owner, the evidence (a document, report or ticket) and any notes. Attach an evidence file from the same panel if you have one.</li>
+          <li>If you chose an answer library, <b>Use my library</b> marks the safeguards that your approved answers describe as partly in place, citing those answers. Confirm each one before you mark it in place.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/safeguards.jpg"><source src="assets/guide/safeguards.mp4" type="video/mp4"></video><figcaption>Assess safeguards</figcaption></figure>
       </section>
 
       <section class="guide-section" id="policies">
-        <h3>Security policies</h3>
+        <h3>7.4 Security policies</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Policies</b>, under Compliance.</dd></dl>
         <p>Seventeen policies are written from your company profile and the safeguards each one governs, with framework references.</p>
         <ol class="steps">
           <li>Open <b>Policies</b> and click a policy to read it.</li>
-          <li>Adapt it to how your company works. Save it as Word with <b>Save as Word</b> and edit it there.</li>
-          <li>When it is approved, enter who approved it and the version, and click <b>Approve</b>. Its yearly review appears on the calendar.</li>
+          <li>Adapt it to how your company works: click <b>Save as Word</b> and edit it in Word.</li>
+          <li>When it is approved, enter who approved it and the version, and click <b>Approve</b>. Its yearly review appears on the Calendar, and staff can then sign it (<a href="#people-training">9.3</a>).</li>
           <li><b>Write all policies</b> saves every policy as Word, HTML and Markdown in the <code>policies</code> folder of your results folder.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/policies.jpg"><source src="assets/guide/policies.mp4" type="video/mp4"></video><figcaption>Security policies</figcaption></figure>
       </section>
 
+      <section class="guide-section" id="evidence">
+        <h3>7.5 Evidence and the audit package</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Evidence</b>, under Compliance.</dd></dl>
+        <p>Evidence files are copied into the program folder under the safeguard they prove, each with a SHA-256 checksum (a fingerprint of the file's contents) and an optional expiry date.</p>
+        <ol class="steps">
+          <li>Open <b>Evidence</b>. Choose the safeguard, give the file a title and, for certificates or reports, an expiry date.</li>
+          <li>Click <b>Choose a file and add it</b>.</li>
+          <li>Read the <b>Covered</b> figure: how many safeguards marked in place have current evidence. Expired files are marked.</li>
+          <li>Click <b>Create audit package</b>. The ZIP holds the readiness workbook, Statement of Applicability, policies, risk register, vendors, findings, access reviews, staff records, registers, the activity log and every evidence file, with an index of checksums.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/app/evidence-light.webp" alt="The Evidence page with files per safeguard, coverage and the audit package button" width="3200" height="2000" loading="lazy"><figcaption>Evidence</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="privacy-ai">
+        <h3>7.6 Privacy, AI and the trust center</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Privacy and AI</b>, under Compliance; <b>Reports</b>, under Operations.</dd></dl>
+        <h4>Records of processing and the AI inventory</h4>
+        <ol class="steps">
+          <li>Open <b>Privacy and AI</b>. Under <b>Records of processing</b>, add each way you use personal data, with its purpose, lawful basis, data, recipients, processors and retention.</li>
+          <li>Tick the DPIA criteria that apply. Two or more usually mean a data protection impact assessment is required before the processing starts.</li>
+          <li>Under <b>AI inventory</b>, click <b>Add an AI system</b> for every AI tool staff use and every AI feature you build. Enter its owner, the data it sees, its risk level, whether people review its output, whether users are told, and whether the supplier trains on your data.</li>
+          <li><b>Export registers</b> saves both registers in one Excel workbook.</li>
+        </ol>
+        <h4>Answers to AI questions</h4>
+        <ol class="steps">
+          <li>Complete the AI inventory first; the answers are written from it.</li>
+          <li>Click <b>Propose answers to AI questions</b>. The app writes proposed statements for the questions customers now ask about AI: training on customer data, AI providers, human review, EU AI Act risk levels, disclosure, risk assessment, AI policy, ISO 42001 and the NIST AI RMF.</li>
+          <li>The file opens. Each proposal names the inventory records it is based on. Where the records are incomplete, it says what is missing instead of guessing. Approve the proposals as described in <a href="#approve-proposals">6.3</a>.</li>
+        </ol>
+        <h4>Trust center website</h4>
+        <ol class="steps">
+          <li>In <b>Vendors</b>, tick <b>List as a subprocessor</b> for each vendor that processes customer data.</li>
+          <li>In <b>Company profile</b>, enter only the certifications and audits you actually hold.</li>
+          <li>Open <b>Reports</b> and click <b>Build site</b> under <b>Trust center website</b>.</li>
+          <li>Upload the folder it creates to any static web host. It includes your signing key's fingerprint and the pack checking page, so customers can check verifiable packs (<a href="#verify-pack">6.8</a>).</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/app/privacy-light.webp" alt="Records of processing with lawful basis, DPIA screening and gaps" width="3200" height="2000" loading="lazy"><figcaption>Privacy and AI</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">8. Risk</h2>
+
       <section class="guide-section" id="risks">
-        <h3>Risk register</h3>
+        <h3>8.1 Risk register</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Risk register</b>, under Risk.</dd></dl>
         <p>Each risk has a likelihood and an impact from 1 to 5. Their product is the score: 20 and above is critical, 12 to 19 high, 5 to 11 medium, below 5 low.</p>
         <ol class="steps">
           <li>Open <b>Risk register</b>. Click <b>Add a risk</b>, or <b>Add</b> beside a risk suggested from your safeguard gaps.</li>
           <li>Enter the owner, likelihood, impact, the residual rating after treatment, due date, status and treatment: mitigate, accept, transfer or avoid.</li>
-          <li>Add the safeguards that treat it, then click <b>Save</b>.</li>
-          <li>The heat map shows where open risks sit. Overdue due dates are marked in the register.</li>
+          <li>Add the safeguards that treat the risk, then click <b>Save</b>.</li>
+          <li>Use the heat map to see where open risks sit. Overdue due dates are marked in the register.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/risks.jpg"><source src="assets/guide/risks.mp4" type="video/mp4"></video><figcaption>Risk register</figcaption></figure>
       </section>
 
       <section class="guide-section" id="vendors">
-        <h3>Vendor risk</h3>
-        <p>Each vendor is tiered from the data it holds, its access to your systems, how much you depend on it and how it connects. Regulated data or administrator access is never below High.</p>
-        <table class="guide-table"><thead><tr><th>Tier</th><th>Review</th><th>Questionnaire</th></tr></thead><tbody><tr><td>Critical</td><td>Every 12 months</td><td>44 questions, plus its SOC 2 report or ISO 27001 certificate</td></tr><tr><td>High</td><td>Every 12 months</td><td>30 questions</td></tr><tr><td>Moderate</td><td>Every 24 months</td><td>15 questions</td></tr><tr><td>Low</td><td>Keep registered</td><td>None needed</td></tr></tbody></table>
+        <h3>8.2 Vendor risk</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Vendors</b>, under Risk.</dd></dl>
+        <p>Each vendor is placed in a tier from the data it holds, its access to your systems, how much you depend on it and how it connects. A vendor with regulated data or administrator access is never below High.</p>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Tier</th><th>Review</th><th>Questionnaire</th></tr></thead><tbody><tr><td>Critical</td><td>Every 12 months</td><td>44 questions, plus its SOC 2 report or ISO 27001 certificate</td></tr><tr><td>High</td><td>Every 12 months</td><td>30 questions</td></tr><tr><td>Moderate</td><td>Every 24 months</td><td>15 questions</td></tr><tr><td>Low</td><td>Keep registered</td><td>None needed</td></tr></tbody></table></div>
         <ol class="steps">
           <li>Open <b>Vendors</b> and click <b>Add a vendor</b>. Choose the data it holds, its access, what happens if it stops working and how it connects, then click <b>Add vendor</b>.</li>
           <li>Click <b>Create questionnaire</b> to save an Excel questionnaire sized to the tier, and send it to the vendor.</li>
-          <li>When it comes back, click <b>Score their answers</b> and choose the file. The app shows a rating, red flags and the residual risk.</li>
-          <li>Click <b>Reviewed today</b> after each review; the next one appears on the calendar.</li>
+          <li>When it comes back, click <b>Score their answers</b> and choose the file. The app shows a rating, red flags and the remaining risk.</li>
+          <li>Click <b>Reviewed today</b> after each review. The next review appears on the Calendar.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/vendors.jpg"><source src="assets/guide/vendors.mp4" type="video/mp4"></video><figcaption>Vendor risk</figcaption></figure>
       </section>
 
+      <section class="guide-section" id="vulnerabilities">
+        <h3>8.3 Vulnerabilities</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Vulnerabilities</b>, under Risk.</dd><dt>You need</dt><dd>A scan export from Nessus, Tenable, Qualys, Microsoft Defender or OpenVAS, as CSV or Excel.</dd></dl>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Severity</th><th>Fix by</th></tr></thead><tbody><tr><td>On CISA's Known Exploited list</td><td>7 days</td></tr><tr><td>Critical</td><td>14 days</td></tr><tr><td>High</td><td>30 days</td></tr><tr><td>Medium</td><td>90 days</td></tr><tr><td>Low</td><td>180 days</td></tr></tbody></table></div>
+        <ol class="steps">
+          <li>Open <b>Vulnerabilities</b> and click <b>Import a scan</b>. New findings are added. Findings missing from a newer scan of the same scanner and asset are marked fixed.</li>
+          <li>Click <b>Fixed</b> when a finding is resolved, or <b>Accept risk</b> and write why.</li>
+          <li>Click <b>Update known exploited list</b> to download CISA's catalog. Any finding on it gets the shorter deadline.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/app/vulns-light.webp" alt="Scanner findings with severity and fix-by dates" width="3200" height="2000" loading="lazy"><figcaption>Vulnerabilities</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="access-reviews">
+        <h3>8.4 Access reviews</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Access reviews</b>, under Risk.</dd><dt>You need</dt><dd>The user list of the system you are reviewing (Okta, Microsoft Entra ID, Google Workspace, AWS IAM, GitHub or any admin page), as CSV or Excel.</dd></dl>
+        <ol class="steps">
+          <li>Open <b>Access reviews</b>, enter the system and the reviewer, and click <b>Choose the user export</b>.</li>
+          <li>Read the flags. Administrators, accounts without multi-factor authentication, accounts unused for 90 days, people marked as left and accounts not in the staff list are flagged.</li>
+          <li>Choose <b>Keep</b>, <b>Change</b> or <b>Revoke</b> for each account. <b>Keep all unflagged accounts</b> decides the rest at once.</li>
+          <li>Click <b>Complete the review</b>. The record is saved as evidence and the next review appears on the Calendar.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/app/access-light.webp" alt="An access review with flagged accounts and keep, change or revoke decisions" width="3200" height="2000" loading="lazy"><figcaption>Access reviews</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">9. Operations</h2>
+
       <section class="guide-section" id="incidents">
-        <h3>Incident response</h3>
+        <h3>9.1 Incident response</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Incidents</b>, under Operations.</dd></dl>
         <p>An incident lists the parties who may need to be told and the deadline for each, from your company profile and what the incident involves: your cyber insurer, data protection authorities under GDPR, NIS2 and DORA authorities, the SEC, HHS, NY DFS, card brands, US states and customers.</p>
         <ol class="steps">
           <li>Open <b>Incidents</b> and click <b>Record an incident</b>. Choose its kind and severity, enter when you became aware and what it involves, then click <b>Start the response</b>.</li>
@@ -280,283 +850,66 @@
       </section>
 
       <section class="guide-section" id="calendar-reports">
-        <h3>Calendar and reports</h3>
-        <p>The calendar lists recurring activities from your safeguards (access reviews, restore tests, training, penetration tests), vendor reviews and policy reviews.</p>
+        <h3>9.2 Calendar and reports</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Calendar</b> and <b>Reports</b>, under Operations.</dd></dl>
+        <p>The Calendar lists every recurring activity: those from your safeguards (access reviews, restore tests, training, penetration tests), vendor and policy reviews, contract commitments and coming standards dates.</p>
         <ol class="steps">
           <li>Open <b>Calendar</b>. Items are grouped into overdue, due in 30 days and later.</li>
           <li>When an activity is done, set the date and click <b>Done</b>.</li>
-          <li>Open <b>Reports</b> and click <b>Create report</b> for the security posture report, or <b>Create workbook</b> for the readiness workbook. Print the report to PDF from your browser.</li>
+          <li>Open <b>Reports</b> and click the button of the document you need, from the table below.</li>
         </ol>
-        <p>The command line does the same: <code>qa program status</code>, <code>qa program report --out reports</code>, <code>qa program policies</code>.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Report</th><th>Button</th><th>For</th></tr></thead>
+          <tbody>
+            <tr><td>Security posture report</td><td><b>Create report</b></td><td>Leadership and the board. Print it to PDF from your browser.</td></tr>
+            <tr><td>Compliance readiness workbook</td><td><b>Create workbook</b></td><td>Auditors: every framework, your safeguards and the Statement of Applicability.</td></tr>
+            <tr><td>Security policies</td><td><b>Write policies</b></td><td>All seventeen policies as Word, HTML and Markdown.</td></tr>
+            <tr><td>Customer trust pack</td><td><b>Open trust pack</b></td><td>Customers. See <a href="#trust-pack">6.6</a>.</td></tr>
+            <tr><td>Audit package</td><td><b>Create package</b></td><td>Auditors. See <a href="#evidence">7.5</a>.</td></tr>
+            <tr><td>Trust center website</td><td><b>Build site</b></td><td>Customers. See <a href="#privacy-ai">7.6</a>.</td></tr>
+            <tr><td>Privacy and AI registers</td><td><b>Export registers</b></td><td>Records of processing and the AI inventory in one workbook.</td></tr>
+            <tr><td>Training and acknowledgements</td><td><b>Create report</b></td><td>Auditors: who signed which policy and who completed training.</td></tr>
+          </tbody>
+        </table></div>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/calendar-reports.jpg"><source src="assets/guide/calendar-reports.mp4" type="video/mp4"></video><figcaption>Calendar and reports</figcaption></figure>
       </section>
 
-      <h2 class="guide-cat">Evidence and operations</h2>
-
-      <section class="guide-section" id="team-workspace">
-        <h3>Team workspace and My work</h3>
-        <p>The program can live in a folder your team shares, so everyone with the app works on the same program.</p>
-        <ol class="steps">
-          <li>Open <b>Company profile</b> and find <b>Team workspace</b>.</li>
-          <li>Enter your name for the activity log, click <b>Choose folder</b> beside Program folder and pick a shared or synced folder (OneDrive, Google Drive, Dropbox or a network drive), then click <b>Save workspace</b>. The program is copied there.</li>
-          <li>On each other computer, choose the same folder. Saves are locked while they are written, so two people never overwrite each other.</li>
-          <li>Open <b>My work</b> to see the safeguards, risks, vendor reviews, access reviews and incidents whose owner field has your name.</li>
-          <li>Open <b>Activity log</b> (in the menu, or the link at the top of the Team workspace card) to see every change with the time and the person's name. Choose a person under <b>Show changes by</b> to see only theirs.</li>
-        </ol>
-        <figure class="guide-clip"><img src="assets/app/overview-light.webp" alt="The overview with My work and Activity log in the menu, and the evidence, findings, training, access review and check figures" width="3200" height="2000" loading="lazy"><figcaption>My work and the overview</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="evidence">
-        <h3>Evidence and the audit package</h3>
-        <p>Evidence files are copied into the program folder, under the safeguard they prove, with a SHA-256 checksum and an optional expiry date.</p>
-        <ol class="steps">
-          <li>Open <b>Evidence</b>, choose the safeguard, give the file a title and, for things like certificates or reports, an expiry date. Click <b>Choose a file and add it</b>. You can also attach a file from a safeguard's panel on the <b>Safeguards</b> page.</li>
-          <li>The <b>Covered</b> figure shows how many safeguards marked in place have current evidence. Expired files are marked.</li>
-          <li>Click <b>Create audit package</b>. The zip holds the readiness workbook, Statement of Applicability, policies, risk register, vendors, findings, access reviews, staff records, registers, the activity log and every evidence file, with an index of checksums.</li>
-        </ol>
-        <figure class="guide-clip"><img src="assets/app/evidence-light.webp" alt="The Evidence page with files per safeguard, coverage and the audit package button" width="3200" height="2000" loading="lazy"><figcaption>Evidence</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="automated-checks">
-        <h3>Automated checks</h3>
-        <p>Checks collect evidence for you. Domain and GitHub checks run again by themselves every week while the app is open; identity and device checks read the exports you download from your admin consoles.</p>
-        <ol class="steps">
-          <li>Open <b>Automated checks</b>. Under <b>Domain security</b>, add your domains and click <b>Check now</b>. Each domain gets a grade from A to F for SPF, DKIM, DMARC, MTA-STS, DNSSEC, CAA, its certificate, TLS versions, the HTTPS redirect and security headers.</li>
-          <li>Under <b>GitHub</b>, enter your organization and a fine-grained read-only token, then click <b>Check now</b>. The token is kept in your system keychain.</li>
-          <li>Under <b>Identity provider</b> and <b>Devices</b>, click <b>Choose export</b> and pick the user or device export from Okta, Entra ID, Google Workspace, Intune, Jamf or Kandji.</li>
-          <li><b>What the checks say about your safeguards</b> lists the status each result points to. Click <b>Set these statuses</b> to apply them.</li>
-        </ol>
-        <p>From a scheduled task or cron job: <code>qa program run-checks</code>.</p>
-        <figure class="guide-clip"><img src="assets/app/monitoring-light.webp" alt="Automated checks for domains, GitHub, the identity provider and devices" width="3200" height="2000" loading="lazy"><figcaption>Automated checks</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="vulnerabilities">
-        <h3>Vulnerabilities</h3>
-        <table class="guide-table"><thead><tr><th>Severity</th><th>Fix by</th></tr></thead><tbody><tr><td>On CISA's Known Exploited list</td><td>7 days</td></tr><tr><td>Critical</td><td>14 days</td></tr><tr><td>High</td><td>30 days</td></tr><tr><td>Medium</td><td>90 days</td></tr><tr><td>Low</td><td>180 days</td></tr></tbody></table>
-        <ol class="steps">
-          <li>Export the scan from Nessus, Tenable, Qualys, Microsoft Defender or OpenVAS as CSV or Excel.</li>
-          <li>Open <b>Vulnerabilities</b> and click <b>Import a scan</b>. New findings are added; findings missing from a newer scan of the same scanner and asset are marked fixed.</li>
-          <li>Click <b>Fixed</b> when a finding is resolved, or <b>Accept risk</b> and write why.</li>
-          <li><b>Update known exploited list</b> downloads CISA's catalog and shortens the deadline of any finding on it.</li>
-        </ol>
-        <figure class="guide-clip"><img src="assets/app/vulns-light.webp" alt="Scanner findings with severity and fix-by dates" width="3200" height="2000" loading="lazy"><figcaption>Vulnerabilities</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="access-reviews">
-        <h3>Access reviews</h3>
-        <ol class="steps">
-          <li>Export the user list from the system you are reviewing (Okta, Microsoft Entra ID, Google Workspace, AWS IAM, GitHub or any admin page) as CSV or Excel.</li>
-          <li>Open <b>Access reviews</b>, enter the system and reviewer, and click <b>Choose the user export</b>.</li>
-          <li>Administrators, accounts without MFA, accounts unused for 90 days, people marked as left and accounts not in the staff list are flagged. Choose <b>Keep</b>, <b>Change</b> or <b>Revoke</b> for each account. <b>Keep all unflagged accounts</b> decides the rest at once.</li>
-          <li>Click <b>Complete the review</b>. The record is saved as evidence and the next review appears on the calendar.</li>
-        </ol>
-        <figure class="guide-clip"><img src="assets/app/access-light.webp" alt="An access review with flagged accounts and keep, change or revoke decisions" width="3200" height="2000" loading="lazy"><figcaption>Access reviews</figcaption></figure>
-      </section>
-
       <section class="guide-section" id="people-training">
-        <h3>People and training</h3>
+        <h3>9.3 People and training</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>People and training</b>, under Operations.</dd></dl>
         <ol class="steps">
           <li>Open <b>People and training</b>. Click <b>Import staff list</b> (CSV or Excel with names and emails) or <b>Add a person</b>.</li>
-          <li>Tick the people who signed a policy, choose the policy and date, and click <b>Record signatures</b>. Only approved policies can be signed, by version.</li>
-          <li>Tick the people who completed training, choose the course and click <b>Record training</b>. Security awareness is due again after twelve months.</li>
+          <li>To record policy signatures, tick the people who signed, choose the policy and date, and click <b>Record signatures</b>. Only approved policies can be signed, by version.</li>
+          <li>To record training, tick the people who completed it, choose the course and click <b>Record training</b>. Security awareness training is due again after twelve months.</li>
           <li><b>Staff report</b> saves the records in Excel for the auditor.</li>
         </ol>
         <figure class="guide-clip"><img src="assets/app/people-light.webp" alt="Staff with training state and missing policy signatures" width="3200" height="2000" loading="lazy"><figcaption>People and training</figcaption></figure>
       </section>
 
-      <section class="guide-section" id="privacy-ai">
-        <h3>Privacy, AI and the trust center</h3>
+      <section class="guide-section" id="automated-checks">
+        <h3>9.4 Automated checks</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Automated checks</b>, under Operations.</dd></dl>
+        <p>Checks collect evidence for you. Domain and GitHub checks run again every week while the app is open. Identity and device checks read the exports you download from your admin consoles.</p>
         <ol class="steps">
-          <li>Open <b>Privacy and AI</b>. Under <b>Records of processing</b>, add each way you use personal data with its purpose, lawful basis, data, recipients, processors and retention. Tick the DPIA criteria that apply; two or more mean a data protection impact assessment is likely required.</li>
-          <li>Under <b>AI inventory</b>, add every AI tool staff use and every AI feature you build, with its owner, data, risk level, whether people review its output and whether the supplier trains on your data.</li>
-          <li><b>Export registers</b> saves both in Excel.</li>
-          <li>In <b>Vendors</b>, tick <b>List as a subprocessor</b> for vendors that process customer data. In <b>Company profile</b>, type only the certifications and audits you actually hold.</li>
-          <li>In <b>Reports</b>, click <b>Build site</b> under <b>Trust center website</b>. Upload the folder to any static host.</li>
+          <li>Under <b>Domain security</b>, add your domains and click <b>Check now</b>. Each domain gets a grade from A to F for its email and web security settings: SPF, DKIM, DMARC, MTA-STS, DNSSEC, CAA, its certificate, TLS versions, the HTTPS redirect and security headers.</li>
+          <li>Under <b>GitHub</b>, enter your organization and a fine-grained read-only token, then click <b>Check now</b>. The token is kept in your system keychain.</li>
+          <li>Under <b>Identity provider</b> and <b>Devices</b>, click <b>Choose export</b> and pick the user or device export from Okta, Entra ID, Google Workspace, Intune, Jamf or Kandji.</li>
+          <li>Under <b>What the checks say about your safeguards</b>, read the status each result points to, and click <b>Set these statuses</b> to apply them.</li>
         </ol>
-        <figure class="guide-clip"><img src="assets/app/privacy-light.webp" alt="Records of processing with lawful basis, DPIA screening and gaps" width="3200" height="2000" loading="lazy"><figcaption>Privacy and AI</figcaption></figure>
+        <p>To run the checks from a scheduled task or cron job, use <code>qa program run-checks</code>.</p>
+        <figure class="guide-clip"><img src="assets/app/monitoring-light.webp" alt="Automated checks for domains, GitHub, the identity provider and devices" width="3200" height="2000" loading="lazy"><figcaption>Automated checks</figcaption></figure>
       </section>
 
-      <h2 class="guide-cat">Your approved answers</h2>
-
-      <section class="guide-section" id="create-library">
-        <h3>Create your answer library</h3>
-        <p>Your library is one spreadsheet of answers your team has approved. The app only ever uses these answers.</p>
-        <ol class="steps">
-          <li>On the Workspace page, click <b>Create a new one</b> under Your approved answers.</li>
-          <li>The file <code>my_approved_answers.csv</code> is created in your results folder, and the folder opens.</li>
-          <li>Open the file in Excel and add one row per approved answer, using the columns below. Replace the example row.</li>
-          <li>Save the file as CSV or Excel. The Workspace page now shows your library. To use a different file later, click <b>Change</b>.</li>
-        </ol>
-        <div class="table-wrap"><table class="guide-table">
-          <thead><tr><th>Column</th><th>What to enter</th></tr></thead>
-          <tbody>
-            <tr><td><code>id</code></td><td>A stable reference for the answer, for example ENC-001.</td></tr>
-            <tr><td><code>topic</code></td><td>A short topic, for example Encryption.</td></tr>
-            <tr><td><code>question</code></td><td>The question this answer responds to.</td></tr>
-            <tr><td><code>answer</code></td><td>The exact text your security owner approved.</td></tr>
-            <tr><td><code>evidence_ref</code></td><td>Where the proof is kept, for example a policy section or audit report.</td></tr>
-            <tr><td><code>approved_by</code>, <code>approved_at</code></td><td>Who approved the answer and the date, as YYYY-MM-DD.</td></tr>
-            <tr><td><code>expires_at</code></td><td>Optional. After this date the answer is no longer used.</td></tr>
-            <tr><td><code>keywords</code></td><td>Optional. Extra words that help the app find this answer.</td></tr>
-            <tr><td><code>owner</code></td><td>Optional. The person or team who keeps the answer current.</td></tr>
-            <tr><td><code>applies_to</code></td><td>Optional. The product, region or environment where the answer is true.</td></tr>
-            <tr><td><code>shareable</code></td><td>Optional. <code>yes</code> only if the answer can go in a customer trust pack. Otherwise it stays private.</td></tr>
-          </tbody>
-        </table></div>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/create-library.jpg"><source src="assets/guide/create-library.mp4" type="video/mp4"></video><figcaption>Create your answer library</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="build-library">
-        <h3>Build your library from past questionnaires</h3>
-        <p>If your team has completed questionnaires before, recover those answers instead of typing them again.</p>
-        <ol class="steps">
-          <li>Open <b>Build your library</b>.</li>
-          <li>Click the card and choose a completed questionnaire in Excel format (<code>.xlsx</code> or <code>.xlsm</code>).</li>
-          <li>Click <b>Recover answers</b>. The answers are saved to <code>approval_candidates.csv</code> in your results folder.</li>
-          <li>Open that file in Excel. For each answer you accept, set <code>decision</code> to <code>APPROVED</code> and fill in <code>approved_by</code>, <code>approved_at</code> and <code>evidence_ref</code>.</li>
-          <li>Use the file as your library. Rows that are not marked <code>APPROVED</code> are never used.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/build-library.jpg"><source src="assets/guide/build-library.mp4" type="video/mp4"></video><figcaption>Build your library from past questionnaires</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="library-health">
-        <h3>Check library health</h3>
-        <p>Check the library itself before a busy period, and whenever answers change.</p>
-        <ol class="steps">
-          <li>Open <b>Library health</b> and choose your library.</li>
-          <li>Click <b>Check library</b>.</li>
-          <li>Read the counts: active, shareable, expiring within 30 days, expired, and set aside.</li>
-          <li>Work through each note. Renew expired approvals, resolve answers that contradict each other, and fix rows that were set aside.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/library-health.jpg"><source src="assets/guide/library-health.mp4" type="video/mp4"></video><figcaption>Check library health</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="guard-terms">
-        <h3>Guard terms</h3>
-        <p>Guard terms are words your team wants treated like certifications, such as a regulation or a service level. An answer that uses one is only accepted if your approved answers support it.</p>
-        <ol class="steps">
-          <li>Create a text file named <code>guard_terms.txt</code> in the same folder as your library.</li>
-          <li>Write one term per line. Lines that start with <code>#</code> are ignored.</li>
-          <li>Open <b>Library health</b> and click <b>Check library</b>. The terms found are listed under the notes.</li>
-          <li>From now on, an answer that uses a guard term your approved answers do not support is marked <b>At risk</b>, in review and in the check before sending.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/guard-terms.jpg"><source src="assets/guide/guard-terms.mp4" type="video/mp4"></video><figcaption>Guard terms</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="library-atlas">
-        <h3>The library atlas</h3>
-        <p>The Workspace page shows your approved answers as an atlas. Each point is one answer, and answers on the same topic sit together in a band with the topic name beside it.</p>
-        <ol class="steps">
-          <li>Drag the atlas to turn it.</li>
-          <li>Point at an answer to see its question. Click it to open a card with the full answer, its evidence reference, who approved it and when, its expiry date, whether it is shareable, and how many questions in the last run used it.</li>
-          <li>Click <b>Ask Intellinaire</b> on the card to open the chat with a question about that answer. See <a href="#intellinaire">Intellinaire, the assistant</a>.</li>
-          <li>Click a topic below the atlas to show only its answers. Click it again to show all.</li>
-          <li>Type in <b>Find an answer</b> to highlight every answer that contains the text.</li>
-          <li>Use the <b>+</b> and <b>&minus;</b> buttons to zoom, or hold <kbd>Ctrl</kbd> and scroll. The last button resets the view.</li>
-        </ol>
-        <p>Expired answers are drawn as rings and answers set aside are drawn smaller and grey. During a run, each question travels to the answers it used, in the color of its result.</p>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/library-atlas.jpg"><source src="assets/guide/library-atlas.mp4" type="video/mp4"></video><figcaption>The library atlas</figcaption></figure>
-      </section>
-
-      <h2 class="guide-cat">Answering questionnaires</h2>
-
-      <section class="guide-section" id="answer-questionnaire">
-        <h3>Answer a questionnaire</h3>
-        <ol class="steps">
-          <li>Open <b>Answer a questionnaire</b>.</li>
-          <li>Click the first card and choose the buyer's questionnaire, in Excel or CSV format, exactly as they sent it. It needs a column named like Question, Requirement or Control.</li>
-          <li>Click the second card and choose your approved answers.</li>
-          <li>Check <b>Save results in</b>. Click <b>Change</b> to choose another folder.</li>
-          <li>Click <b>Answer questionnaire</b> and wait for the run to finish.</li>
-          <li>Click <b>Open report</b> to see every question with its status and evidence, or <b>Review answers</b> to work through them in the app.</li>
-        </ol>
-        <p>Each question receives one status:</p>
-        <div class="table-wrap"><table class="guide-table">
-          <thead><tr><th>Status</th><th>Meaning</th><th>What to do</th></tr></thead>
-          <tbody>
-            <tr><td>Matched</td><td>Your approved answer, copied word for word.</td><td>Check that it fits the buyer's wording.</td></tr>
-            <tr><td>Drafted</td><td>Written by the AI model from approved evidence and checked. Only with AI drafting on.</td><td>Read it against the cited evidence.</td></tr>
-            <tr><td>Suggested</td><td>Related approved answers were found, but no draft was written.</td><td>Pick or combine the suggested answers.</td></tr>
-            <tr><td>Needs evidence</td><td>No approved answer covers the question. Nothing was made up.</td><td>Ask the owner for an approved answer and add it to your library.</td></tr>
-            <tr><td>Legal review</td><td>A contract, liability or legal question. Never drafted.</td><td>Send it to whoever owns contracts.</td></tr>
-            <tr><td>Flagged</td><td>The cell contains instructions or a formula, so it was not processed.</td><td>Read the cell yourself and answer it.</td></tr>
-            <tr><td>Draft blocked</td><td>An AI draft claimed more than the evidence says, so it was discarded.</td><td>Write the answer from the listed evidence.</td></tr>
-          </tbody>
-        </table></div>
-        <p>The results folder contains a filled copy of the buyer's workbook (the original is never changed), the review report, a review queue and a list of missing evidence.</p>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/answer-questionnaire.jpg"><source src="assets/guide/answer-questionnaire.mp4" type="video/mp4"></video><figcaption>Answer a questionnaire</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="review-and-edit">
-        <h3>Review and edit answers</h3>
-        <ol class="steps">
-          <li>Open <b>Review and edit</b>, or click <b>Review answers</b> after a run.</li>
-          <li>Use the filters (All, Needs a person, Drafted, Matched, Edited) or type in the search box to find questions.</li>
-          <li>Select a question. Its answer appears beside the approved evidence it comes from.</li>
-          <li>Edit the answer. The verdict under it updates as you type.</li>
-          <li>Use <b>Use approved wording</b> to put back the approved text, <b>Clear</b> to empty the answer, or <b>Revert to original</b> to undo your edits.</li>
-        </ol>
-        <div class="table-wrap"><table class="guide-table">
-          <thead><tr><th>Verdict</th><th>Meaning</th></tr></thead>
-          <tbody>
-            <tr><td>Approved wording</td><td>Exactly your approved answer.</td></tr>
-            <tr><td>Consistent</td><td>Edited wording that stays within your approved evidence.</td></tr>
-            <tr><td>Not in library</td><td>Nothing in your library covers the answer, so it cannot be checked.</td></tr>
-            <tr><td>Legal to confirm</td><td>A legal or contractual question has an answer. Confirm counsel approved it.</td></tr>
-            <tr><td>At risk</td><td>The answer claims something your approved answers do not support.</td></tr>
-            <tr><td>Unanswered</td><td>No answer has been entered yet.</td></tr>
-          </tbody>
-        </table></div>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/review-and-edit.jpg"><source src="assets/guide/review-and-edit.mp4" type="video/mp4"></video><figcaption>Review and edit answers</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="export-final">
-        <h3>Export the final file</h3>
-        <ol class="steps">
-          <li>In <b>Review and edit</b>, click <b>Export final file</b>.</li>
-          <li>The app writes <code>final_answers.csv</code> in a folder named <code>final</code>. For an Excel questionnaire it also writes <code>final_questionnaire.xlsx</code>, a copy of the buyer's workbook with your final answers. The buyer's original file is never changed.</li>
-          <li>Every answer is checked once more. The result says whether the file is ready to send and lists anything to fix.</li>
-          <li>Send the final file to the buyer yourself. The app never sends anything.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/export-final.jpg"><source src="assets/guide/export-final.mp4" type="video/mp4"></video><figcaption>Export the final file</figcaption></figure>
-      </section>
-
-      <section class="guide-section" id="check-before-sending">
-        <h3>Check before sending</h3>
-        <p>Use this for a final file that was edited outside the app, for example by colleagues in Excel.</p>
-        <ol class="steps">
-          <li>Open <b>Check before sending</b>.</li>
-          <li>Choose the final questionnaire and your approved answers.</li>
-          <li>Click <b>Run the check</b>.</li>
-          <li>Fix every answer marked <b>At risk</b>, then run the check again until the file is ready to send.</li>
-          <li>Click <b>Open pre-send report</b> to keep a record of the check with the questionnaire. New wording your team wrote is saved to <code>library_candidates.csv</code>, ready to approve into your library.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/check-before-sending.jpg"><source src="assets/guide/check-before-sending.mp4" type="video/mp4"></video><figcaption>Check before sending</figcaption></figure>
-      </section>
-
-      <h2 class="guide-cat">Sharing with customers</h2>
-
-      <section class="guide-section" id="trust-pack">
-        <h3>Customer trust pack</h3>
-        <p>A trust pack is a security overview page for customers, built only from answers you mark as shareable.</p>
-        <ol class="steps">
-          <li>In your library, set <code>shareable</code> to <code>yes</code> for each answer that is safe to share.</li>
-          <li>Open <b>Customer trust pack</b>, choose your library and enter your company name as customers know it.</li>
-          <li>Click <b>Build trust pack</b>. Private and expired answers are left out automatically.</li>
-          <li>Click <b>Open trust pack</b> and read it before sending it. The page works offline and makes no network requests.</li>
-        </ol>
-        <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/trust-pack.jpg"><source src="assets/guide/trust-pack.mp4" type="video/mp4"></video><figcaption>Customer trust pack</figcaption></figure>
-      </section>
-
-      <h2 class="guide-cat">Intellinaire</h2>
-      <p class="guide-cat-lede">AI drafting is optional. Without it, answers come only from your library. With it, questions that only partly match your library get a drafted answer, written from the approved answers it cites. Every draft is checked against those answers before you see it, and a draft that claims more is discarded.</p>
+      <h2 class="guide-cat">10. Intellinaire and AI</h2>
+      <p class="guide-cat-lede">AI is optional. Without it, answers come only from your library. With it, questions that only partly match your library get a drafted answer, written from the approved answers it cites and checked against them before you see it. A draft that claims more is discarded.</p>
 
       <section class="guide-section" id="ai-local">
-        <h3>AI on your computer</h3>
-        <p>A model on your own computer keeps every question on that computer. You can use llama.cpp, Ollama or LM Studio.</p>
+        <h3>10.1 AI on your computer</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>AI drafting</b>, under Intellinaire, <b>On this computer</b>.</dd><dt>You need</dt><dd>llama.cpp, Ollama or LM Studio, installed and running with a model.</dd></dl>
+        <p>A model on your own computer keeps every question on that computer.</p>
         <ol class="steps">
           <li>Start the model server. For example: <code>ollama run llama3.2</code> for Ollama, the local server in LM Studio, or <code>llama-server -m your-model.gguf --host 127.0.0.1 --port 8089 -c 8192</code> for llama.cpp.</li>
-          <li>In the app, open <b>AI drafting</b> and choose the matching card under On this computer.</li>
+          <li>In the app, open <b>AI drafting</b> and click the matching card under <b>On this computer</b>.</li>
           <li>Check the <b>Address</b> of the server. Enter the model name, or click <b>Load list</b> and choose one.</li>
           <li>Click <b>Test connection</b>. The model answers one test question.</li>
           <li>Click <b>Use this model</b>. Your next questionnaire is answered with drafting on.</li>
@@ -566,11 +919,12 @@
       </section>
 
       <section class="guide-section" id="ai-cloud">
-        <h3>AI with a cloud service</h3>
-        <p>You can use your own key for OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter or another OpenAI-compatible service. Only the question and up to three matching approved answers are sent, and only after you allow it.</p>
+        <h3>10.2 AI with a cloud service</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>AI drafting</b>, <b>Cloud services</b>.</dd><dt>You need</dt><dd>Your own API key for OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter or another OpenAI-compatible service.</dd></dl>
+        <p>Only the question and up to three matching approved answers are sent, and only after you allow it. The service bills you directly for its use.</p>
         <ol class="steps">
-          <li>Open <b>AI drafting</b> and choose the service under Cloud services.</li>
-          <li>Paste your API key and click <b>Save key</b>. The key is stored on this computer only, encrypted with your Windows account on Windows. You can also set it in an environment variable, such as <code>ANTHROPIC_API_KEY</code>.</li>
+          <li>Open <b>AI drafting</b> and click the service under <b>Cloud services</b>.</li>
+          <li>Paste your API key and click <b>Save key</b>. The key is stored on this computer only. You can instead set it in an environment variable, such as <code>ANTHROPIC_API_KEY</code>.</li>
           <li>Enter the model name, or click <b>Load list</b> and choose one.</li>
           <li>Tick the box that allows sending questions and matching approved answers to that service.</li>
           <li>Click <b>Test connection</b>, then <b>Use this model</b>.</li>
@@ -581,96 +935,184 @@
       </section>
 
       <section class="guide-section" id="ai-off">
-        <h3>Turn AI drafting off</h3>
+        <h3>10.3 Turn AI drafting off</h3>
         <ol class="steps">
           <li>Open <b>AI drafting</b>. <b>In use now</b> shows the model that drafts answers.</li>
-          <li>Click <b>Turn off AI</b>. From now on, answers come only from your approved library.</li>
+          <li>Click <b>Turn off AI</b>. From then on, answers come only from your approved library.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/ai-off.jpg"><source src="assets/guide/ai-off.mp4" type="video/mp4"></video><figcaption>Turn AI drafting off</figcaption></figure>
       </section>
 
-      <section class="guide-section" id="intellinaire">
-        <h3>Intellinaire, the assistant</h3>
-        <p>Intellinaire is the assistant built into the app. It answers questions about the app and your work, prepares changes for you to approve, and helps with anything else, such as writing, analysis or code. It uses the model you set up on the AI drafting page, on your computer or in the cloud.</p>
+      <section class="guide-section" id="mcp">
+        <h3>10.4 Connect an AI assistant (MCP)</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>AI drafting</b>, the <b>AI assistants (MCP)</b> card at the bottom of the page.</dd><dt>You need</dt><dd>An assistant that supports MCP, such as Claude Desktop, ChatGPT desktop or Cursor, on the same computer.</dd></dl>
+        <p>An assistant connected this way can search your approved answers, get the answer the app would give to a question, run Truth Check and read your readiness. It can propose new wording, which waits for your approval. The connection runs only while the assistant uses it, talks only to that assistant, uses no network, and is off until you turn it on.</p>
         <ol class="steps">
-          <li>Set up a model on the <b>AI drafting</b> page. See <a href="#ai-local">AI on your computer</a> or <a href="#ai-cloud">AI with a cloud service</a>.</li>
-          <li>Open <b>Chat</b> under Intellinaire in the menu, or click <b>Ask Intellinaire</b> near the bottom of the menu on any page. You can also press <kbd>Ctrl</kbd>, <kbd>Shift</kbd> and <kbd>I</kbd>.</li>
-          <li>Type a question in the message box and press <kbd>Enter</kbd>. Press <kbd>Shift</kbd> and <kbd>Enter</kbd> for a new line.</li>
+          <li>Open <b>AI drafting</b> and scroll to <b>AI assistants (MCP)</b>.</li>
+          <li>Tick <b>Allow AI assistants to use Questionnaire Autopilot</b>. Setup text for your computer appears below.</li>
+          <li>For Claude Desktop, click <b>Copy</b> beside <b>Claude Desktop: add to claude_desktop_config.json</b> and add the text to that file. For Cursor, copy the text for <code>.cursor/mcp.json</code>. For any other assistant, copy the command under <b>Any other MCP client</b>.</li>
+          <li>Restart the assistant. It now lists Questionnaire Autopilot among its tools.</li>
+          <li>When the card shows proposals from assistants waiting for review, click <b>Open proposals</b> and approve them as described in <a href="#approve-proposals">6.3</a>.</li>
+          <li>Each use by an assistant is listed in the Activity log. To stop all access, untick the box.</li>
+        </ol>
+        <figure class="guide-clip"><img src="assets/guide/ai-drafting.webp" alt="The AI drafting page: models on this computer, cloud services, the selected model's settings and the AI assistants (MCP) card" width="3200" height="2000" loading="lazy"><figcaption>AI drafting, with the AI assistants (MCP) card at the bottom</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="intellinaire">
+        <h3>10.5 Intellinaire, the assistant</h3>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Chat</b>, under Intellinaire, or <b>Ask Intellinaire</b> at the bottom of the menu.</dd><dt>You need</dt><dd>A model set up on the AI drafting page (<a href="#ai-local">10.1</a> or <a href="#ai-cloud">10.2</a>).</dd></dl>
+        <p>Intellinaire answers questions about the app and your work, prepares changes for you to approve, and helps with other work, such as writing or analysis. It knows which page you came from and which question you selected on the Review page, so "Improve this answer" refers to that question.</p>
+        <h4>Ask a question</h4>
+        <ol class="steps">
+          <li>Open <b>Chat</b>, click <b>Ask Intellinaire</b>, or press <kbd>Ctrl</kbd>, <kbd>Shift</kbd> and <kbd>I</kbd>.</li>
+          <li>Type your question and press <kbd>Enter</kbd>. Press <kbd>Shift</kbd> and <kbd>Enter</kbd> for a new line.</li>
           <li>Each step Intellinaire takes, such as reading the review list or searching your library, is listed above its reply. Click a step to see what it read.</li>
-          <li>Ask a follow-up question in the same conversation. Intellinaire keeps the context of the whole conversation.</li>
+          <li>Ask follow-up questions in the same conversation; it keeps the context.</li>
           <li>To stop a reply, click the red stop button. Point at a reply to copy it or have it written again. Point at your own message to edit it and send it again.</li>
         </ol>
-        <p>Intellinaire knows which page you came from and which question you had selected on the Review page, so a question such as "Improve this answer" refers to that question.</p>
-        <p>The circle next to the model name shows how much of the model's memory the conversation uses. When it fills up, older messages are summarized automatically, so long conversations keep their context.</p>
+        <p>The circle next to the model name shows how much of the model's memory the conversation uses. When it fills up, older messages are summarized automatically.</p>
         <h4>Changes and approvals</h4>
-        <p>Intellinaire can prepare these changes: a new answer for a question in the review, a new or updated answer in your library, guard terms, settings such as the company name or appearance, and tasks such as running the sample company or building the trust pack. It never makes a change by itself.</p>
+        <p>Intellinaire can prepare a new answer for a question in the review, a new or updated answer in your library, guard terms, settings such as the company name or appearance, and tasks such as running the sample company or building the trust pack. It never makes a change by itself.</p>
         <ol class="steps">
           <li>Ask for the change, for example "Improve the answer to Q12 using only approved evidence" or "Add Salesforce to the guard terms".</li>
-          <li>A <b>Proposed change</b> card appears in the reply. For an answer, it shows the new wording marked against the current answer and the claim guard's verdict.</li>
+          <li>A <b>Proposed change</b> card appears in the reply. For an answer, it shows the new wording marked against the current answer, with the claim guard's verdict.</li>
           <li>Click <b>Approve</b> to apply the change, or <b>Reject</b> to leave everything as it is.</li>
-          <li>The card then shows what was done. For an answer edit, export the final file from the Review page to write it to the buyer's file.</li>
+          <li>For an answer edit, export the final file from the Review page to write it into the customer's file.</li>
         </ol>
         <p class="guide-note">Library changes work with CSV libraries. Before a library file is changed, the previous version is saved beside it with the date and time in its name.</p>
         <h4>Files, images and web search</h4>
         <ol class="steps">
           <li>To attach a file, click the paperclip button, drag the file onto the chat, or paste it. Excel, Word, PDF, CSV, text and code files up to 8 MB can be attached.</li>
           <li>To attach an image, click the picture button, drag it in, or paste a screenshot. Models that accept images can read it.</li>
-          <li>To let Intellinaire search the web for one message, click <b>Search the web</b> before you send. Sources it used are listed under the reply. Click one to open it in your browser.</li>
-          <li>For full web results, open <b>Chat settings</b> (the button at the top right of the chat) and add a Brave Search or Tavily API key. Without a key, a basic search is used. Claude models use their own web search.</li>
+          <li>To let Intellinaire search the web for one message, click <b>Search the web</b> before you send. The sources it used are listed under the reply.</li>
+          <li>For fuller web results, open <b>Chat settings</b> at the top right of the chat and add a Brave Search or Tavily API key. Without a key, a basic search is used.</li>
         </ol>
         <p class="guide-note">With a cloud model, the app asks once for your permission before the first message. Your messages, attached files and the app details Intellinaire reads are then sent to that service. You can withdraw the permission in Chat settings. API keys are never sent to a model.</p>
         <h4>Manage conversations</h4>
         <ol class="steps">
           <li>Click <b>New chat</b> at the top of the conversation list, or press <kbd>Ctrl</kbd>, <kbd>Shift</kbd> and <kbd>O</kbd>.</li>
-          <li>Conversations are grouped by date: Today, Yesterday, Previous 7 days, Previous 30 days and Older. The date and time of the last message is shown under each title.</li>
-          <li>Type in <b>Search conversations</b> to find one by its title or last message.</li>
-          <li>Point at a conversation and click the three dots to <b>Rename</b> it, <b>Pin</b> it to the top, <b>Copy as Markdown</b>, or <b>Delete</b> it. Delete asks you to confirm.</li>
-          <li>To use a different model for one conversation, click the model name at the top right and choose another. Models are set up on the AI drafting page.</li>
+          <li>Find a conversation in the list, grouped by date, or type in <b>Search conversations</b>.</li>
+          <li>Point at a conversation and click the three dots to <b>Rename</b> it, <b>Pin</b> it to the top, <b>Copy as Markdown</b> or <b>Delete</b> it.</li>
+          <li>To use a different model for one conversation, click the model name at the top right and choose another.</li>
         </ol>
-        <p class="guide-note">Conversations and attached files are stored on your computer only, in the <code>chats</code> folder inside the settings folder.</p>
-        <p class="guide-note">While the model writes, the video plays at five times normal speed and says so on screen.</p>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/intellinaire-chat.jpg"><source src="assets/guide/intellinaire-chat.mp4" type="video/mp4"></video><figcaption>Intellinaire, the assistant</figcaption></figure>
       </section>
 
-      <h2 class="guide-cat">More</h2>
+      <h2 class="guide-cat">11. Reference</h2>
 
       <section class="guide-section" id="command-line">
-        <h3>Command line</h3>
-        <p>Every task is also available as a command, for scripts and scheduled jobs. The command line is part of the installed app and uses the same license, so activate the app first.</p>
+        <h3>11.1 Command line</h3>
+        <p>Every main task is also available as a command, for scripts and scheduled jobs. The command line is part of the installed app and uses the same license, so activate the app first.</p>
         <ol class="steps">
-          <li>Open a terminal. On Windows, open a new Command Prompt or PowerShell window after installing; the installer adds <code>qa</code> to your path.</li>
-          <li>Run <code>qa self-test</code> to confirm everything works. On Linux, use <code>questionnaire-autopilot</code> in place of <code>qa</code> after installing the <code>.deb</code>, or the path of the AppImage file.</li>
-          <li>Run the command for the task you need, from the table below. Each command writes its results to the folder given after <code>--out</code>.</li>
+          <li>Open a terminal. On Windows, open a new Command Prompt or PowerShell window after installing; the installer adds <code>qa</code> to your path. On Linux, use <code>questionnaire-autopilot</code> in place of <code>qa</code> after installing the <code>.deb</code>, or the path of the AppImage file.</li>
+          <li>Run <code>qa self-test</code> to confirm everything works. It runs 34 built-in checks.</li>
+          <li>Run the command for the task you need, from the tables below. Commands that write files save them in the folder given after <code>--out</code>. Add <code>--help</code> to any command to list its options.</li>
         </ol>
+        <h4>Questionnaires and the library</h4>
         <div class="table-wrap"><table class="guide-table">
           <thead><tr><th>Command</th><th>What it does</th></tr></thead>
           <tbody>
-            <tr><td><code>qa self-test</code></td><td>Runs the 22 built-in checks.</td></tr>
             <tr><td><code>qa demo</code></td><td>Runs the fictional sample company.</td></tr>
             <tr><td><code>qa init-library my_answers.csv</code></td><td>Creates a library from the template.</td></tr>
             <tr><td><code>qa check-library my_answers.csv</code></td><td>Checks library health.</td></tr>
             <tr><td><code>qa import-history done.xlsx --out approval_candidates.csv</code></td><td>Recovers answers from a completed questionnaire.</td></tr>
+            <tr><td><code>qa preview incoming.xlsx</code></td><td>Shows the questions, answer columns and source tables found, without writing files. Use <code>--sheet</code>, <code>--question-col</code>, <code>--answer-col</code> and <code>--id-col</code> to correct them.</td></tr>
             <tr><td><code>qa run incoming.xlsx --library my_answers.csv --out out/acme</code></td><td>Answers a questionnaire. Add <code>--provider</code> and <code>--model</code> for AI drafting, and <code>--allow-cloud</code> for a cloud service.</td></tr>
             <tr><td><code>qa check-final final.xlsx --library my_answers.csv --out out/check</code></td><td>Checks the final file. Exits with code 3 while anything is at risk.</td></tr>
+            <tr><td><code>qa truth-check final.xlsx --library my_answers.csv</code></td><td>Runs Truth Check. Exits with code 3 while there are blockers. Add <code>--json</code> for machine-readable output.</td></tr>
+            <tr><td><code>qa verify pack.qaproof</code></td><td>Checks a verifiable pack. Exits with code 2 when the check fails. Add <code>--questionnaire</code> or <code>--evidence</code> to compare files with it.</td></tr>
             <tr><td><code>qa build-trust-pack --library my_answers.csv --company "Your Company" --out trust-pack</code></td><td>Builds a customer trust pack.</td></tr>
-            <tr><td><code>qa license status</code></td><td>Shows the license of this computer. <code>qa license activate KEY</code> activates it, <code>qa license deactivate</code> releases it.</td></tr>
+            <tr><td><code>qa portal parse|start|list</code></td><td>Finds questions in pasted portal text, answers them, or lists sessions.</td></tr>
+            <tr><td><code>qa interview answers.json</code></td><td>Turns first-questionnaire answers saved in a file into statements for approval.</td></tr>
+            <tr><td><code>qa memory list|recognise</code></td><td>Lists remembered answers for standard questionnaires, or tests whether a file is recognized.</td></tr>
           </tbody>
         </table></div>
-        <p class="guide-note">The video shows these commands with the output they printed when run on the sample files.</p>
+        <h4>Program, customers and keys</h4>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>qa program status</code></td><td>Posture score, readiness and deadlines. Other actions include <code>readiness</code>, <code>report</code>, <code>policies</code>, <code>audit-package</code>, <code>trust-center</code>, <code>import-scan</code>, <code>run-checks</code> and <code>standards</code>.</td></tr>
+            <tr><td><code>qa ledger list|customer|drift|notice</code></td><td>What each customer was told, which customers are affected by changes, and a draft notice.</td></tr>
+            <tr><td><code>qa commitments import|list|approve|remove</code></td><td>Contract obligations for a customer.</td></tr>
+            <tr><td><code>qa ai-kit</code></td><td>Proposes answers to AI questions from the AI inventory.</td></tr>
+            <tr><td><code>qa signing-key show|create|replace|backup|restore</code></td><td>Manages the signing key.</td></tr>
+            <tr><td><code>qa mcp</code></td><td>The MCP connection for AI assistants. Assistants start it themselves; turn it on in AI drafting first.</td></tr>
+            <tr><td><code>qa license status</code></td><td>Shows the license of this computer. <code>qa license activate KEY</code> activates it and <code>qa license deactivate</code> releases it.</td></tr>
+            <tr><td><code>qa version</code></td><td>Shows the version.</td></tr>
+          </tbody>
+        </table></div>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/command-line.jpg"><source src="assets/guide/command-line.mp4" type="video/mp4"></video><figcaption>Command line</figcaption></figure>
       </section>
 
+      <section class="guide-section guide-ref" id="statuses">
+        <h3>11.2 Statuses and ratings</h3>
+        <p>A summary of the labels the app uses. Each is explained in full in the section shown.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Where</th><th>Labels</th><th>Section</th></tr></thead>
+          <tbody>
+            <tr><td>Answered questions</td><td>Matched, Drafted, Suggested, Needs evidence, Legal review, Flagged, Draft blocked, Reviewed</td><td><a href="#answer-questionnaire">5.3</a></td></tr>
+            <tr><td>Review verdicts</td><td>Approved wording, Consistent, Not in library, Legal to confirm, At risk, Unanswered</td><td><a href="#review-and-edit">5.4</a></td></tr>
+            <tr><td>Truth Check and customer alerts</td><td>Blocker, Should fix, Note</td><td><a href="#truth-check">5.5</a>, <a href="#customers">5.9</a></td></tr>
+            <tr><td>Contract obligations</td><td>Proposed, approved</td><td><a href="#customers">5.9</a></td></tr>
+            <tr><td>Library health</td><td>Active, Shareable, Expiring, Expired, Set aside</td><td><a href="#library-health">6.4</a></td></tr>
+            <tr><td>Proposals</td><td><code>REVIEW_REQUIRED</code>, <code>APPROVED</code></td><td><a href="#approve-proposals">6.3</a></td></tr>
+            <tr><td>Framework requirements</td><td>Met, partly met, gap, not assessed</td><td><a href="#frameworks">7.1</a></td></tr>
+            <tr><td>Safeguards</td><td>In place, Partly, Planned, Not in place, N/A, not assessed</td><td><a href="#safeguards">7.3</a></td></tr>
+            <tr><td>Risks</td><td>Critical (20 to 25), High (12 to 19), Medium (5 to 11), Low (below 5)</td><td><a href="#risks">8.1</a></td></tr>
+            <tr><td>Vendors</td><td>Critical, High, Moderate, Low</td><td><a href="#vendors">8.2</a></td></tr>
+            <tr><td>Domain grades</td><td>A to F</td><td><a href="#automated-checks">9.4</a></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="shortcuts">
+        <h3>11.3 Keyboard shortcuts</h3>
+        <p>On a Mac, use <kbd>Command</kbd> where this table says <kbd>Ctrl</kbd>.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Keys</th><th>Where</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd> <kbd>K</kbd></td><td>Anywhere</td><td>Opens the quick action list.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>I</kbd></td><td>Anywhere</td><td>Opens Intellinaire.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>O</kbd></td><td>Chat</td><td>Starts a new conversation.</td></tr>
+            <tr><td><kbd>Enter</kbd>, <kbd>Shift</kbd> <kbd>Enter</kbd></td><td>Chat</td><td>Sends the message; adds a new line.</td></tr>
+            <tr><td><kbd>Up</kbd>, <kbd>Down</kbd></td><td>Review and edit</td><td>Moves to the previous or next question.</td></tr>
+            <tr><td><kbd>C</kbd>, <kbd>D</kbd>, <kbd>N</kbd>, <kbd>B</kbd></td><td>Portal companion</td><td>Copy the answer; mark done and go to the next; next; back.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> and scroll</td><td>Library atlas</td><td>Zooms in and out.</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Windows and lists</td><td>Closes the quick action list or the License window.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="file-types">
+        <h3>11.4 Supported files</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Use</th><th>File types</th></tr></thead>
+          <tbody>
+            <tr><td>Questionnaires to answer or check</td><td>Excel (<code>.xlsx</code>, <code>.xlsm</code>), Word (<code>.docx</code>), CSV and text. Older <code>.xls</code> and <code>.doc</code> files must be saved in the newer format first.</td></tr>
+            <tr><td>Answer library</td><td>CSV or Excel. Assistant edits to the library work with CSV only.</td></tr>
+            <tr><td>Contracts</td><td>Word (<code>.docx</code>) or text, or pasted text.</td></tr>
+            <tr><td>Scans, user lists and staff lists</td><td>CSV or Excel exports.</td></tr>
+            <tr><td>Evidence</td><td>Any file.</td></tr>
+            <tr><td>Chat attachments</td><td>Excel, Word, PDF, CSV, text, code and images, up to 8 MB.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="notice">PDF questionnaires and contracts need the app's PDF component, which the version 1.7.5 download does not include. Until it does, ask the customer for the Excel or Word version of a questionnaire, or copy its questions into <b>Portal questionnaire</b> (<a href="#portal">5.8</a>); for a contract, paste its text on the Customers page.</p>
+      </section>
+
       <section class="guide-section" id="troubleshooting">
-        <h3>Troubleshooting</h3>
+        <h3>11.5 Troubleshooting and support</h3>
         <ol class="steps">
-          <li><b>The app shows "Part of the app was blocked from loading".</b> An ad blocker or web filter, such as AdGuard, is filtering the app's local connection. In that program, allow <code>127.0.0.1</code> or add Questionnaire Autopilot to its exclusions, then reopen the app.</li>
-          <li><b>Windows shows "Windows protected your PC".</b> Click <b>More info</b>, then <b>Run anyway</b>. This appears once.</li>
+          <li><b>The app shows "Part of the app was blocked from loading".</b> An ad blocker or web filter, such as AdGuard, is filtering the app's connection to itself. In that program, allow <code>127.0.0.1</code> or add Questionnaire Autopilot to its exclusions, then reopen the app.</li>
+          <li><b>Windows shows "Windows protected your PC".</b> Click <b>More info</b>, then <b>Run anyway</b>.</li>
           <li><b>The AppImage does not start on Linux.</b> Install the <code>libfuse2</code> package (<code>libfuse2t64</code> on Ubuntu 24.04 and later), or use the <code>.deb</code> file.</li>
-          <li><b>Activation says the key is already active on three computers.</b> Deactivate one of them under <b>License</b>, or email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> if that computer is no longer available.</li>
-          <li><b>The app asks to confirm the license.</b> It has not reached the license service for 30 days, or the computer's date was changed. Connect to the internet, open <b>License</b> and click <b>Check now</b>.</li>
+          <li><b>Activation says the key is already active on three computers.</b> Deactivate one of them in the License window, or email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> if that computer is no longer available.</li>
+          <li><b>The app asks to confirm the license.</b> It has not reached the license service for 30 days, or the computer's date was changed. Connect to the internet, open the License window and click <b>Check now</b>.</li>
+          <li><b>The preview finds no questions, or the wrong ones.</b> Open <b>Correct the intake mapping</b> and enter the sheet and question column yourself. A questionnaire needs a column of questions, usually headed Question, Requirement or Control.</li>
+          <li><b>A question you expected to match is Needs evidence.</b> Add the customer's wording to the <code>keywords</code> column of the matching library row, or add a new approved answer.</li>
+          <li><b>Export stops with Truth Check blockers.</b> See <a href="#truth-check">5.5</a>.</li>
           <li><b>Test connection fails for a local model.</b> Make sure the model server is running and that the address in the app matches its port.</li>
-          <li><b>A question you expected to match is Needs evidence.</b> Add the buyer's wording to the <code>keywords</code> column of the matching library row, or add a new approved answer.</li>
-          <li><b>Anything else.</b> Email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your operating system and what you saw. If we cannot make the app work on your computer, you get a refund within 14 days of purchase.</li>
+          <li><b>An AI assistant does not list Questionnaire Autopilot.</b> Make sure the box on the AI assistants (MCP) card is ticked, that the setup text was added exactly as copied, and restart the assistant.</li>
+          <li><b>Anything else.</b> Email <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> with your operating system, the version shown at the bottom of the menu and what you saw. If we cannot make the app work on your computer, you receive a refund within 14 days of purchase.</li>
         </ol>
         <figure class="guide-clip"><video controls playsinline preload="none" poster="assets/guide/troubleshooting.jpg"><source src="assets/guide/troubleshooting.mp4" type="video/mp4"></video><figcaption>Troubleshooting: blocked by an ad blocker</figcaption></figure>
       </section>
@@ -678,6 +1120,7 @@
     </div>
   </div>
 </main>
+
 
 <footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32"><span>PrautoForge</span></a><p>Questionnaire Autopilot<br>Security, compliance and questionnaires, on your own computer.</p></div><div><p class="footer-label">Explore</p><a href="workflow.html">Workflow</a><a href="pricing.html">Pricing &amp; requirements</a><a href="user-guide.html">User guide</a><a href="guides/index.html">Articles &amp; template</a><a href="/changelog.html">What’s new</a></div><div><p class="footer-label">Our apps</p><a href="/itsypetsy/">itsyPetsy: pet care near you</a><a href="/penble/">Penble: dating and real dinners</a></div><div><p class="footer-label">Help &amp; policies</p><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms &amp; refunds</a><a href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a></div><div class="footer-base"><nav class="socials" aria-label="Social media"><a href="https://www.instagram.com/prautofautoq/" rel="me noopener" target="_blank" aria-label="PrautoForge on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></nav><p class="copyright">© 2026 PrautoForge.</p></div></div></footer>
 </body>
