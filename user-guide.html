@@ -396,7 +396,7 @@
 
       <section class="guide-section" id="answer-questionnaire">
         <h3>5.3 Answer a questionnaire</h3>
-        <dl class="guide-meta"><dt>Where</dt><dd><b>Answer a questionnaire</b>, under Questionnaires.</dd><dt>You need</dt><dd>The customer's questionnaire as they sent it (Excel, Word or CSV; see <a href="#file-types">11.4</a>) and your answer library.</dd></dl>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Answer a questionnaire</b>, under Questionnaires.</dd><dt>You need</dt><dd>The customer's questionnaire as they sent it (Excel, Word, PDF or CSV; see <a href="#file-types">11.4</a>) and your answer library.</dd></dl>
         <ol class="steps">
           <li>Click the <b>Buyer's questionnaire</b> card and choose the customer's file.</li>
           <li>Click the <b>Approved answers</b> card and choose your library, if it is not already shown.</li>
@@ -480,8 +480,8 @@
           <li>Click <b>Export final file</b>. Every answer is checked once more, in the file as it will be sent.</li>
           <li>If blockers are listed, deal with them as described in <a href="#truth-check">5.5</a>.</li>
           <li>Read the result. <b>Ready to send</b> means no answer claims more than your library supports; otherwise the answers to fix are listed. Click a question reference to go straight to it.</li>
-          <li>Click <b>Open folder</b>. The <code>final</code> folder holds the completed questionnaire in the customer's own format, <code>final_answers.csv</code> and, if you ticked it, the verifiable pack. Click <b>Open pre-send report</b> to keep a record of the check.</li>
-          <li>Send the completed questionnaire, and the pack if you made one, to the customer yourself.</li>
+          <li>Click <b>Open folder</b>. The <code>final</code> folder holds the completed questionnaire in the customer's own format, <code>final_answers.csv</code> and, if you ticked it, the verifiable pack with <code>verify.html</code> beside it. Click <b>Open pre-send report</b> to keep a record of the check.</li>
+          <li>Send the completed questionnaire to the customer yourself. If you made a verifiable pack, send the <code>.qaproof</code> file and <code>verify.html</code> with it.</li>
         </ol>
         <figure class="guide-clip"><img src="assets/guide/review-export.webp" alt="Review and edit: the Customer field with Northwind Bank entered, the Also create a verifiable pack box ticked, and the Export final file button" width="3200" height="2000" loading="lazy"><figcaption>Steps 1 to 3: the customer, the verifiable pack option and Export final file</figcaption></figure>
         <p>For Excel files, the completed copy keeps the customer's layout, formatting and any answers they had already entered. For Word files, tables, numbered paragraphs and content controls are kept, and review notes go in a column or a Word comment. AI proposals that you did not approve are never written into the file.</p>
@@ -528,7 +528,7 @@
         <h4>Import a contract</h4>
         <ol class="steps">
           <li>Under <b>Import a contract</b>, enter the <b>Customer</b>.</li>
-          <li>Click <b>Choose a contract file</b> and choose the contract, data processing agreement or security addendum (Word or text), or paste its text into the box and click <b>Find obligations in pasted text</b>.</li>
+          <li>Click <b>Choose a contract file</b> and choose the contract, data processing agreement or security addendum (Word, PDF or text), or paste its text into the box and click <b>Find obligations in pasted text</b>.</li>
           <li>Each obligation found is listed with the sentence it came from and marked <b>proposed</b>. The app looks for incident notice deadlines, subprocessor notice, data location, encryption, penetration tests, deletion, audit rights, insurance, background checks, multi-factor authentication and log retention.</li>
           <li>Read each sentence. Click <b>Approve</b> for obligations that apply, or <b>Remove</b> for those that do not.</li>
         </ol>
@@ -585,7 +585,7 @@
 
       <section class="guide-section" id="build-library">
         <h3>6.2 Build your library from past questionnaires</h3>
-        <dl class="guide-meta"><dt>Where</dt><dd><b>Build your library</b>, under Answer library.</dd><dt>You need</dt><dd>A questionnaire your team already completed, in Excel, Word or CSV.</dd></dl>
+        <dl class="guide-meta"><dt>Where</dt><dd><b>Build your library</b>, under Answer library.</dd><dt>You need</dt><dd>A questionnaire your team already completed, in Excel, Word, fillable PDF or CSV.</dd></dl>
         <ol class="steps">
           <li>Click the <b>Completed questionnaire</b> card and choose the file.</li>
           <li>Click <b>Recover answers</b> and confirm the preview of questions and answer locations, as in <a href="#answer-questionnaire">5.3</a>.</li>
@@ -671,7 +671,7 @@
         <h3>6.8 How a customer checks a verifiable pack</h3>
         <p>Send this section to a customer who receives a <code>.qaproof</code> file from you. The check happens entirely in the customer's web browser; nothing is uploaded.</p>
         <ol class="steps">
-          <li>Open the checking page. It is <code>verify.html</code> on the company's trust center website. It is also inside the pack: a <code>.qaproof</code> file is a ZIP archive, so save a copy of it with the ending <code>.zip</code>, open that copy, and open <code>verify.html</code> from it.</li>
+          <li>Open <code>verify.html</code>, the checking page the company sends with the pack, in your web browser. The same page is on the company's trust center website.</li>
           <li>Drop the <code>.qaproof</code> file on the page, or press <kbd>Enter</kbd> to choose it.</li>
           <li>Read the result. <b>Signature valid</b> means the answers are exactly what the company signed. The page lists each answer with the approved statements behind it, who approved them and when, the evidence references, and the Truth Check counts at the time of sending.</li>
           <li>Compare the fingerprint shown with the one on the company's trust page, or one the company gave you separately. A valid signature proves who signed only if the fingerprint is theirs.</li>
@@ -1088,15 +1088,15 @@
         <div class="table-wrap"><table class="guide-table">
           <thead><tr><th>Use</th><th>File types</th></tr></thead>
           <tbody>
-            <tr><td>Questionnaires to answer or check</td><td>Excel (<code>.xlsx</code>, <code>.xlsm</code>), Word (<code>.docx</code>), CSV and text. Older <code>.xls</code> and <code>.doc</code> files must be saved in the newer format first.</td></tr>
+            <tr><td>Questionnaires to answer or check</td><td>Excel (<code>.xlsx</code>, <code>.xlsm</code>), Word (<code>.docx</code>), PDF, CSV and text. Older <code>.xls</code> and <code>.doc</code> files must be saved in the newer format first.</td></tr>
             <tr><td>Answer library</td><td>CSV or Excel. Assistant edits to the library work with CSV only.</td></tr>
-            <tr><td>Contracts</td><td>Word (<code>.docx</code>) or text, or pasted text.</td></tr>
+            <tr><td>Contracts</td><td>Word (<code>.docx</code>), PDF or text, or pasted text.</td></tr>
             <tr><td>Scans, user lists and staff lists</td><td>CSV or Excel exports.</td></tr>
             <tr><td>Evidence</td><td>Any file.</td></tr>
             <tr><td>Chat attachments</td><td>Excel, Word, PDF, CSV, text, code and images, up to 8 MB.</td></tr>
           </tbody>
         </table></div>
-        <p class="notice">PDF questionnaires and contracts need the app's PDF component, which the version 1.7.5 download does not include. Until it does, ask the customer for the Excel or Word version of a questionnaire, or copy its questions into <b>Portal questionnaire</b> (<a href="#portal">5.8</a>); for a contract, paste its text on the Customers page.</p>
+        <p>PDF questionnaires with form fields are filled in directly. For a PDF without form fields, the answers are written to Word and Excel documents numbered like the questions in the PDF. A scanned PDF that contains only images has no text to read; ask the customer for another format.</p>
       </section>
 
       <section class="guide-section" id="troubleshooting">
