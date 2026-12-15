@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benutzerhandbuch, Questionnaire Autopilot</title>
+  <meta name="description" content="Das vollständige Benutzerhandbuch für Questionnaire Autopilot: Installation und Lizenz, Fragebögen beantworten und prüfen, Portal-Fragebögen, Kunden und Verträge, die Antwortbibliothek, überprüfbare Pakete, das Sicherheitsprogramm, KI-Entwürfe und die Kommandozeile, Schritt für Schritt.">
+  <meta name="theme-color" content="#0c0c0b">
+  <link rel="canonical" href="https://prautoforge.com/de/user-guide.html">
+  <link rel="icon" href="../assets/icon.png">
+  <script src="../assets/theme.js"></script>
+  <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"><script src="../assets/navigation.js" defer></script><link rel="alternate" hreflang="en" href="https://prautoforge.com/user-guide.html"><link rel="alternate" hreflang="de" href="https://prautoforge.com/de/user-guide.html"><link rel="alternate" hreflang="fr" href="https://prautoforge.com/fr/user-guide.html"><link rel="alternate" hreflang="es" href="https://prautoforge.com/es/user-guide.html"><link rel="alternate" hreflang="pt-BR" href="https://prautoforge.com/pt/user-guide.html"><link rel="alternate" hreflang="it" href="https://prautoforge.com/it/user-guide.html"><link rel="alternate" hreflang="x-default" href="https://prautoforge.com/user-guide.html"></head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a><header class="site-header"><div class="shell nav-shell"><a class="brand" href="index.html" aria-label="PrautoForge Startseite"><img src="../assets/icon.png" alt="" width="34" height="34"><span>PrautoForge</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menü <span aria-hidden="true">+</span></button><nav class="main-nav" id="primary-nav" aria-label="Hauptnavigation"><a href="index.html">Produkt</a><a href="workflow.html">Ablauf</a><a href="pricing.html">Preise</a><a href="user-guide.html" aria-current="page">Benutzerhandbuch</a><a href="guides/index.html">Artikel</a><a class="nav-support" href="support.html">Support</a></nav><a class="nav-cta" href="index.html#buy">App herunterladen</a><details class="lang-pick"><summary aria-label="Sprache: Deutsch" title="Sprache"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></svg><span>DE</span></summary><div class="lang-list"><a href="../user-guide.html" lang="en" hreflang="en">English</a><a href="user-guide.html" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/user-guide.html" lang="fr" hreflang="fr">Français</a><a href="../es/user-guide.html" lang="es" hreflang="es">Español</a><a href="../pt/user-guide.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../it/user-guide.html" lang="it" hreflang="it">Italiano</a></div></details><button class="theme-switch" type="button" aria-label="Zwischen hell und dunkel wechseln"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
+
+
+<main id="main" class="shell guide-shell">
+  <div class="guide-intro">
+    <p class="eyebrow">Benutzerhandbuch, Version 1.7.6</p>
+    <h1>Benutzerhandbuch für Questionnaire Autopilot.</h1>
+    <p class="doc-lede">Dieses Handbuch erklärt jeden Teil von Questionnaire Autopilot, von der Installation bis zur Kommandozeile. Es richtet sich an die Person, die Sicherheitsfragebögen beantwortet, und an die Person, die sich um die Sicherheit kümmert, unabhängig davon, ob eine von beiden in der IT arbeitet.</p>
+    <div class="guide-howto">
+      <p><b>Wie dieses Handbuch aufgebaut ist.</b> Teil 1 erklärt, was die App tut und welche Begriffe sie verwendet; lesen Sie ihn zuerst, wenn die App neu für Sie ist. Die Teile 2 und 3 behandeln die Installation und den Aufbau des Fensters. Die Teile 4 bis 10 folgen dem Menü links in der App, Gruppe für Gruppe, sodass jeder Abschnitt in derselben Reihenfolge wie auf dem Bildschirm zu finden ist. Teil 11 ist Nachschlagematerial: Befehle, Status, Tastenkürzel, Dateitypen und Fehlerbehebung.</p>
+      <p><b>Wie jeder Abschnitt geschrieben ist.</b> Ein Abschnitt beschreibt eine Aufgabe. Er beginnt damit, wo die Seite in der App zu finden ist und was Sie vor dem Start brauchen, gefolgt von nummerierten Schritten und, wo hilfreich, einem Bild oder kurzen Video derselben Schritte. Wörter in <b>Fettdruck</b> sind die genauen Beschriftungen, die Sie auf dem Bildschirm sehen. Wörter in <code>dieser Schrift</code> sind Datei- oder Ordnernamen oder einzugebende Befehle.</p>
+      <p><b>Das Beispielunternehmen.</b> Bilder und Videos verwenden Examplify Inc., ein fiktives Unternehmen, dessen Beispieldateien der App beiliegen, sodass Sie jedem Abschnitt folgen können, bevor Sie Ihre eigenen Dateien verwenden. Einige Videos wurden mit einer früheren Version aufgenommen; wo sich ein Bildschirm seitdem geändert hat, gelten die beschriebenen Schritte für Version 1.7.6. Die Videos haben keinen Ton, und Fenster Ihres Betriebssystems, etwa die Dateiauswahl, sind darin nicht zu sehen. Die Videos zeigen die App auf Englisch.</p>
+    </div>
+  </div>
+
+  <div class="guide-layout">
+    <nav class="guide-toc" aria-label="Abschnitte des Benutzerhandbuchs">
+      <p class="footer-label">1. Bevor Sie beginnen</p>
+      <a href="#about">1.1 Was die App tut</a>
+      <a href="#terms">1.2 Begriffe in diesem Handbuch</a>
+      <a href="#requirements">1.3 Systemvoraussetzungen</a>
+      <a href="#data">1.4 Wo Ihre Informationen gespeichert werden</a>
+      <a href="#roadmap">1.5 Empfohlene erste Schritte</a>
+      <p class="footer-label">2. Installation und Lizenz</p>
+      <a href="#install">2.1 Installieren und deinstallieren</a>
+      <a href="#trial">2.2 Kostenlose Testphase</a>
+      <a href="#activate">2.3 Lizenz aktivieren und verwalten</a>
+      <p class="footer-label">3. Sich zurechtfinden</p>
+      <a href="#layout">3.1 Das Fenster und das Menü</a>
+      <a href="#first-run">3.2 Erster Durchlauf mit dem Beispielunternehmen</a>
+      <a href="#appearance-and-shortcuts">3.3 Darstellung und Schnellaktionen</a>
+      <a href="#language">3.4 Sprache von Bildschirmen und Dateien</a>
+      <p class="footer-label">4. Sicherheitsprogramm</p>
+      <a href="#overview">4.1 Übersicht</a>
+      <a href="#company-profile">4.2 Unternehmensprofil und Backups</a>
+      <a href="#team-workspace">4.3 Team-Arbeitsbereich, Meine Aufgaben und das Aktivitätsprotokoll</a>
+      <p class="footer-label">5. Fragebögen</p>
+      <a href="#library-atlas">5.1 Die Seite Arbeitsbereich und der Bibliotheksatlas</a>
+      <a href="#interview">5.2 Ihr erster Fragebogen</a>
+      <a href="#answer-questionnaire">5.3 Einen Fragebogen beantworten</a>
+      <a href="#review-and-edit">5.4 Antworten prüfen und bearbeiten</a>
+      <a href="#truth-check">5.5 Befunde von Truth Check</a>
+      <a href="#export-final">5.6 Die endgültige Datei exportieren</a>
+      <a href="#check-before-sending">5.7 Vor dem Versand prüfen</a>
+      <a href="#portal">5.8 Portal-Fragebögen und das Begleitfenster</a>
+      <a href="#customers">5.9 Kunden, Verträge und Änderungswarnungen</a>
+      <a href="#standard-memory">5.10 Jährliche Fragebögen: SIG, CAIQ, HECVAT und VSA</a>
+      <p class="footer-label">6. Antwortbibliothek</p>
+      <a href="#create-library">6.1 Ihre Antwortbibliothek anlegen</a>
+      <a href="#build-library">6.2 Die Bibliothek aus früheren Fragebögen aufbauen</a>
+      <a href="#approve-proposals">6.3 Vorgeschlagene Aussagen freigeben</a>
+      <a href="#library-health">6.4 Den Zustand der Bibliothek prüfen</a>
+      <a href="#guard-terms">6.5 Prüfbegriffe</a>
+      <a href="#trust-pack">6.6 Vertrauenspaket für Kunden</a>
+      <a href="#signing-key">6.7 Der Signaturschlüssel</a>
+      <a href="#verify-pack">6.8 Wie ein Kunde ein überprüfbares Paket prüft</a>
+      <p class="footer-label">7. Regelkonformität</p>
+      <a href="#frameworks">7.1 Erfüllungsgrad der Rahmenwerke</a>
+      <a href="#standards">7.2 Normen und Aktualisierungen</a>
+      <a href="#safeguards">7.3 Schutzmaßnahmen bewerten</a>
+      <a href="#policies">7.4 Sicherheitsrichtlinien</a>
+      <a href="#evidence">7.5 Nachweise und das Auditpaket</a>
+      <a href="#privacy-ai">7.6 Datenschutz, KI und das Vertrauensportal</a>
+      <p class="footer-label">8. Risiko</p>
+      <a href="#risks">8.1 Risikoregister</a>
+      <a href="#vendors">8.2 Lieferantenrisiko</a>
+      <a href="#vulnerabilities">8.3 Schwachstellen</a>
+      <a href="#access-reviews">8.4 Zugriffsüberprüfungen</a>
+      <p class="footer-label">9. Betrieb</p>
+      <a href="#incidents">9.1 Vorfallreaktion</a>
+      <a href="#calendar-reports">9.2 Kalender und Berichte</a>
+      <a href="#people-training">9.3 Mitarbeitende und Schulungen</a>
+      <a href="#automated-checks">9.4 Automatische Prüfungen</a>
+      <p class="footer-label">10. Intellinaire und KI</p>
+      <a href="#ai-local">10.1 KI auf Ihrem Computer</a>
+      <a href="#ai-cloud">10.2 KI mit einem Cloud-Dienst</a>
+      <a href="#ai-off">10.3 KI-Entwürfe ausschalten</a>
+      <a href="#mcp">10.4 Einen KI-Assistenten verbinden (MCP)</a>
+      <a href="#intellinaire">10.5 Intellinaire, der Assistent</a>
+      <p class="footer-label">11. Referenz</p>
+      <a href="#command-line">11.1 Kommandozeile</a>
+      <a href="#statuses">11.2 Status und Bewertungen</a>
+      <a href="#shortcuts">11.3 Tastenkürzel</a>
+      <a href="#file-types">11.4 Unterstützte Dateien</a>
+      <a href="#troubleshooting">11.5 Fehlerbehebung und Support</a>
+    </nav>
+
+    <div class="guide-body">
+
+      <h2 class="guide-cat">1. Bevor Sie beginnen</h2>
+      <p class="guide-cat-lede">Lesen Sie diesen Teil einmal, bevor Sie beginnen. Er erklärt, was die App tut, welche Begriffe in diesem Handbuch verwendet werden und wo Ihre Informationen gespeichert sind.</p>
+
+      <section class="guide-section guide-ref" id="about">
+        <h3>1.1 Was die App tut</h3>
+        <p>Questionnaire Autopilot hilft einem Unternehmen, die Sicherheitsfragebögen seiner Kunden zu beantworten und das Sicherheitsprogramm zu führen, das diese Antworten beschreiben. Es hat drei Hauptbereiche, die den Gruppen im Menü der App entsprechen.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Bereich</th><th>Wofür er da ist</th><th>Wo in diesem Handbuch</th></tr></thead>
+          <tbody>
+            <tr><td>Fragebögen</td><td>Den Fragebogen eines Kunden aus Antworten füllen, die Ihr Unternehmen bereits freigegeben hat, das Ergebnis prüfen, es vor dem Versand kontrollieren und festhalten, was jedem Kunden gesagt wurde.</td><td>Teil 5</td></tr>
+            <tr><td>Antwortbibliothek</td><td>Die freigegebenen Antworten führen, aus denen jeder Fragebogen gefüllt wird, prüfen, ob sie aktuell sind, und die ausgewählten mit Kunden teilen.</td><td>Teil 6</td></tr>
+            <tr><td>Sicherheitsprogramm</td><td>Den Erfüllungsgrad für Rahmenwerke wie SOC 2 und ISO 27001 verfolgen, mit Schutzmaßnahmen, Richtlinien, Nachweisen, Risiken, Lieferanten, Sicherheitsvorfällen und Berichten.</td><td>Teile 4, 7, 8 und 9</td></tr>
+          </tbody>
+        </table></div>
+        <p>Drei Grundsätze gelten überall in der App:</p>
+        <ul class="guide-list-plain">
+          <li><b>Es wird nur freigegebene Formulierung verwendet.</b> Eine Antwort wird nur aus Ihren freigegebenen Antworten gefüllt. Passt keine, wird die Frage für einen Menschen beiseitegelegt. Nichts wird erfunden.</li>
+          <li><b>Jede Antwort wird geprüft.</b> Bevor eine Datei an einen Kunden geht, wird jede Antwort mit Ihren freigegebenen Antworten und mit den Aufzeichnungen Ihres Sicherheitsprogramms verglichen. Alles, was sie behauptet und was diese nicht stützen, wird gemeldet.</li>
+          <li><b>Ihre Arbeit bleibt auf Ihrem Computer.</b> Die App läuft auf Ihrem Computer und sendet von sich aus nichts irgendwohin. Die einzigen Ausnahmen schalten Sie selbst ein: ein Cloud-KI-Dienst, die Websuche im Assistenten, die Lizenzprüfung und die Prüfung auf Normenaktualisierungen. Jede ist dort beschrieben, wo sie eingerichtet wird.</li>
+        </ul>
+      </section>
+
+      <section class="guide-section guide-ref" id="terms">
+        <h3>1.2 Begriffe in diesem Handbuch</h3>
+        <dl class="guide-terms">
+          <dt>Fragebogen</dt><dd>Die Liste von Sicherheitsfragen, die Ihnen ein Kunde oder Interessent schickt, meist als Excel- oder Word-Datei oder in einem Webportal. Der Kunde wird auch Käufer genannt.</dd>
+          <dt>Antwortbibliothek</dt><dd>Eine Tabelle mit Antworten, die Ihr Unternehmen freigegeben hat, eine Antwort pro Zeile, jeweils mit der freigebenden Person, dem Datum und dem Ort des Nachweises. Auch Ihre freigegebenen Antworten genannt.</dd>
+          <dt>Freigegebene Aussage</dt><dd>Eine Zeile der Antwortbibliothek. Antworten in Fragebögen werden nur aus freigegebenen Aussagen gebildet.</dd>
+          <dt>Nachweise</dt><dd>Der Beleg hinter einer Aussage oder Schutzmaßnahme, etwa eine Richtlinie, ein Prüfbericht, ein Konfigurationsexport oder ein Ticket. Die Referenz steht in der Bibliothek; Dateien können auf der Seite Nachweise abgelegt werden.</dd>
+          <dt>Aussagenprüfung</dt><dd>Die Prüfung, die den Wortlaut einer Antwort mit Ihren freigegebenen Aussagen vergleicht, damit eine Antwort nicht mehr behaupten kann, als diese sagen.</dd>
+          <dt>Truth Check</dt><dd>Die Prüfung, die Antworten mit den Aufzeichnungen Ihres Sicherheitsprogramms vergleicht, etwa Schutzmaßnahmen, Schulungen, Zugriffsüberprüfungen und Daten von Nachweisen. Sie findet Antworten, die einmal zutrafen, es aber nicht mehr tun.</dd>
+          <dt>Prüfbegriffe</dt><dd>Wörter, die Sie festlegen, etwa eine Zertifizierung oder Verordnung, die in einer Antwort nur vorkommen dürfen, wenn eine freigegebene Aussage sie stützt.</dd>
+          <dt>Ergebnisordner</dt><dd>Der Ordner, in dem die App die erzeugten Dateien speichert. Sein Ort wird auf jeder Seite, die Dateien schreibt, als <b>Ergebnisse speichern in</b> angezeigt.</dd>
+          <dt>Programmordner</dt><dd>Der Ordner, der Ihr Sicherheitsprogramm enthält: Schutzmaßnahmen, Richtlinien, Risiken, Lieferanten, Nachweisdateien, Kundenaufzeichnungen und Vorschläge. Siehe <a href="#data">1.4</a>.</dd>
+          <dt>Rahmenwerk</dt><dd>Eine veröffentlichte Sammlung von Sicherheitsanforderungen, etwa SOC 2, ISO 27001 oder NIST CSF 2.0.</dd>
+          <dt>Schutzmaßnahme</dt><dd>Eine Sicherheitsmaßnahme, etwa Mehr-Faktor-Authentisierung oder Backups. Die App hat 52 Schutzmaßnahmen; jede Anforderung eines Rahmenwerks ist den Schutzmaßnahmen zugeordnet, die sie erfüllen.</dd>
+          <dt>Vertrauenspaket</dt><dd>Eine Sicherheitsübersicht für Kunden, nur aus Aussagen erstellt, die Sie als teilbar markiert haben.</dd>
+          <dt>Vertrauensportal</dt><dd>Eine kleine Website über Ihre Sicherheit, von der App erstellt, die Sie bei einem Webhoster Ihrer Wahl veröffentlichen.</dd>
+          <dt>Überprüfbares Paket</dt><dd>Eine <code>.qaproof</code>-Datei, die mit einem ausgefüllten Fragebogen erstellt wird. Sie ist von Ihrem Unternehmen signiert, damit der Kunde prüfen kann, dass die Antworten genau denen entsprechen, die Sie gesendet haben.</dd>
+          <dt>Signaturschlüssel</dt><dd>Der Schlüssel, mit dem Ihr Unternehmen überprüfbare Pakete und das Vertrauensportal signiert. Er wird auf Ihrem Computer erstellt und verlässt ihn nie, außer Sie sichern ihn.</dd>
+          <dt>Verpflichtung</dt><dd>Eine Zusage aus einem Kundenvertrag, etwa eine Meldefrist oder ein Speicherort von Daten, die Sie auf der Seite Kunden freigeben.</dd>
+          <dt>Intellinaire</dt><dd>Der in die App integrierte Assistent. Er nutzt ein KI-Modell Ihrer Wahl und ändert nie etwas ohne Ihre Freigabe.</dd>
+          <dt>MCP</dt><dd>Model Context Protocol, der Standard, mit dem KI-Assistenten wie Claude Desktop oder Cursor Werkzeuge auf Ihrem Computer nutzen können. Siehe <a href="#mcp">10.4</a>.</dd>
+        </dl>
+      </section>
+
+      <section class="guide-section guide-ref" id="requirements">
+        <h3>1.3 Systemvoraussetzungen</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Computer</th><th>Voraussetzung</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 oder 11, 64 Bit. Für die Installation sind keine Administratorrechte nötig.</td></tr>
+            <tr><td>macOS</td><td>macOS 11 oder neuer, auf Apple Silicon oder Intel.</td></tr>
+            <tr><td>Linux</td><td>64 Bit, mit dem <code>.deb</code>-Paket oder dem AppImage. Unter Linux öffnet sich die App in Ihrem Webbrowser und läuft trotzdem nur auf Ihrem Computer.</td></tr>
+            <tr><td>Internet</td><td>Nötig, um einen Lizenzschlüssel aus dem Shop zu aktivieren, die Lizenz höchstens einmal pro Woche zu bestätigen und für die optionalen Funktionen, die es nutzen. Zwischen den Bestätigungen funktioniert die App 30 Tage offline.</td></tr>
+            <tr><td>KI-Modell</td><td>Optional. Ein Modell auf Ihrem eigenen Computer (llama.cpp, Ollama oder LM Studio) oder Ihr eigener Schlüssel für einen Cloud-Dienst. Der App liegt kein Modell bei.</td></tr>
+          </tbody>
+        </table></div>
+        <p>Ein Lizenzschlüssel aktiviert die App auf bis zu drei Computern, die Ihrer Organisation gehören oder die sie kontrolliert.</p>
+      </section>
+
+      <section class="guide-section guide-ref" id="data">
+        <h3>1.4 Wo Ihre Informationen gespeichert werden</h3>
+        <p>Alles, was die App speichert, liegt in gewöhnlichen Ordnern auf Ihrem Computer. Nichts wird in einem Online-Konto gespeichert.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Was</th><th>Wo</th></tr></thead>
+          <tbody>
+            <tr><td>Einstellungen, Lizenz und Gespräche mit Intellinaire</td><td>Der Einstellungsordner: <code>%APPDATA%\Questionnaire Autopilot</code> unter Windows, <code>~/Library/Application Support/Questionnaire Autopilot</code> unter macOS, <code>~/.config/Questionnaire Autopilot</code> unter Linux. Gespräche liegen in seinem Ordner <code>chats</code>.</td></tr>
+            <tr><td>Sicherheitsprogramm, Nachweisdateien, Kundenaufzeichnungen, Fragebogengedächtnis und Vorschläge</td><td>Der Programmordner. Das ist der Einstellungsordner oben, außer Sie haben unter <b>Team-Arbeitsbereich</b> einen gemeinsamen Ordner gewählt (siehe <a href="#team-workspace">4.3</a>). Vorschläge, die auf Freigabe warten, liegen in seinem Ordner <code>proposals</code>.</td></tr>
+            <tr><td>Dateien, die die App erzeugt: ausgefüllte Fragebögen, Berichte, Vertrauenspakete, Richtlinien</td><td>Der Ergebnisordner, standardmäßig ein Ordner namens <code>Questionnaire Autopilot</code> in Ihrem Benutzerordner. Ändern Sie ihn mit <b>Ändern</b> neben <b>Ergebnisse speichern in</b>.</td></tr>
+            <tr><td>Ihre Antwortbibliothek</td><td>Dort, wo Sie die Datei gespeichert haben. Die App liest sie dort und verschiebt sie nie.</td></tr>
+            <tr><td>API-Schlüssel und der Signaturschlüssel</td><td>Nur auf diesem Computer gespeichert, unter Windows durch Ihr Windows-Konto geschützt, unter macOS und Linux in einer Datei, die nur Ihr Benutzerkonto lesen kann.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="guide-note">Die App erstellt jeden Tag und vor jeder größeren Änderung ein Backup des Programms. Wie Sie eines wiederherstellen, steht in <a href="#company-profile">4.2</a>.</p>
+      </section>
+
+      <section class="guide-section" id="roadmap">
+        <h3>1.5 Empfohlene erste Schritte</h3>
+        <p>Wenn die App neu für Sie ist, gehen Sie in dieser Reihenfolge vor. Jeder Schritt verweist auf den Abschnitt, der ihn erklärt.</p>
+        <ol class="steps">
+          <li>Installieren Sie die App und starten Sie die kostenlose Testphase oder aktivieren Sie Ihre Lizenz. Siehe <a href="#install">2.1</a> bis <a href="#activate">2.3</a>.</li>
+          <li>Führen Sie einmal das Beispielunternehmen aus, um einen vollständigen Fragebogen von Anfang bis Ende zu sehen. Siehe <a href="#first-run">3.2</a>.</li>
+          <li>Legen Sie Ihre Antwortbibliothek an. Hat Ihr Unternehmen noch nie einen Fragebogen beantwortet, nutzen Sie <a href="#interview">5.2 Ihr erster Fragebogen</a>. Wenn doch, holen Sie frühere Antworten mit <a href="#build-library">6.2</a> zurück. Andernfalls beginnen Sie mit der Vorlage in <a href="#create-library">6.1</a>.</li>
+          <li>Beantworten Sie Ihren ersten echten Fragebogen, prüfen Sie ihn und exportieren Sie die endgültige Datei. Siehe <a href="#answer-questionnaire">5.3</a> bis <a href="#export-final">5.6</a>.</li>
+          <li>Wenn Sie bereit sind, richten Sie das Sicherheitsprogramm ein: zuerst das Unternehmensprofil, dann die Schutzmaßnahmen. Erfüllungsgrad, Richtlinien und Berichte ergeben sich daraus. Siehe Teile 4 und 7.</li>
+          <li>Optional richten Sie KI-Entwürfe und den Assistenten ein. Siehe Teil 10.</li>
+        </ol>
+      </section>
+
+      <h2 class="guide-cat">2. Installation und Lizenz</h2>
+
+      <section class="guide-section" id="install">
+        <h3>2.1 Installieren und deinstallieren</h3>
+        <dl class="guide-meta"><dt>Sie brauchen</dt><dd>Die ZIP-Datei für Ihren Computer, aus dem Download der Testversion oder Ihrer Kaufbestätigung.</dd></dl>
+        <p>Ihr Download ist eine ZIP-Datei, benannt nach Ihrem Computer, zum Beispiel <code>QuestionnaireAutopilot-1.7.6-Windows-x64.zip</code>. Sie enthält das Installationsprogramm, eine Datei <code>START HERE</code>, diese Anleitungen als Dateien und eine Liste von Prüfsummen.</p>
+        <h4>Windows 10 und 11</h4>
+        <ol class="steps">
+          <li>Öffnen Sie die ZIP-Datei und doppelklicken Sie auf <code>QuestionnaireAutopilot-Setup-1.7.6.exe</code>.</li>
+          <li>Zeigt Windows „Der Computer wurde durch Windows geschützt“, klicken Sie auf <b>Weitere Informationen</b> und dann auf <b>Trotzdem ausführen</b>. Das erscheint, weil das Installationsprogramm noch nicht codesigniert ist.</li>
+          <li>Das Installationsprogramm ist auf Englisch. Behalten Sie den vorgeschlagenen Ordner bei und klicken Sie auf <b>Next</b>. Die App wird nur für Ihr Benutzerkonto installiert.</li>
+          <li>Aktivieren Sie <b>Create a desktop shortcut</b>, wenn Sie eine Verknüpfung auf dem Desktop möchten, klicken Sie auf <b>Next</b> und dann auf <b>Install</b>.</li>
+          <li>Klicken Sie auf <b>Finish</b>. Die App öffnet sich. Später öffnen Sie sie über das Startmenü oder die Desktop-Verknüpfung.</li>
+          <li>Zum Deinstallieren öffnen Sie in Windows <b>Einstellungen</b>, dann <b>Apps</b>, suchen Questionnaire Autopilot und wählen <b>Deinstallieren</b>.</li>
+        </ol>
+        <h4>macOS</h4>
+        <ol class="steps">
+          <li>Öffnen Sie die ZIP-Datei, sodass Sie <b>Questionnaire Autopilot.app</b> sehen.</li>
+          <li>Ziehen Sie Questionnaire Autopilot im Finder auf den Ordner <b>Programme</b> und doppelklicken Sie dann dort darauf.</li>
+          <li>Beim ersten Mal meldet macOS, dass die App nicht überprüft werden kann. Klicken Sie auf <b>Fertig</b>, öffnen Sie die <b>Systemeinstellungen</b>, dann <b>Datenschutz &amp; Sicherheit</b>, scrollen Sie nach unten und klicken Sie neben Questionnaire Autopilot auf <b>Dennoch öffnen</b>. Bestätigen Sie mit Ihrem Passwort. macOS fragt nur einmal.</li>
+          <li>Zum Deinstallieren ziehen Sie Questionnaire Autopilot aus dem Ordner Programme in den Papierkorb.</li>
+        </ol>
+        <h4>Linux</h4>
+        <ol class="steps">
+          <li>Unter Ubuntu, Debian und ähnlichen Systemen doppelklicken Sie auf die <code>.deb</code>-Datei und klicken im Software-Center oder App Center auf <b>Installieren</b>. Deinstalliert wird an derselben Stelle.</li>
+          <li>Auf anderen Systemen klicken Sie mit der rechten Maustaste auf die <code>.AppImage</code>-Datei, wählen <b>Eigenschaften</b>, dann <b>Berechtigungen</b>, und erlauben das Ausführen als Programm. Doppelklicken Sie zum Starten darauf. Zum Deinstallieren löschen Sie die Datei.</li>
+        </ol>
+        <p class="guide-note">Beim Deinstallieren bleiben Ihre Einstellungen und Ihr Programm erhalten. Um sie ebenfalls zu entfernen, löschen Sie den in <a href="#data">1.4</a> genannten Einstellungsordner.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/install.jpg"><source src="../assets/guide/install.mp4" type="video/mp4"></video><figcaption>Installieren und Deinstallieren unter Windows</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="trial">
+        <h3>2.2 Kostenlose Testphase</h3>
+        <p>Die Testversion ist die vollständige App. Jede Funktion läuft 14 Tage auf einem Computer, ohne Kreditkarte und ohne Konto.</p>
+        <ol class="steps">
+          <li>Öffnen Sie die App. Klicken Sie auf dem Aktivierungsbildschirm auf <b>Kostenlose Testphase starten</b>. Die App öffnet sich auf der Seite Übersicht.</li>
+          <li>Oben rechts im Fenster steht <b>Kostenlose Testphase</b> mit der verbleibenden Zeit, zum Beispiel <b>Noch 9 Tage</b>. Am letzten Tag werden die verbleibenden Stunden angezeigt.</li>
+          <li>Um Ihre Arbeit nach der Testphase zu behalten, kaufen Sie eine Lizenz und geben den Schlüssel ein: Klicken Sie oben rechts auf die Anzeige der Testphase, fügen Sie den Schlüssel ein und klicken Sie auf <b>Aktivieren</b>. Alles, was Sie erstellt haben, bleibt genau so erhalten.</li>
+        </ol>
+        <p>Wenn die Testphase endet, öffnet sich die App auf dem Aktivierungsbildschirm, bis ein Lizenzschlüssel eingegeben wird. Ihre Arbeit bleibt auf dem Computer. Wenn Sie sich gegen einen Kauf entscheiden, öffnen Sie auf diesem Bildschirm <b>Kein Kauf geplant? Ihre Arbeit von diesem Computer entfernen</b>, um sie zu löschen. Eine Testphase läuft einmal pro Computer; das Entfernen der App oder ihrer Daten startet keine neue.</p>
+        <figure class="guide-clip"><img src="../assets/guide/trial.jpg" alt="Der Aktivierungsbildschirm mit Kostenlose Testphase starten und Lizenz kaufen über dem Feld für den Lizenzschlüssel" width="1920" height="1080" loading="lazy"><figcaption>Der Aktivierungsbildschirm bietet die kostenlose Testphase an</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="activate">
+        <h3>2.3 Lizenz aktivieren und verwalten</h3>
+        <dl class="guide-meta"><dt>Sie brauchen</dt><dd>Ihren Lizenzschlüssel aus der Kaufbestätigung per E-Mail.</dd></dl>
+        <p>Es gibt zwei Arten von Schlüsseln. Ein PrautoForge-Schlüssel beginnt mit <code>QA2</code> und wird auf Ihrem Computer geprüft, er aktiviert also ohne Internet. Ein Lemon-Squeezy-Schlüssel wird online geprüft, der Computer muss zur Aktivierung also online sein. Danach funktionieren beide gleich.</p>
+        <ol class="steps">
+          <li>Kopieren Sie den Lizenzschlüssel aus der Kaufbestätigung. Leerzeichen, Bindestriche und Zeilenumbrüche werden akzeptiert, kopieren Sie ihn also so, wie er erscheint.</li>
+          <li>Fügen Sie ihn auf dem Aktivierungsbildschirm in <b>Lizenzschlüssel</b> ein und klicken Sie auf <b>Aktivieren</b>.</li>
+          <li>Die App öffnet sich auf der Seite Übersicht. Oben rechts sehen Sie die Lizenz und ihre Computer, zum Beispiel <b>Geräte 1/3</b>.</li>
+        </ol>
+        <p>Die Aktivierung sendet nur den Schlüssel und eine Bezeichnung des Computers, etwa „Windows computer 3F2A9C“. Ihre Fragebögen, Ihre Bibliothek und Ihre Dateien werden nie gesendet. Solange der Computer online ist, bestätigt die App die Lizenz höchstens einmal pro Woche; ohne Internet funktioniert sie 30 Tage nach der letzten Bestätigung weiter.</p>
+        <h4>Das Fenster Lizenz</h4>
+        <ol class="steps">
+          <li>Klicken Sie unten im Menü auf <b>Lizenz</b> oder oben rechts auf die Geräteanzeige.</li>
+          <li>Das Fenster zeigt, an wen die App lizenziert ist, die Art der Lizenz, den Schlüssel, <b>Geräte</b> (auf wie vielen Computern der Schlüssel aktiv ist, gemessen an seiner Grenze), Name und Code dieses Computers und bei Shop-Schlüsseln, wann die Lizenz zuletzt bestätigt wurde.</li>
+          <li>Klicken Sie auf <b>Jetzt prüfen</b>, um die Lizenz sofort zu bestätigen, etwa nachdem der Computer lange offline war.</li>
+        </ol>
+        <h4>Die Lizenz auf einen anderen Computer übertragen</h4>
+        <ol class="steps">
+          <li>Öffnen Sie auf dem alten Computer das Fenster Lizenz und klicken Sie auf <b>Diesen Computer deaktivieren</b>, dann zur Bestätigung erneut.</li>
+          <li>Aktivieren Sie die App auf dem neuen Computer mit demselben Schlüssel.</li>
+        </ol>
+        <h4>Computer ohne Internetzugang</h4>
+        <ol class="steps">
+          <li>Öffnen Sie auf dem Aktivierungsbildschirm <b>Lizenzdatei verwenden (Computer ohne Internet und Inhaberlizenzen)</b> und notieren Sie den dort angezeigten Computercode.</li>
+          <li>Schreiben Sie an <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> mit Ihrer Bestellnummer und diesem Computercode.</li>
+          <li>Wenn die Lizenzdatei eintrifft, öffnen Sie denselben Bereich erneut und ziehen die Datei auf das Feld oder klicken auf <b>Datei auswählen</b>. Eine Lizenzdatei funktioniert nur auf dem Computer, für den sie ausgestellt wurde.</li>
+        </ol>
+        <p class="notice">Ab dem 31. März 2027 kontaktiert die App Lemon Squeezy nicht mehr, den Shop, der bis dahin Lizenzschlüssel ausgegeben hat. Vorher aktivierte Computer bleiben lizenziert. Um nach diesem Datum einen neuen Computer mit einem Lemon-Squeezy-Schlüssel zu aktivieren, schreiben Sie mit Ihrer Kaufbestätigung an <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a>, um einen Ersatzschlüssel zu erhalten.</p>
+        <p class="guide-note">Wurde ein Computer ersetzt oder ist verloren gegangen, bevor Sie ihn deaktivieren konnten, schreiben Sie mit Ihrer Bestellnummer an <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a>.</p>
+      </section>
+
+      <h2 class="guide-cat">3. Sich zurechtfinden</h2>
+
+      <section class="guide-section" id="layout">
+        <h3>3.1 Das Fenster und das Menü</h3>
+        <p>Die App hat ein Fenster. Links ist das Menü, die Seite, an der Sie arbeiten, füllt die Mitte, und die obere Leiste zeigt, wo Sie sind, sowie die Suche nach Schnellaktionen.</p>
+        <ol class="steps">
+          <li>Suchen Sie die gewünschte Seite im Menü. Es ist wie folgt gruppiert:
+            <ul>
+              <li><b>Sicherheitsprogramm</b> (ohne Überschrift, ganz oben): Übersicht, Meine Aufgaben, Unternehmensprofil.</li>
+              <li><b>Fragebögen</b>: Arbeitsbereich, Fragebogen beantworten, Prüfen und bearbeiten, Vor dem Versand prüfen, Portal-Fragebogen, Kunden.</li>
+              <li><b>Antwortbibliothek</b>: Bibliothek aufbauen, Zustand der Bibliothek, Vertrauenspaket für Kunden.</li>
+              <li><b>Regelkonformität</b>: Rahmenwerke, Normen und Aktualisierungen, Schutzmaßnahmen, Richtlinien, Nachweise, Datenschutz und KI.</li>
+              <li><b>Risiko</b>: Risikoregister, Lieferanten, Schwachstellen, Zugriffsüberprüfungen.</li>
+              <li><b>Betrieb</b>: Sicherheitsvorfälle, Kalender, Mitarbeitende und Schulungen, Automatische Prüfungen, Berichte, Aktivitätsprotokoll.</li>
+              <li><b>Intellinaire</b>: KI-Entwürfe, Unterhaltungen.</li>
+            </ul>
+          </li>
+          <li>Eine Zahl neben einem Menüeintrag zeigt, dass etwas wartet: die Fragen der letzten Prüfung oder offene Punkte wie Schwachstellen nach Ablauf ihrer Behebungsfrist.</li>
+          <li>Die Zeile oben auf der Seite zeigt Gruppe und Seite, zum Beispiel <b>Fragebögen</b>, <b>Prüfen und bearbeiten</b>.</li>
+          <li>Unten im Menü befinden sich der Schalter <b>Dunkelmodus</b>, die Schaltfläche <b>Sprache</b>, <b>Intellinaire fragen</b>, die Versionsnummer und <b>Lizenz</b>.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/workspace-light.webp" alt="Das App-Fenster mit dem nach Bereichen gruppierten Menü links und der Seite Arbeitsbereich" width="3200" height="2000" loading="lazy"><figcaption>Das Fenster, mit dem nach Bereichen gruppierten Menü</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="first-run">
+        <h3>3.2 Erster Durchlauf mit dem Beispielunternehmen</h3>
+        <p>Das Beispielunternehmen zeigt einen vollständigen Fragebogen von Anfang bis Ende, ohne dass etwas eingerichtet werden muss. Es verwendet nur die fiktiven Beispieldateien.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Arbeitsbereich</b> unter Fragebögen.</li>
+          <li>Klicken Sie auf <b>Mit dem Beispielunternehmen beginnen</b>. Die App liest einen Beispielfragebogen mit 40 Fragen, zeigt die gefundenen Fragen und beantwortet sie aus der Beispielbibliothek.</li>
+          <li>Warten Sie, bis der Durchlauf beendet ist. Die Zusammenfassung zeigt, wie viele Fragen eine vorgeschlagene Antwort haben und wie viele einen Menschen brauchen.</li>
+          <li>Klicken Sie auf <b>Antworten prüfen</b>, um die Ergebnisse durchzusehen. Weiter geht es mit <a href="#review-and-edit">5.4 Antworten prüfen und bearbeiten</a>.</li>
+        </ol>
+        <p class="guide-note">Um die Seiten des Sicherheitsprogramms mit Beispielinhalten zu sehen, klicken Sie auf der Seite Übersicht auf <b>Beispielunternehmen ansehen</b>. Siehe <a href="#overview">4.1</a>.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/first-run.jpg"><source src="../assets/guide/first-run.mp4" type="video/mp4"></video><figcaption>Erster Durchlauf und das Beispielunternehmen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="appearance-and-shortcuts">
+        <h3>3.3 Darstellung und Schnellaktionen</h3>
+        <ol class="steps">
+          <li>Mit dem Schalter <b>Dunkelmodus</b> unten im Menü wechseln Sie zwischen dunkel und hell. Die App merkt sich Ihre Wahl.</li>
+          <li>Drücken Sie <kbd>Ctrl</kbd> und <kbd>K</kbd> (<kbd>Command</kbd> und <kbd>K</kbd> auf einem Mac) oder klicken Sie oben im Fenster in das Suchfeld, um die Liste der Schnellaktionen zu öffnen.</li>
+          <li>Geben Sie einen Teil eines Seiten- oder Aufgabennamens ein, zum Beispiel „Zustand“, und drücken Sie <kbd>Enter</kbd>, um ihn zu öffnen. Mit den Pfeiltasten bewegen Sie sich durch die Liste, mit <kbd>Esc</kbd> schließen Sie sie.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/appearance-and-shortcuts.jpg"><source src="../assets/guide/appearance-and-shortcuts.mp4" type="video/mp4"></video><figcaption>Darstellung und Schnellaktionen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="language">
+        <h3>3.4 Sprache von Bildschirmen und Dateien</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd>Die Schaltfläche <b>Sprache</b> (ein Globus mit der aktuellen Sprache) neben <b>Dunkelmodus</b> unten im Menü.</dd></dl>
+        <p>Die App hat zwei getrennte Sprachwahlen. <b>Oberfläche</b> ist die Sprache, in der Sie arbeiten. <b>Erstellte Dateien</b> ist die Sprache der Arbeitsmappen, Word- und PDF-Dateien, Berichte, Richtlinien und Pakete, die die App schreibt. Sie können in einer Sprache arbeiten und einem Kunden Dateien in einer anderen schicken.</p>
+        <ol class="steps">
+          <li>Klicken Sie unten im Menü auf <b>Sprache</b>. Eine kurze Liste mit zwei Teilen öffnet sich.</li>
+          <li>Wählen Sie unter <b>Oberfläche</b> English, Deutsch, Français, Español, Português (Brasil), Português (Portugal) oder Italiano. Die Seite wechselt sofort. Alles, was Sie eingegeben, aber noch nicht gespeichert haben, die ausgewählte Frage, geöffnete Bereiche und Ihre Position auf der Seite bleiben unverändert.</li>
+          <li>Wählen Sie unter <b>Erstellte Dateien</b> English, Deutsch, Français, Español, Português (Brasil), Português (Portugal) oder Italiano. Eine Meldung bestätigt die Wahl. Jede Datei, die Sie danach exportieren, verwendet diese Sprache für den Text, den die App schreibt: Überschriften, Status, Erläuterungen, Richtlinien, Ablaufpläne und Berichte.</li>
+          <li>Um die Sprache per Tastatur zu wechseln, drücken Sie <kbd>Ctrl</kbd> und <kbd>K</kbd> (<kbd>Command</kbd> und <kbd>K</kbd> auf einem Mac), geben „Sprache“ ein und drücken <kbd>Enter</kbd>.</li>
+        </ol>
+        <p>Die App merkt sich beide Wahlen. Beim ersten Start verwendet die Oberfläche die Sprache Ihres Computers, wenn die App sie anbietet, sonst Englisch. Ein auf Portugiesisch eingestellter Computer erhält Português (Portugal), außer er ist auf Brasilien eingestellt. Dateien beginnen auf Englisch, bis Sie eine andere Sprache wählen. Der Bildschirm zur Lizenzaktivierung, das Begleitfenster für Portale und die Antworten von Intellinaire folgen der Sprache der Oberfläche.</p>
+        <p class="guide-note">Ihre eigenen Worte werden nie übersetzt: Antworten, Aussagen in Ihrer Bibliothek, Fragen von Kunden, Namen, Nachweise und Dateinamen bleiben genau so, wie sie geschrieben wurden. Die Kommandozeile, JSON-Dateien und die CSV-Dateien, die andere Werkzeuge lesen, die Installationsprogramme, <code>verify.html</code> und das Referenzhandbuch bleiben auf Englisch. Fragebögen werden auf Englisch mit Ihrer Bibliothek abgeglichen, daher brauchen Fragen in anderen Sprachen weiterhin einen Menschen.</p>
+        <p>Auf der Kommandozeile setzen Sie <code>--output-language</code> vor den Befehl, um die Sprache der geschriebenen Dateien zu wählen, zum Beispiel <code>qa --output-language de run incoming.xlsx --library my_answers.csv --out out/acme</code>. Die Codes sind <code>en</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>pt</code> (Portugal) und <code>it</code>.</p>
+        <figure class="guide-clip"><img src="../assets/app/de/language-menu-light.webp" alt="Die Liste Sprache, geöffnet unten im Menü, mit Oberfläche und Erstellte Dateien" width="3200" height="2000" loading="lazy"><figcaption>Die Liste Sprache, mit einer Wahl für die Oberfläche und einer für Dateien</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">4. Sicherheitsprogramm</h2>
+      <p class="guide-cat-lede">Die Seiten oben im Menü zeigen den Stand Ihres gesamten Sicherheitsprogramms und enthalten die Unternehmensangaben, die die anderen Seiten verwenden.</p>
+
+      <section class="guide-section" id="overview">
+        <h3>4.1 Übersicht</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Übersicht</b>, ganz oben im Menü.</dd></dl>
+        <p>Die Übersicht zeigt Ihren Sicherheitswert von 100, den Erfüllungsgrad jedes verfolgten Rahmenwerks, offene Risiken, fällige Lieferantenüberprüfungen, offene Sicherheitsvorfälle, die nächsten Fristen sowie Zahlen zu Nachweisen, Befunden, Schulungen, Zugriffsüberprüfungen und automatischen Prüfungen.</p>
+        <ol class="steps">
+          <li>Klicken Sie auf <b>Übersicht</b>.</li>
+          <li>Bevor Ihr eigenes Programm eingerichtet ist, klicken Sie auf <b>Beispielunternehmen ansehen</b>, um das Programm von Examplify Inc. zu laden, oder auf <b>Mein Unternehmen einrichten</b>, um Ihr eigenes zu beginnen.</li>
+          <li>Klicken Sie auf eine Zahl, ein Rahmenwerk, eine Frist oder einen nächsten Schritt, um die zugehörige Seite zu öffnen.</li>
+          <li>Steht auf einer Karte zum Beispiel <b>1 Kunde von Änderungen betroffen</b>, wird etwas, das Sie einem Kunden mitgeteilt haben, von Ihrer Bibliothek oder Ihrem Programm nicht mehr gestützt. Klicken Sie auf dieser Karte auf <b>Kunden</b>. Siehe <a href="#customers">5.9</a>.</li>
+          <li>Um später zu einem leeren Programm zurückzukehren, öffnen Sie <b>Unternehmensprofil</b> und klicken zweimal auf <b>Alle Programmdaten entfernen</b>. Zuvor wird ein Backup erstellt.</li>
+        </ol>
+        <p>Der Sicherheitswert gewichtet jede Schutzmaßnahme danach, wie stark sie das tatsächliche Risiko senkt: Mehr-Faktor-Authentisierung, Backups und Patches zählen mehr als eine Clean-Desk-Richtlinie.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/overview.jpg"><source src="../assets/guide/overview.mp4" type="video/mp4"></video><figcaption>Die Übersicht des Sicherheitsprogramms</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="company-profile">
+        <h3>4.2 Unternehmensprofil und Backups</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Unternehmensprofil</b>, ganz oben im Menü.</dd></dl>
+        <p>Das Profil bestimmt, welche Rahmenwerke vorgeschlagen werden, welche Meldefristen für einen Sicherheitsvorfall gelten und welche Namen in Ihren Richtlinien stehen. Jedes Feld wird gespeichert, sobald Sie es verlassen.</p>
+        <ol class="steps">
+          <li>Geben Sie den Unternehmensnamen, die Branche, die sicherheitsverantwortliche Person und die Stelle für die Meldung von Sicherheitsvorfällen ein.</li>
+          <li>Wählen Sie die Daten, die Sie halten (personenbezogene Daten, Kundendaten, Gesundheitsdaten, Zahlungskartendaten, Finanzkontodaten), und wo Sie tätig sind.</li>
+          <li>Wählen Sie, was auf Sie zutrifft: Verkauf an Unternehmen, ein börsennotiertes US-Unternehmen, eine Einrichtung unter NIS2, ein EU-Finanzunternehmen unter DORA oder eine Regulierung durch das NY DFS.</li>
+          <li>Geben Sie die Meldefrist aus Ihren Kundenverträgen in Stunden ein. Sicherheitsvorfälle mit Kundendaten verwenden sie als Frist.</li>
+          <li>Klicken Sie unter <b>Zu verfolgende Rahmenwerke</b> auf jedes Rahmenwerk, um es hinzuzufügen oder zu entfernen.</li>
+          <li>Klicken Sie unter <b>Sicherungen</b> vor einer größeren Änderung auf <b>Jetzt sichern</b>. Eine Kopie wird außerdem jeden Tag erstellt sowie vor dem Laden des Beispielunternehmens, dem Entfernen des Programms oder einer Wiederherstellung.</li>
+          <li>Um zu einem Backup zurückzukehren, klicken Sie daneben auf <b>Wiederherstellen</b> und dann zur Bestätigung erneut. Die ersetzte Fassung wird vorher gesichert.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/company-profile.jpg"><source src="../assets/guide/company-profile.mp4" type="video/mp4"></video><figcaption>Unternehmensprofil</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="team-workspace">
+        <h3>4.3 Team-Arbeitsbereich, Meine Aufgaben und das Aktivitätsprotokoll</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Unternehmensprofil</b>, <b>Team-Arbeitsbereich</b>; <b>Meine Aufgaben</b>; <b>Aktivitätsprotokoll</b> unter Betrieb.</dd><dt>Sie brauchen</dt><dd>Einen Ordner, den Ihr Team teilt, etwa OneDrive, Google Drive, Dropbox oder ein Netzlaufwerk, wenn mehr als eine Person am Programm arbeitet.</dd></dl>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Unternehmensprofil</b> und suchen Sie <b>Team-Arbeitsbereich</b>.</li>
+          <li>Geben Sie Ihren Namen für das Aktivitätsprotokoll ein.</li>
+          <li>Um das Programm zu teilen, klicken Sie neben Programmordner auf <b>Ordner auswählen</b>, wählen den gemeinsamen Ordner und klicken auf <b>Arbeitsbereich speichern</b>. Das Programm wird dorthin kopiert.</li>
+          <li>Wählen Sie auf jedem anderen Computer denselben Ordner. Das Speichern wird während des Schreibens gesperrt, sodass sich zwei Personen nie gegenseitig die Änderungen überschreiben.</li>
+          <li>Öffnen Sie <b>Meine Aufgaben</b>, um die Schutzmaßnahmen, Risiken, Lieferantenüberprüfungen, Zugriffsüberprüfungen und Sicherheitsvorfälle zu sehen, in deren Feld Verantwortlich Ihr Name steht.</li>
+          <li>Öffnen Sie <b>Aktivitätsprotokoll</b>, um jede Änderung mit Uhrzeit und Namen der Person zu sehen, einschließlich jeder Nutzung durch einen verbundenen KI-Assistenten. Wählen Sie unter <b>Änderungen anzeigen von</b> eine Person, um nur ihre zu sehen.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/overview-light.webp" alt="Die Übersicht mit Meine Aufgaben und Aktivitätsprotokoll im Menü" width="3200" height="2000" loading="lazy"><figcaption>Meine Aufgaben und die Übersicht</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">5. Fragebögen</h2>
+      <p class="guide-cat-lede">Die übliche Reihenfolge ist: Fragebogen beantworten (5.3), Antworten prüfen (5.4), eventuelle Befunde von Truth Check bearbeiten (5.5), endgültige Datei exportieren (5.6) und selbst versenden. Die App sendet nie etwas an einen Kunden.</p>
+
+      <section class="guide-section" id="library-atlas">
+        <h3>5.1 Die Seite Arbeitsbereich und der Bibliotheksatlas</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Arbeitsbereich</b>, unter Fragebögen.</dd></dl>
+        <p>Der Arbeitsbereich ist der Ausgangspunkt für die Arbeit mit Fragebögen. Er zeigt Ihre freigegebenen Antworten als Atlas: Jeder Punkt ist eine Antwort, und Antworten zum selben Thema liegen zusammen in einem Band mit dem Themennamen daneben. Darunter zeigt <b>Einrichten</b> drei Schritte: Ihre freigegebenen Antworten, KI-Entwürfe und Ihren ersten Fragebogen.</p>
+        <ol class="steps">
+          <li>Klicken Sie unter <b>Ihre freigegebenen Antworten</b> auf <b>Datei auswählen</b>, um Ihre Bibliothek zu wählen, oder auf <b>Neu anlegen</b>, um mit der Vorlage zu beginnen.</li>
+          <li>Ziehen Sie am Atlas, um ihn zu drehen. Zeigen Sie auf eine Antwort, um ihre Frage zu sehen.</li>
+          <li>Klicken Sie auf eine Antwort, um eine Karte mit der vollständigen Antwort, ihrer Nachweisreferenz, der freigebenden Person und dem Datum, dem Ablaufdatum, der Teilbarkeit und der Zahl der Fragen im letzten Durchlauf zu öffnen, die sie verwendet haben.</li>
+          <li>Klicken Sie auf der Karte auf <b>Intellinaire fragen</b>, um dem Assistenten Fragen zu dieser Antwort zu stellen.</li>
+          <li>Klicken Sie unter dem Atlas auf ein Thema, um nur dessen Antworten anzuzeigen. Klicken Sie erneut, um alle anzuzeigen.</li>
+          <li>Geben Sie in <b>Antwort finden</b> Text ein, um jede Antwort hervorzuheben, die ihn enthält.</li>
+          <li>Zoomen Sie mit den Schaltflächen <b>+</b> und <b>&minus;</b> oder halten Sie <kbd>Ctrl</kbd> gedrückt und scrollen Sie. Die letzte Schaltfläche setzt die Ansicht zurück.</li>
+        </ol>
+        <p>Abgelaufene Antworten werden als Ringe dargestellt, beiseitegelegte Antworten kleiner und grau. Während ein Fragebogen beantwortet wird, wandert jede Frage zu den Antworten, die sie verwendet hat, in der Farbe ihres Ergebnisses.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/library-atlas.jpg"><source src="../assets/guide/library-atlas.mp4" type="video/mp4"></video><figcaption>Der Bibliotheksatlas</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="interview">
+        <h3>5.2 Ihr erster Fragebogen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Arbeitsbereich</b>, <b>Erster Fragebogen? Antworten in 15 Minuten aufbauen</b>.</dd><dt>Nutzen Sie es, wenn</dt><dd>Ihr Unternehmen noch keine Antwortbibliothek und keinen SOC-2-Bericht hat.</dd></dl>
+        <p>Die App stellt einfache Fragen dazu, wie Ihr Unternehmen arbeitet, und macht aus Ihren Antworten Aussagen, die Sie freigeben. Ist Ihr Cloud-Anbieter für etwas zuständig, sagt die Aussage das. Ist etwas noch nicht umgesetzt, lautet die Aussage „Noch nicht, geplant bis“ zu einem Datum Ihrer Wahl, und dem Risikoregister wird ein Risiko hinzugefügt, damit es erledigt wird.</p>
+        <ol class="steps">
+          <li>Klicken Sie auf der Seite Arbeitsbereich auf <b>Erster Fragebogen? Antworten in 15 Minuten aufbauen</b>.</li>
+          <li>Beantworten Sie jede Frage, indem Sie auf die Auswahl klicken, die heute zutrifft: wo Ihre Systeme laufen, wie sich Beschäftigte anmelden, Mehr-Faktor-Authentisierung, Laptops, Verschlüsselung, Backups, Protokolle, Code-Review, Ein- und Austritte, Lieferanten, der Sicherheitskontakt und die Nutzung von KI. Manche Auswahlen fragen nach einem weiteren Detail, etwa wie viele Monate Protokolle aufbewahrt werden.</li>
+          <li>Wählen Sie eine andere als die erste Antwort, geben Sie das <b>Geplantes Datum</b> ein, bis zu dem sie umgesetzt sein wird.</li>
+          <li>Klicken Sie auf <b>Meine Aussagen erstellen</b>. Das Ergebnis zeigt, wie viele Aussagen zur Prüfung bereitstehen und wie viele Risiken hinzugefügt wurden.</li>
+          <li>Klicken Sie auf <b>Aussagen öffnen</b>. Lesen Sie jede Aussage, korrigieren Sie alles, was nicht genau zutrifft, und geben Sie die frei, die Sie akzeptieren. Siehe <a href="#approve-proposals">6.3</a>.</li>
+          <li>Verwenden Sie die freigegebene Datei als Ihre Antwortbibliothek und beantworten Sie dann Ihren Fragebogen. Siehe <a href="#answer-questionnaire">5.3</a>.</li>
+        </ol>
+        <p class="notice">Die Aussagen beschreiben nur, was Sie der App gesagt haben. Lesen Sie jede, bevor Sie sie freigeben; einmal freigegeben, kann sie in Antworten an Kunden erscheinen.</p>
+        <figure class="guide-clip"><img src="../assets/guide/interview.webp" alt="Ihr erster Fragebogen: einfache Fragen dazu, wo Systeme laufen, wie sich Beschäftigte anmelden und zur Mehr-Faktor-Authentisierung, jeweils mit Auswahlmöglichkeiten" width="3200" height="2000" loading="lazy"><figcaption>Ihr erster Fragebogen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="answer-questionnaire">
+        <h3>5.3 Einen Fragebogen beantworten</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Fragebogen beantworten</b>, unter Fragebögen.</dd><dt>Sie brauchen</dt><dd>Den Fragebogen des Kunden, so wie er ihn geschickt hat (Excel, Word, PDF oder CSV; siehe <a href="#file-types">11.4</a>), und Ihre Antwortbibliothek.</dd></dl>
+        <ol class="steps">
+          <li>Klicken Sie auf die Karte <b>Fragebogen des Kunden</b> und wählen Sie die Datei des Kunden.</li>
+          <li>Klicken Sie auf die Karte <b>Freigegebene Antworten</b> und wählen Sie Ihre Bibliothek, falls sie noch nicht angezeigt wird.</li>
+          <li>Prüfen Sie <b>Ergebnisse speichern in</b>. Klicken Sie auf <b>Ändern</b>, um einen anderen Ordner zu wählen.</li>
+          <li>Prüfen Sie <b>KI-Entwürfe</b>. Dort steht <b>Aus</b>, solange Sie kein Modell eingerichtet haben (Teil 10). Ohne KI werden Antworten zugeordnet, nie entworfen.</li>
+          <li>Klicken Sie auf <b>Vorschau der Fragen</b>. Die App zeigt, wie viele Fragen sie gefunden hat, und für jede ihre ID, die Frage, wo sie in der Datei steht und wo die Antwort geschrieben wird.</li>
+          <li>Vergleichen Sie die Vorschau mit der Datei. Fehlen Fragen oder wird die falsche Spalte verwendet, öffnen Sie <b>Zuordnung beim Einlesen korrigieren</b>, geben Sie das Blatt, die Tabelle oder die Seite und die Spalte für Frage, Antwort oder ID an (eine Überschrift, ein Buchstabe oder eine Zahl, ab 1 gezählt) und klicken Sie erneut auf <b>Vorschau der Fragen</b>.</li>
+          <li>Wenn die Vorschau stimmt, klicken Sie auf <b>Diese Fragen verwenden</b> und warten, bis der Durchlauf beendet ist.</li>
+          <li>Lesen Sie die Zusammenfassung. Sie zeigt, wie viele Fragen eine vorgeschlagene Antwort haben, wie viele einen Menschen brauchen, und das Ergebnis von Truth Check. Klicken Sie auf <b>Antworten prüfen</b>, um fortzufahren.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/answer-preview.webp" alt="Die Vorschau: 40 Fragen gefunden, jede mit ID, Frage, Quellzeile und Ort der Antwort, über der Schaltfläche Diese Fragen verwenden" width="3200" height="2000" loading="lazy"><figcaption>Schritt 5: die Vorschau, bevor etwas beantwortet wird</figcaption></figure>
+        <p>Jede Frage erhält einen Status:</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Status</th><th>Bedeutung</th><th>Was zu tun ist</th></tr></thead>
+          <tbody>
+            <tr><td>Zugeordnet</td><td>Ihre freigegebene Antwort, Wort für Wort übernommen.</td><td>Prüfen Sie, ob sie zur Formulierung des Kunden passt.</td></tr>
+            <tr><td>Entworfen</td><td>Vom KI-Modell aus freigegebenen Aussagen geschrieben und gegen sie geprüft. Nur mit eingeschalteten KI-Entwürfen.</td><td>Lesen Sie sie im Abgleich mit den zitierten Aussagen und geben Sie sie dann frei.</td></tr>
+            <tr><td>Vorgeschlagen</td><td>Verwandte freigegebene Antworten wurden gefunden, aber keine beantwortet die Frage genau.</td><td>Wählen oder kombinieren Sie die vorgeschlagenen Antworten.</td></tr>
+            <tr><td>Nachweis fehlt</td><td>Keine freigegebene Antwort deckt die Frage ab. Nichts wurde erfunden.</td><td>Bitten Sie die verantwortliche Person um eine freigegebene Antwort und nehmen Sie sie in Ihre Bibliothek auf.</td></tr>
+            <tr><td>Rechtliche Prüfung</td><td>Eine Frage zu Vertrag, Haftung oder Recht. Wird nie entworfen.</td><td>Geben Sie sie an die Person weiter, die für Verträge zuständig ist.</td></tr>
+            <tr><td>Markiert</td><td>Die Zelle enthält Anweisungen oder eine Formel und wurde daher nicht verarbeitet.</td><td>Lesen Sie die Zelle selbst und beantworten Sie sie.</td></tr>
+            <tr><td>Entwurf blockiert</td><td>Ein KI-Entwurf behauptete mehr, als die Aussagen sagen, und wurde daher verworfen.</td><td>Schreiben Sie die Antwort aus den aufgeführten Aussagen.</td></tr>
+          </tbody>
+        </table></div>
+        <p>Der Ergebnisordner erhält eine ausgefüllte Kopie der Datei des Kunden (das Original wird nie verändert), einen Prüfbericht, eine Prüfliste und eine Liste fehlender Nachweise. Antworten in Excel-Auswahllisten werden nur dort gefüllt, wo eine freigegebene Antwort eindeutig Ja, Nein oder nicht anwendbar sagt; alles weniger Eindeutige bleibt einem Menschen überlassen.</p>
+        <figure class="guide-clip"><img src="../assets/guide/answer-result.webp" alt="Die Zusammenfassung nach einem Durchlauf: 12 von 40 Fragen beantwortet, die Anzahl je Status und das Ergebnis von Truth Check" width="3200" height="2000" loading="lazy"><figcaption>Schritt 8: die Zusammenfassung nach dem Durchlauf</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="review-and-edit">
+        <h3>5.4 Antworten prüfen und bearbeiten</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Prüfen und bearbeiten</b>, unter Fragebögen, oder <b>Antworten prüfen</b> nach einem Durchlauf.</dd></dl>
+        <ol class="steps">
+          <li>Nutzen Sie die Filter (<b>Alle</b>, <b>Braucht eine Person</b>, <b>Entworfen</b>, <b>Zugeordnet</b>, <b>Bearbeitet</b>) oder das Suchfeld, um Fragen zu finden. Beginnen Sie mit <b>Braucht eine Person</b>.</li>
+          <li>Klicken Sie auf eine Frage. Ihre Antwort wird neben den freigegebenen Aussagen angezeigt, aus denen sie stammt. Mit den Pfeiltasten wechseln Sie zwischen den Fragen.</li>
+          <li>Bearbeiten Sie die Antwort im Feld. Das Urteil darunter aktualisiert sich während der Eingabe.</li>
+          <li>Für eine entworfene Antwort, die Sie akzeptieren, klicken Sie auf <b>Diese Formulierung freigeben</b>.</li>
+          <li>Klicken Sie auf <b>Freigegebene Formulierung verwenden</b>, um den freigegebenen Text wiederherzustellen, auf <b>Leeren</b>, um die Antwort zu leeren, oder auf <b>Original wiederherstellen</b>, um Ihre Änderungen rückgängig zu machen.</li>
+          <li>Lesen Sie jeden Befund von Truth Check, der unter dem Urteil angezeigt wird. Siehe <a href="#truth-check">5.5</a>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Urteil</th><th>Bedeutung</th></tr></thead>
+          <tbody>
+            <tr><td>Freigegebene Formulierung</td><td>Genau Ihre freigegebene Antwort.</td></tr>
+            <tr><td>Stimmig</td><td>Bearbeitete Formulierung, die innerhalb Ihrer freigegebenen Aussagen bleibt.</td></tr>
+            <tr><td>Nicht in der Bibliothek</td><td>Nichts in Ihrer Bibliothek deckt die Antwort ab, sie lässt sich also nicht prüfen.</td></tr>
+            <tr><td>Rechtlich zu bestätigen</td><td>Eine rechtliche oder vertragliche Frage hat eine Antwort. Bestätigen Sie, dass die Rechtsberatung sie freigegeben hat.</td></tr>
+            <tr><td>Gefährdet</td><td>Die Antwort behauptet etwas, das Ihre freigegebenen Antworten nicht stützen.</td></tr>
+            <tr><td>Unbeantwortet</td><td>Es wurde noch keine Antwort eingegeben.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/review-and-edit.jpg"><source src="../assets/guide/review-and-edit.mp4" type="video/mp4"></video><figcaption>Antworten prüfen und bearbeiten</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="truth-check">
+        <h3>5.5 Befunde von Truth Check</h3>
+        <p>Truth Check vergleicht jede Antwort mit den Aufzeichnungen Ihres Sicherheitsprogramms: Schutzmaßnahmen, Richtlinien, Schulungen, Zugriffsüberprüfungen, automatische Prüfungen, Daten von Nachweisen und das KI-Inventar. Eine Antwort, die bei ihrer Freigabe zutraf, kann aufhören zuzutreffen; zum Beispiel sagt eine Antwort, dass alle Beschäftigten Mehr-Faktor-Authentisierung nutzen, aber die letzte Zugriffsüberprüfung hat einen Administrator ohne sie gefunden.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Schweregrad</th><th>Bedeutung</th><th>Wirkung</th></tr></thead>
+          <tbody>
+            <tr><td>Sperrgrund</td><td>Ihre eigenen Aufzeichnungen widersprechen der Antwort.</td><td>Die endgültige Datei wird erst exportiert, wenn Sie die Sperrgründe bestätigen.</td></tr>
+            <tr><td>Sollte behoben werden</td><td>Die Antwort ist nicht falsch, aber die Aufzeichnungen dahinter sind unvollständig, zum Beispiel fehlt eine aktuelle Nachweisdatei.</td><td>Wird gemeldet; der Export geht weiter.</td></tr>
+            <tr><td>Hinweis</td><td>Zu berücksichtigende Information.</td><td>Wird gemeldet; der Export geht weiter.</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>Wählen Sie in <b>Prüfen und bearbeiten</b> eine Frage mit einem Befund. Jeder Befund nennt die Aufzeichnung, aus der er stammt, zum Beispiel eine Zugriffsüberprüfung oder einen Schulungsnachweis.</li>
+          <li>Entscheiden Sie, was falsch ist: die Antwort oder die Aufzeichnung. Korrigieren Sie die Antwort oder die Aufzeichnung auf ihrer eigenen Seite (erfassen Sie zum Beispiel die fehlende Schulung unter Mitarbeitende und Schulungen).</li>
+          <li>Bietet ein Befund eine neue Formulierung an, klicken Sie auf <b>Vorgeschlagene Formulierung verwenden und freigeben</b>, um sie zu verwenden.</li>
+          <li>Bleiben beim Export Sperrgründe bestehen, listet die App sie auf und bietet <b>Sperrgründe bestätigen und exportieren</b> an. Die Bestätigung hält fest, dass Sie sie gesehen haben; sie ändert oder gibt keine Antwort frei. Ändert sich danach eine Antwort oder Aufzeichnung, werden Sie erneut gefragt.</li>
+        </ol>
+        <p class="notice">Ein überprüfbares Paket hält fest, dass Sperrgründe bestätigt wurden und von wem, und der Kunde sieht das, wenn er das Paket prüft. Beheben Sie Sperrgründe vor dem Versand, wo immer Sie können.</p>
+        <figure class="guide-clip"><img src="../assets/guide/export-blockers.webp" alt="Nicht bereit. Truth Check: 3 Sperrgründe, jeder mit der Frage und der Aufzeichnung dahinter, mit der Schaltfläche Sperrgründe bestätigen und exportieren" width="3200" height="2000" loading="lazy"><figcaption>Vor dem Export aufgeführte Sperrgründe</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="export-final">
+        <h3>5.6 Die endgültige Datei exportieren</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Prüfen und bearbeiten</b>, <b>Endgültige Datei exportieren</b> oben rechts.</dd></dl>
+        <ol class="steps">
+          <li>Geben Sie über den Fragen den Namen des Kunden in <b>Kunde</b> ein. Der Export wird dann auf der Seite Kunden festgehalten (<a href="#customers">5.9</a>).</li>
+          <li>Lassen Sie <b>Zusätzlich ein überprüfbares Paket erstellen</b> aktiviert, um eine signierte <code>.qaproof</code>-Datei zu erstellen, die der Kunde prüfen kann (<a href="#verify-pack">6.8</a>). Deaktivieren Sie es, wenn der Kunde keine braucht.</li>
+          <li>Klicken Sie auf <b>Endgültige Datei exportieren</b>. Jede Antwort wird noch einmal geprüft, in der Datei, wie sie versendet wird.</li>
+          <li>Werden Sperrgründe aufgeführt, bearbeiten Sie sie wie in <a href="#truth-check">5.5</a> beschrieben.</li>
+          <li>Lesen Sie das Ergebnis. <b>Bereit zum Versand</b> bedeutet, dass keine Antwort mehr behauptet, als Ihre Bibliothek stützt; andernfalls werden die zu korrigierenden Antworten aufgeführt. Klicken Sie auf eine Fragereferenz, um direkt dorthin zu gelangen.</li>
+          <li>Klicken Sie auf <b>Ordner öffnen</b>. Der Ordner <code>final</code> enthält den ausgefüllten Fragebogen im eigenen Format des Kunden, <code>final_answers.csv</code> und, wenn aktiviert, das überprüfbare Paket mit <code>verify.html</code> daneben. Klicken Sie auf <b>Bericht zur Prüfung vor dem Versand öffnen</b>, um einen Nachweis der Prüfung aufzubewahren.</li>
+          <li>Senden Sie den ausgefüllten Fragebogen selbst an den Kunden. Haben Sie ein überprüfbares Paket erstellt, senden Sie die <code>.qaproof</code>-Datei und <code>verify.html</code> mit.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/review-export.webp" alt="Prüfen und bearbeiten: das Feld Kunde mit Northwind Bank, das aktivierte Kästchen für das überprüfbare Paket und die Schaltfläche Endgültige Datei exportieren" width="3200" height="2000" loading="lazy"><figcaption>Schritte 1 bis 3: der Kunde, die Option für das überprüfbare Paket und Endgültige Datei exportieren</figcaption></figure>
+        <p>Bei Excel-Dateien behält die ausgefüllte Kopie das Layout, die Formatierung und alle Antworten, die der Kunde bereits eingetragen hatte. Bei Word-Dateien bleiben Tabellen, nummerierte Absätze und Inhaltssteuerelemente erhalten, und Prüfhinweise kommen in eine Spalte oder einen Word-Kommentar. KI-Vorschläge, die Sie nicht freigegeben haben, werden nie in die Datei geschrieben.</p>
+        <figure class="guide-clip"><img src="../assets/guide/export-result.webp" alt="Das Exportergebnis mit der Zusammenfassung von Truth Check, dem Namen der Datei des überprüfbaren Pakets und den Schaltflächen für den Prüfbericht und den Ordner" width="3200" height="2000" loading="lazy"><figcaption>Das Exportergebnis, mit dem überprüfbaren Paket</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="check-before-sending">
+        <h3>5.7 Vor dem Versand prüfen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Vor dem Versand prüfen</b>, unter Fragebögen.</dd><dt>Nutzen Sie es, wenn</dt><dd>Die endgültige Datei wurde außerhalb der App bearbeitet, zum Beispiel von Kollegen in Excel.</dd></dl>
+        <ol class="steps">
+          <li>Klicken Sie auf die Karte <b>Endgültiger Fragebogen</b> und wählen Sie die Datei, die Sie gleich versenden.</li>
+          <li>Klicken Sie auf die Karte <b>Freigegebene Antworten</b> und wählen Sie Ihre Bibliothek.</li>
+          <li>Klicken Sie auf <b>Prüfung starten</b>. Bestätigen Sie die Vorschau der Fragen und Antwortorte wie in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>Korrigieren Sie jede als <b>Gefährdet</b> markierte Antwort in der Datei und starten Sie die Prüfung erneut, bis sie <b>Bereit zum Versand</b> meldet.</li>
+          <li>Klicken Sie auf <b>Bericht zur Prüfung vor dem Versand öffnen</b>, um einen Nachweis der Prüfung beim Fragebogen aufzubewahren. Neue Formulierungen Ihres Teams werden in <code>library_candidates.csv</code> gespeichert, bereit zur Freigabe in Ihre Bibliothek (<a href="#approve-proposals">6.3</a>).</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/check-before-sending.jpg"><source src="../assets/guide/check-before-sending.mp4" type="video/mp4"></video><figcaption>Vor dem Versand prüfen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="portal">
+        <h3>5.8 Portal-Fragebögen und das Begleitfenster</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Portal-Fragebogen</b>, unter Fragebögen.</dd><dt>Nutzen Sie es, wenn</dt><dd>Der Fragebogen des Kunden liegt in einem Webportal wie OneTrust, Whistic, ServiceNow, Ariba oder Coupa.</dd></dl>
+        <p>Die App kann sich nicht in einem Portal anmelden und tippt nie darin. Stattdessen kopieren Sie den Text der Portalseite in die App, die App beantwortet die Fragen aus Ihrer Bibliothek, und ein kleines Begleitfenster bleibt über dem Portal, damit Sie jede Antwort hineinkopieren können.</p>
+        <ol class="steps">
+          <li>Öffnen Sie im Portal die Seite mit dem Fragebogen. Drücken Sie <kbd>Ctrl</kbd> und <kbd>A</kbd>, dann <kbd>Ctrl</kbd> und <kbd>C</kbd>, um den gesamten Text zu kopieren (<kbd>Command</kbd> auf einem Mac). Eine einfache Liste von Fragen funktioniert ebenfalls.</li>
+          <li>Öffnen Sie in der App <b>Portal-Fragebogen</b>. Geben Sie <b>Kunde</b> und den Namen des <b>Portal</b> ein und fügen Sie den Text in das große Feld ein.</li>
+          <li>Klicken Sie auf <b>Fragen finden</b>. Die gefundenen Fragen werden mit eventuellen Auswahlmöglichkeiten darunter aufgelistet, etwa Ja, Nein und Nicht anwendbar.</li>
+          <li>Entfernen Sie das Häkchen bei allem, was keine Frage ist, und klicken Sie auf <b>Diese beantworten</b>. Das Begleitfenster öffnet sich.</li>
+          <li>Lesen Sie die Frage im Begleitfenster. Wird nach <b>Auswählen</b> eine Auswahl angezeigt, wählen Sie diese im Portal. Klicken Sie auf <b>Antwort kopieren</b> und fügen Sie die Antwort in das Antwortfeld des Portals ein.</li>
+          <li>Klicken Sie auf <b>Als erledigt markieren</b>, um zur nächsten Frage zu gehen, oder auf <b>Weiter</b> und <b>Zurück</b>, um ohne Markierung zu wechseln. Die Tasten <kbd>C</kbd> (kopieren), <kbd>D</kbd> (erledigt und weiter), <kbd>N</kbd> (weiter) und <kbd>B</kbd> (zurück) tun dasselbe.</li>
+          <li>Meldet das Begleitfenster, dass keine freigegebene Antwort eine Frage abdeckt, beantworten Sie sie selbst im Portal oder überlassen Sie sie Ihrer sicherheitsverantwortlichen Person. Befunde von Truth Check werden unter der Antwort angezeigt.</li>
+          <li>Wenn Sie fertig sind, klicken Sie auf <b>Abschließen und festhalten</b>. Die als erledigt markierten Antworten werden für diesen Kunden auf der Seite Kunden festgehalten.</li>
+        </ol>
+        <p>Eine Auswahl wird nur dann für Sie getroffen, wenn eine freigegebene Antwort eindeutig Ja, Nein oder nicht anwendbar sagt. Um später weiterzumachen, öffnen Sie <b>Portal-Fragebogen</b> und klicken unter <b>Portal-Sitzungen</b> neben der Sitzung auf <b>Begleitfenster öffnen</b>.</p>
+        <figure class="guide-clip"><img src="../assets/guide/portal.webp" alt="Portal-Fragebogen: die Namen von Kunde und Portal, der eingefügte Portaltext und fünf gefundene Fragen mit ihren Auswahlmöglichkeiten" width="3200" height="2000" loading="lazy"><figcaption>Schritte 2 bis 4: die im eingefügten Text gefundenen Fragen</figcaption></figure>
+        <figure class="guide-clip narrow"><img src="../assets/guide/companion.webp" alt="Das Begleitfenster: die Frage, die zu wählende Auswahl, die freigegebene Antwort, Befunde von Truth Check und die Schaltflächen Antwort kopieren, Als erledigt markieren und Weiter" width="880" height="1360" loading="lazy"><figcaption>Das Begleitfenster</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="customers">
+        <h3>5.9 Kunden, Verträge und Änderungswarnungen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Kunden</b>, unter Fragebögen.</dd></dl>
+        <p>Die Seite Kunden hält fest, was jedem Kunden gesagt wurde und was jeder Vertrag verspricht. Ändert sich etwas, listet sie die betroffenen Kunden auf und kann eine Mitteilung entwerfen. Nie wird etwas für Sie versendet.</p>
+        <p>Ein Eintrag wird bei jedem Export mit Kundennamen erstellt: ein ausgefüllter Fragebogen, eine Portal-Sitzung, ein Vertrauenspaket oder das Vertrauensportal. Er enthält das Datum, eine Prüfsumme der Datei und die genauen gesendeten Antworten.</p>
+        <h4>Einen Vertrag importieren</h4>
+        <ol class="steps">
+          <li>Geben Sie unter <b>Vertrag importieren</b> den <b>Kunde</b> ein.</li>
+          <li>Klicken Sie auf <b>Vertragsdatei auswählen</b> und wählen Sie den Vertrag, die Auftragsverarbeitungsvereinbarung oder die Sicherheitsanlage (Word, PDF oder Text), oder fügen Sie den Text in das Feld ein und klicken Sie auf <b>Verpflichtungen im eingefügten Text finden</b>.</li>
+          <li>Jede gefundene Verpflichtung wird mit dem Satz, aus dem sie stammt, aufgeführt und als <b>vorgeschlagen</b> markiert. Die App sucht nach Fristen für die Meldung von Sicherheitsvorfällen, Mitteilungen zu Unterauftragsverarbeitern, Speicherort von Daten, Verschlüsselung, Penetrationstests, Löschung, Prüfrechten, Versicherung, Hintergrundprüfungen, Mehr-Faktor-Authentisierung und Aufbewahrung von Protokollen.</li>
+          <li>Lesen Sie jeden Satz. Klicken Sie bei zutreffenden Verpflichtungen auf <b>Freigeben</b>, bei den anderen auf <b>Entfernen</b>.</li>
+        </ol>
+        <h4>Auf Änderungswarnungen reagieren</h4>
+        <ol class="steps">
+          <li>Lesen Sie die Warnungen unter jedem Kunden. Eine Warnung erscheint, wenn eine gesendete freigegebene Aussage bearbeitet wird, abläuft oder zurückgezogen wird; wenn Ihr Programm nicht mehr stützt, was Sie dem Kunden gesagt haben; oder wenn eine freigegebene Verpflichtung Ihrem Programm widerspricht, etwa wenn ein Vertrag eine Meldung binnen 24 Stunden verlangt, Ihre Ablaufpläne aber 72 vorsehen.</li>
+          <li>Entscheiden Sie über die Ursache: Programm oder Bibliothek korrigieren, den Kunden informieren oder beides.</li>
+          <li>Um den Kunden zu informieren, klicken Sie auf <b>Mitteilung entwerfen</b>. Ein Word-Brief wird in Ihren Ergebnisordner geschrieben und geöffnet. Bearbeiten Sie ihn vor dem Versand.</li>
+        </ol>
+        <p>In Verträgen zugesagte Penetrationstests und eine jährliche Überprüfung der Zusagen jedes Kunden erscheinen im Kalender.</p>
+        <figure class="guide-clip"><img src="../assets/guide/customers.webp" alt="Die Seite Kunden: ein Kunde von Änderungen betroffen, mit Blockern für eine Meldefrist von 24 Stunden, einen abgelaufenen Penetrationstestbericht und fehlende Mehr-Faktor-Authentisierung, gefolgt von den vertraglichen Verpflichtungen" width="3200" height="2000" loading="lazy"><figcaption>Ein Kunde mit Änderungswarnungen und freigegebenen Verpflichtungen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="standard-memory">
+        <h3>5.10 Jährliche Fragebögen: SIG, CAIQ, HECVAT und VSA</h3>
+        <p>Viele Kunden schicken jedes Jahr denselben Standardfragebogen. Die App erkennt SIG (Lite und Core), CAIQ (Versionen 4.0 und 4.1), HECVAT 4 und VSA anhand ihrer Blattnamen und Fragen-IDs und merkt sich die Antworten, die Sie senden, Frage für Frage.</p>
+        <ol class="steps">
+          <li>Beantworten und exportieren Sie einen Standardfragebogen wie gewohnt (<a href="#answer-questionnaire">5.3</a> bis <a href="#export-final">5.6</a>). Die Zusammenfassung nach dem Durchlauf sagt zum Beispiel <b>Als CAIQ erkannt</b>, und die exportierten Antworten werden gemerkt.</li>
+          <li>Wenn die Ausgabe des nächsten Jahres eintrifft, beantworten Sie sie genauso. Eine Frage wird nur dann automatisch erneut beantwortet, wenn ihre ID und Bedeutung unverändert sind und die freigegebenen Aussagen hinter der Antwort vom Vorjahr noch mit demselben Wortlaut freigegeben sind.</li>
+          <li>Die Zusammenfassung zeigt, wie viele erneut beantwortet wurden und wie viele zu prüfen sind. Lesen Sie in <b>Prüfen und bearbeiten</b> die Hinweise zu den anderen: <b>Umformuliert</b> (die ID ist gleich, aber die Frage hat sich geändert), <b>Neu nummeriert</b> (dieselbe Frage hat eine neue ID) oder eine Antwort, die Sie letztes Mal von Hand geschrieben haben, als Vorschlag angeboten.</li>
+        </ol>
+        <p class="guide-note">Die App enthält keine Inhalte dieser Fragebögen. Gemerkt werden nur Ihre eigenen ausgefüllten Antworten, im Ordner <code>memory</code> des Programmordners.</p>
+      </section>
+
+      <h2 class="guide-cat">6. Antwortbibliothek</h2>
+      <p class="guide-cat-lede">Die Bibliothek ist die einzige Quelle für Antworten auf Fragebögen. Sie genau und aktuell zu halten ist die wichtigste Aufgabe in der App.</p>
+
+      <section class="guide-section" id="create-library">
+        <h3>6.1 Ihre Antwortbibliothek anlegen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Arbeitsbereich</b>, <b>Neu anlegen</b> unter Ihre freigegebenen Antworten.</dd><dt>Sie brauchen</dt><dd>Excel oder ein anderes Programm, das CSV-Dateien bearbeitet.</dd></dl>
+        <ol class="steps">
+          <li>Klicken Sie auf der Seite Arbeitsbereich auf <b>Neu anlegen</b>. Die Datei <code>my_approved_answers.csv</code> wird in Ihrem Ergebnisordner erstellt, und der Ordner öffnet sich.</li>
+          <li>Öffnen Sie die Datei in Excel. Fügen Sie mit den Spalten unten eine Zeile pro freigegebener Antwort hinzu und ersetzen Sie die Beispielzeile.</li>
+          <li>Speichern Sie die Datei als CSV oder Excel. Die Seite Arbeitsbereich zeigt jetzt Ihre Bibliothek. Um später eine andere Datei zu verwenden, klicken Sie auf <b>Ändern</b>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Spalte</th><th>Was einzutragen ist</th></tr></thead>
+          <tbody>
+            <tr><td><code>id</code></td><td>Eine feste Referenz für die Antwort, zum Beispiel ENC-001.</td></tr>
+            <tr><td><code>topic</code></td><td>Ein kurzes Thema, zum Beispiel Encryption.</td></tr>
+            <tr><td><code>question</code></td><td>Die Frage, auf die diese Antwort antwortet.</td></tr>
+            <tr><td><code>answer</code></td><td>Der genaue Text, den Ihre sicherheitsverantwortliche Person freigegeben hat.</td></tr>
+            <tr><td><code>evidence_ref</code></td><td>Wo der Nachweis liegt, zum Beispiel ein Abschnitt einer Richtlinie oder ein Prüfbericht.</td></tr>
+            <tr><td><code>approved_by</code>, <code>approved_at</code></td><td>Wer die Antwort freigegeben hat, und das Datum als JJJJ-MM-TT.</td></tr>
+            <tr><td><code>expires_at</code></td><td>Optional. Nach diesem Datum wird die Antwort nicht mehr verwendet.</td></tr>
+            <tr><td><code>keywords</code></td><td>Optional. Andere Wörter, die Kunden für dieses Thema verwenden, damit die App die Antwort findet.</td></tr>
+            <tr><td><code>owner</code></td><td>Optional. Die Person oder das Team, das die Antwort aktuell hält.</td></tr>
+            <tr><td><code>applies_to</code></td><td>Optional. Das Produkt, die Region oder die Umgebung, für die die Antwort zutrifft.</td></tr>
+            <tr><td><code>shareable</code></td><td>Optional. <code>yes</code> nur, wenn die Antwort in einem Vertrauenspaket für Kunden erscheinen darf. Sonst bleibt sie privat.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/create-library.jpg"><source src="../assets/guide/create-library.mp4" type="video/mp4"></video><figcaption>Ihre Antwortbibliothek anlegen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="build-library">
+        <h3>6.2 Die Bibliothek aus früheren Fragebögen aufbauen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Bibliothek aufbauen</b>, unter Antwortbibliothek.</dd><dt>Sie brauchen</dt><dd>Einen Fragebogen, den Ihr Team bereits ausgefüllt hat, als Excel, Word, ausfüllbares PDF oder CSV.</dd></dl>
+        <ol class="steps">
+          <li>Klicken Sie auf die Karte <b>Ausgefüllter Fragebogen</b> und wählen Sie die Datei.</li>
+          <li>Klicken Sie auf <b>Antworten übernehmen</b> und bestätigen Sie die Vorschau der Fragen und Antwortorte wie in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>Die Antworten werden in <code>approval_candidates.csv</code> in Ihrem Ergebnisordner gespeichert. Fragen ohne Antwort und Antworten, die Formeln waren, werden ausgelassen.</li>
+          <li>Geben Sie die Antworten frei, die Sie akzeptieren, wie in <a href="#approve-proposals">6.3</a> beschrieben, und verwenden Sie die Datei als Ihre Bibliothek.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/build-library.jpg"><source src="../assets/guide/build-library.mp4" type="video/mp4"></video><figcaption>Die Bibliothek aus früheren Fragebögen aufbauen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="approve-proposals">
+        <h3>6.3 Vorgeschlagene Aussagen freigeben</h3>
+        <p>Mehrere Funktionen schlagen Aussagen vor, statt sie in Ihre Bibliothek zu schreiben. Keine davon wird in einer Antwort verwendet, bevor ein Mensch sie freigibt. Die Vorschläge sind CSV-Dateien mit denselben Spalten wie die Bibliothek und einer zusätzlichen Spalte <code>decision</code>.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Vorschläge aus</th><th>Datei</th></tr></thead>
+          <tbody>
+            <tr><td>Bibliothek aufbauen (<a href="#build-library">6.2</a>)</td><td><code>approval_candidates.csv</code> im Ergebnisordner</td></tr>
+            <tr><td>Vor dem Versand prüfen (<a href="#check-before-sending">5.7</a>)</td><td><code>library_candidates.csv</code> im Ergebnisordner</td></tr>
+            <tr><td>Ihr erster Fragebogen (<a href="#interview">5.2</a>)</td><td><code>proposals/first_library.csv</code> im Programmordner</td></tr>
+            <tr><td>KI-Antwortpaket (<a href="#privacy-ai">7.6</a>)</td><td><code>proposals/ai_answer_kit.csv</code> im Programmordner</td></tr>
+            <tr><td>KI-Assistenten (<a href="#mcp">10.4</a>)</td><td><code>proposals/mcp_proposals.csv</code> im Programmordner</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>Öffnen Sie die Datei in Excel. Die App öffnet sie für Sie, wo eine Seite eine Schaltfläche wie <b>Aussagen öffnen</b> oder <b>Vorschläge öffnen</b> anbietet.</li>
+          <li>Lesen Sie in jeder Zeile <code>answer</code>. Korrigieren Sie die Formulierung, bis sie genau zutrifft.</li>
+          <li>Setzen Sie für jede akzeptierte Zeile <code>decision</code> auf <code>APPROVED</code> und füllen Sie <code>approved_by</code>, <code>approved_at</code> (JJJJ-MM-TT) und <code>evidence_ref</code> aus.</li>
+          <li>Speichern Sie die Datei. Verwenden Sie sie dann entweder als Ihre Bibliothek (für Ihre erste Bibliothek) oder kopieren Sie die freigegebenen Zeilen in Ihre bestehende Bibliotheksdatei. Zeilen, deren decision nicht <code>APPROVED</code> ist, werden nie verwendet.</li>
+          <li>Öffnen Sie <b>Zustand der Bibliothek</b> und klicken Sie auf <b>Bibliothek prüfen</b>, um zu bestätigen, dass die neuen Zeilen gelesen wurden (<a href="#library-health">6.4</a>).</li>
+        </ol>
+      </section>
+
+      <section class="guide-section" id="library-health">
+        <h3>6.4 Den Zustand der Bibliothek prüfen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Zustand der Bibliothek</b>, unter Antwortbibliothek.</dd><dt>Wann</dt><dd>Vor einer arbeitsreichen Zeit und immer, wenn sich Antworten ändern.</dd></dl>
+        <ol class="steps">
+          <li>Wählen Sie Ihre Bibliothek auf der Karte <b>Freigegebene Antworten</b>.</li>
+          <li>Klicken Sie auf <b>Bibliothek prüfen</b>.</li>
+          <li>Lesen Sie die Zahlen: <b>Aktiv</b>, <b>Weitergabe erlaubt</b>, <b>Läuft bald ab</b> innerhalb von 30 Tagen, <b>Abgelaufen</b> und <b>Zurückgestellt</b>.</li>
+          <li>Arbeiten Sie jeden Hinweis unter den Zahlen ab: abgelaufene Freigaben erneuern, widersprüchliche Antworten klären und zurückgestellte Zeilen korrigieren.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/library-health.jpg"><source src="../assets/guide/library-health.mp4" type="video/mp4"></video><figcaption>Den Zustand der Bibliothek prüfen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="guard-terms">
+        <h3>6.5 Prüfbegriffe</h3>
+        <p>Prüfbegriffe sind Wörter, die Ihr Team wie Zertifizierungen behandelt haben möchte, etwa eine Verordnung, ein Produktname oder ein Service-Level. Eine Antwort, die einen davon verwendet, wird nur akzeptiert, wenn Ihre freigegebenen Antworten ihn stützen.</p>
+        <ol class="steps">
+          <li>Erstellen Sie eine Textdatei namens <code>guard_terms.txt</code> im selben Ordner wie Ihre Bibliothek.</li>
+          <li>Schreiben Sie einen Begriff pro Zeile. Zeilen, die mit <code>#</code> beginnen, werden ignoriert.</li>
+          <li>Öffnen Sie <b>Zustand der Bibliothek</b> und klicken Sie auf <b>Bibliothek prüfen</b>. Die gefundenen Begriffe werden unter den Hinweisen aufgeführt.</li>
+          <li>Von da an wird eine Antwort, die einen von Ihren freigegebenen Antworten nicht gestützten Prüfbegriff verwendet, bei der Prüfung und bei der Prüfung vor dem Versand als <b>Gefährdet</b> markiert.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/guard-terms.jpg"><source src="../assets/guide/guard-terms.mp4" type="video/mp4"></video><figcaption>Prüfbegriffe</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="trust-pack">
+        <h3>6.6 Vertrauenspaket für Kunden</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Vertrauenspaket für Kunden</b>, unter Antwortbibliothek.</dd><dt>Sie brauchen</dt><dd>Eine Bibliothek, in der <code>shareable</code> bei den Antworten, die Kunden sehen dürfen, auf <code>yes</code> steht.</dd></dl>
+        <ol class="steps">
+          <li>Setzen Sie in Ihrer Bibliothek <code>shareable</code> bei jeder Antwort, die geteilt werden darf, auf <code>yes</code>.</li>
+          <li>Öffnen Sie <b>Vertrauenspaket für Kunden</b>, wählen Sie Ihre Bibliothek und geben Sie Ihren <b>Unternehmensname</b> so ein, wie Kunden ihn kennen.</li>
+          <li>Klicken Sie auf <b>Vertrauenspaket erstellen</b>. Private und abgelaufene Antworten werden automatisch ausgelassen. Findet Truth Check Sperrgründe, werden sie zuerst aufgeführt, wie in <a href="#truth-check">5.5</a>.</li>
+          <li>Klicken Sie auf <b>Vertrauenspaket öffnen</b> und lesen Sie es, bevor Sie es senden. Die Seite funktioniert offline und stellt keine Netzwerkanfragen.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/trust-pack.jpg"><source src="../assets/guide/trust-pack.mp4" type="video/mp4"></video><figcaption>Vertrauenspaket für Kunden</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="signing-key">
+        <h3>6.7 Der Signaturschlüssel</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Vertrauenspaket für Kunden</b>, die Karte <b>Signaturschlüssel für überprüfbare Antwortpakete</b>.</dd></dl>
+        <p>Überprüfbare Pakete und Ihr Vertrauensportal werden mit dem Signaturschlüssel Ihres Unternehmens signiert. Der Schlüssel wird auf Ihrem Computer erstellt, wenn Sie zum ersten Mal ein überprüfbares Paket exportieren. Sein <b>Fingerabdruck</b>, ein kurzer Code auf der Karte, ist das, was Kunden vergleichen, um zu bestätigen, dass ein Paket von Ihnen stammt.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Vertrauenspaket für Kunden</b> und suchen Sie die Karte des Signaturschlüssels. Gibt es noch keinen Schlüssel, klicken Sie auf <b>Schlüssel erstellen</b> oder exportieren Sie Ihr erstes überprüfbares Paket.</li>
+          <li>Veröffentlichen Sie den Fingerabdruck dort, wo Kunden ihn finden. Das Erstellen des Vertrauensportals (<a href="#privacy-ai">7.6</a>) erledigt das für Sie.</li>
+          <li>Sichern Sie den Schlüssel: Klicken Sie auf <b>Schlüssel sichern</b> und dann zur Bestätigung erneut. Bewahren Sie die Sicherungsdatei so sorgfältig auf wie ein Passwort; wer sie hat, kann im Namen Ihres Unternehmens signieren.</li>
+          <li>Um den Schlüssel auf einem anderen Computer zu nutzen, etwa dem eines Kollegen, klicken Sie dort auf <b>Aus Sicherung wiederherstellen</b> und wählen die Sicherungsdatei.</li>
+          <li>Könnte der Schlüssel offengelegt worden sein, klicken Sie auf <b>Schlüssel ersetzen</b>, dann zur Bestätigung erneut, und erstellen Sie Ihr Vertrauensportal neu. Der alte Schlüssel wird als außer Dienst geführt, sodass damit signierte Pakete weiterhin korrekt geprüft werden.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/signing-key.webp" alt="Die Karte des Signaturschlüssels mit dem Fingerabdruck und den Schaltflächen Schlüssel sichern, Aus Sicherung wiederherstellen und Schlüssel ersetzen" width="3200" height="2000" loading="lazy"><figcaption>Die Karte des Signaturschlüssels</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="verify-pack">
+        <h3>6.8 Wie ein Kunde ein überprüfbares Paket prüft</h3>
+        <p>Schicken Sie diesen Abschnitt an einen Kunden, der von Ihnen eine <code>.qaproof</code>-Datei erhält. Die Prüfung läuft vollständig im Webbrowser des Kunden; nichts wird hochgeladen. Die Prüfseite ist auf Englisch.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <code>verify.html</code>, die Prüfseite, die das Unternehmen mit dem Paket schickt, in Ihrem Webbrowser. Dieselbe Seite steht im Vertrauensportal des Unternehmens.</li>
+          <li>Ziehen Sie die <code>.qaproof</code>-Datei auf die Seite oder drücken Sie <kbd>Enter</kbd>, um sie auszuwählen.</li>
+          <li>Lesen Sie das Ergebnis. <b>Signature valid</b> bedeutet, dass die Antworten genau denen entsprechen, die das Unternehmen signiert hat. Die Seite listet jede Antwort mit den freigegebenen Aussagen dahinter, wer sie wann freigegeben hat, die Nachweisreferenzen und die Zahlen von Truth Check zum Zeitpunkt des Versands auf.</li>
+          <li>Vergleichen Sie den angezeigten Fingerabdruck mit dem auf der Trust-Seite des Unternehmens oder einem, den Ihnen das Unternehmen separat gegeben hat. Eine gültige Signatur beweist nur dann, wer signiert hat, wenn der Fingerabdruck dem Unternehmen gehört.</li>
+          <li>Um zu bestätigen, dass eine Datei die aufgeführte ist, ziehen Sie den ausgefüllten Fragebogen oder eine Nachweisdatei auf <b>Check a file against the pack</b>. Die Seite sagt, ob sie übereinstimmt.</li>
+        </ol>
+        <p>Dieselbe Prüfung gibt es auf der Kommandozeile: <code>qa verify pack.qaproof</code>.</p>
+      </section>
+
+      <h2 class="guide-cat">7. Regelkonformität</h2>
+      <p class="guide-cat-lede">Die Seiten unter Regelkonformität verfolgen Ihren Erfüllungsgrad für jedes Rahmenwerk. Alles beginnt mit den Schutzmaßnahmen: Bewerten Sie sie einmal, und Erfüllungsgrad, Richtlinien und Berichte ergeben sich daraus.</p>
+
+      <section class="guide-section" id="frameworks">
+        <h3>7.1 Erfüllungsgrad der Rahmenwerke</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Rahmenwerke</b>, unter Regelkonformität.</dd></dl>
+        <p>Die App deckt 16 Rahmenwerke ab: SOC 2, ISO 27001, NIST CSF 2.0, CIS Controls, HIPAA Security, PCI DSS 4.0, NIS2, Anforderungen von Cyberversicherungen, DSGVO, ISO 42001, das NIST AI RMF, die KI-Verordnung der EU, CMMC Level 1, NIST 800-171, Cyber Essentials und die Essential Eight. Rahmenwerke listet jede Anforderung jedes verfolgten Rahmenwerks mit den Schutzmaßnahmen, die sie abdecken, und ihrem Status auf: erfüllt, teilweise erfüllt, Lücke oder nicht bewertet.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Rahmenwerke</b> und wählen Sie den Reiter eines verfolgten Rahmenwerks. Rahmenwerke fügen Sie im Unternehmensprofil unter <b>Zu verfolgende Rahmenwerke</b> hinzu oder entfernen sie.</li>
+          <li>Klicken Sie auf <b>Lücken</b>, um nur die noch nicht abgedeckten Anforderungen anzuzeigen.</li>
+          <li>Klicken Sie unter einer Anforderung auf den Namen einer Schutzmaßnahme, um sie auf der Seite Schutzmaßnahmen zu bewerten.</li>
+          <li>Klicken Sie auf <b>Arbeitsmappe zum Erfüllungsgrad exportieren</b>, um eine Excel-Arbeitsmappe mit allen Rahmenwerken, Ihren Schutzmaßnahmen und der Erklärung zur Anwendbarkeit nach ISO 27001 zu speichern, oder auf <b>Zuordnung exportieren</b>, um die Anforderungen und Schutzmaßnahmen eines Rahmenwerks zu speichern.</li>
+        </ol>
+        <p>Eine Anforderung ist erfüllt, wenn alle ihre Schutzmaßnahmen umgesetzt sind; eine teilweise umgesetzte Schutzmaßnahme zählt zur Hälfte.</p>
+        <p class="notice">Der Erfüllungsgrad ist Ihre eigene Einschätzung, wie gut Sie auf ein Audit oder eine Bewertung vorbereitet sind. Über das Ergebnis entscheidet der Prüfer.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/frameworks.jpg"><source src="../assets/guide/frameworks.mp4" type="video/mp4"></video><figcaption>Erfüllungsgrad der Rahmenwerke</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="standards">
+        <h3>7.2 Normen und Aktualisierungen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Normen und Aktualisierungen</b>, unter Regelkonformität.</dd></dl>
+        <p>Standards ändern sich: Neue Ausgaben erscheinen, Fristen verschieben sich, Regeln werden vorgeschlagen oder ausgesetzt. Diese Seite zeigt die Ausgabe, der jedes Rahmenwerk folgt, und jede datierte Änderung, und Sie können eigene Rahmenwerke hinzufügen.</p>
+        <ol class="steps">
+          <li>Lesen Sie <b>Was sich ändert</b>. Jedes verfolgte Rahmenwerk wird mit seiner Ausgabe, der offiziellen Quelle und einer Zeitleiste angezeigt, markiert als in Kraft, kommend, vorgeschlagen oder ausgesetzt. Kommende Termine erscheinen auch bei den Fristen in der Übersicht und im Kalender.</li>
+          <li>Klicken Sie auf <b>Nach Aktualisierungen suchen</b>. Hat PrautoForge eine signierte Normenaktualisierung veröffentlicht, zeigt die App jedes Rahmenwerk, das sie ändert, und Ihren Erfüllungsgrad vorher und nachher. Klicken Sie auf <b>Aktualisierung installieren</b>, um sie anzuwenden, oder auf <b>Nicht jetzt</b>. Auf einem Computer ohne Internet wählen Sie <b>Aktualisierungen</b> und dann <b>Aktualisierungsdatei öffnen</b>.</li>
+          <li>Um die Anforderungen eines Kunden oder einen internen Standard hinzuzufügen, wählen Sie <b>Ihre Rahmenwerke</b> und dann <b>Aus einer Tabelle importieren</b> (eine Anforderung pro Zeile in einer Spalte namens Requirement, mit optionaler ID-Spalte) oder <b>Neues Rahmenwerk</b>.</li>
+          <li>Prüfen Sie die Schutzmaßnahmen, die die App für jede Anforderung vorschlägt: Entfernen Sie eine unpassende, fügen Sie eine über <b>Schutzmaßnahme hinzufügen</b> hinzu oder klicken Sie auf <b>Vorgeschlagen, bestätigen</b>. Klicken Sie dann auf <b>Rahmenwerk speichern</b>. Es erscheint mit seinem Erfüllungsgrad auf der Seite Rahmenwerke.</li>
+          <li>Unter <b>Verlauf des Erfüllungsgrads</b> sehen Sie Ihren Sicherheitswert über das letzte Jahr. Vor einem Audit oder einer Sitzung der Geschäftsleitung halten Sie mit <b>Jetzt festhalten</b> einen benannten Stand fest.</li>
+        </ol>
+        <p class="notice">Das Installieren eines Updates ändert nie Ihre Bewertungen der Schutzmaßnahmen. Updates sind von PrautoForge signiert, und die App lehnt jede Datei ab, die es nicht ist.</p>
+        <figure class="guide-clip"><img src="../assets/app/standards-light.webp" alt="Normen und Aktualisierungen: jedes Rahmenwerk mit Ausgabe, offizieller Quelle und datierten Änderungen" width="3200" height="2000" loading="lazy"><figcaption>Normen und Aktualisierungen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="safeguards">
+        <h3>7.3 Schutzmaßnahmen bewerten</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Schutzmaßnahmen</b>, unter Regelkonformität.</dd></dl>
+        <p>52 Schutzmaßnahmen, nach Bereichen gruppiert, decken ab, was die Rahmenwerke verlangen. Sie bewerten jede einmal, und jedes Rahmenwerk nutzt das Ergebnis.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Schutzmaßnahmen</b>. Die Reiter filtern nach Status: nicht bewertet, nicht umgesetzt, teilweise oder umgesetzt.</li>
+          <li>Klicken Sie auf eine Schutzmaßnahme. Der Bereich zeigt die Frage und was „umgesetzt“ für sie bedeutet.</li>
+          <li>Wählen Sie <b>Umgesetzt</b>, <b>Teilweise</b>, <b>Geplant</b>, <b>Nicht umgesetzt</b> oder <b>Entfällt</b>.</li>
+          <li>Geben Sie die verantwortliche Person, den Nachweis (ein Dokument, einen Bericht oder ein Ticket) und eventuelle Notizen ein. Hängen Sie im selben Bereich eine Nachweisdatei an, falls vorhanden.</li>
+          <li>Haben Sie eine Antwortbibliothek gewählt, markiert <b>Meine Bibliothek verwenden</b> die Schutzmaßnahmen, die Ihre freigegebenen Antworten beschreiben, als teilweise umgesetzt und zitiert diese Antworten. Bestätigen Sie jede, bevor Sie sie als umgesetzt markieren.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/safeguards.jpg"><source src="../assets/guide/safeguards.mp4" type="video/mp4"></video><figcaption>Schutzmaßnahmen bewerten</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="policies">
+        <h3>7.4 Sicherheitsrichtlinien</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Richtlinien</b>, unter Regelkonformität.</dd></dl>
+        <p>Siebzehn Richtlinien werden aus Ihrem Unternehmensprofil und den jeweils geregelten Schutzmaßnahmen geschrieben, mit Verweisen auf die Rahmenwerke.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Richtlinien</b> und klicken Sie auf eine Richtlinie, um sie zu lesen.</li>
+          <li>Passen Sie sie an die Arbeitsweise Ihres Unternehmens an: Klicken Sie auf <b>Als Word speichern</b> und bearbeiten Sie sie in Word.</li>
+          <li>Ist sie freigegeben, geben Sie ein, wer sie freigegeben hat und die Version, und klicken Sie auf <b>Freigeben</b>. Ihre jährliche Überprüfung erscheint im Kalender, und Beschäftigte können sie dann unterschreiben (<a href="#people-training">9.3</a>).</li>
+          <li><b>Alle Richtlinien erstellen</b> speichert jede Richtlinie als Word, HTML und Markdown im Ordner <code>policies</code> Ihres Ergebnisordners.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/policies.jpg"><source src="../assets/guide/policies.mp4" type="video/mp4"></video><figcaption>Sicherheitsrichtlinien</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="evidence">
+        <h3>7.5 Nachweise und das Auditpaket</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Nachweise</b>, unter Regelkonformität.</dd></dl>
+        <p>Nachweisdateien werden in den Programmordner unter die Schutzmaßnahme kopiert, die sie belegen, jede mit einer SHA-256-Prüfsumme (einem Fingerabdruck des Dateiinhalts) und einem optionalen Ablaufdatum.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Nachweise</b>. Wählen Sie die Schutzmaßnahme, geben Sie der Datei einen Titel und bei Zertifikaten oder Berichten ein Ablaufdatum.</li>
+          <li>Klicken Sie auf <b>Datei auswählen und hinzufügen</b>.</li>
+          <li>Lesen Sie die Zahl <b>Abgedeckt</b>: wie viele als umgesetzt markierte Schutzmaßnahmen einen aktuellen Nachweis haben. Abgelaufene Dateien sind gekennzeichnet.</li>
+          <li>Klicken Sie auf <b>Auditpaket erstellen</b>. Die ZIP-Datei enthält die Arbeitsmappe zum Erfüllungsgrad, die Erklärung zur Anwendbarkeit, Richtlinien, Risikoregister, Lieferanten, Befunde, Zugriffsüberprüfungen, Aufzeichnungen zu Beschäftigten, Verzeichnisse, das Aktivitätsprotokoll und jede Nachweisdatei, mit einem Verzeichnis der Prüfsummen.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/evidence-light.webp" alt="Die Seite Nachweise mit Dateien je Schutzmaßnahme, Abdeckung und der Schaltfläche für das Auditpaket" width="3200" height="2000" loading="lazy"><figcaption>Nachweise</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="privacy-ai">
+        <h3>7.6 Datenschutz, KI und das Vertrauensportal</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Datenschutz und KI</b>, unter Regelkonformität; <b>Berichte</b>, unter Betrieb.</dd></dl>
+        <h4>Verarbeitungsverzeichnis und KI-Inventar</h4>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Datenschutz und KI</b>. Fügen Sie unter <b>Verzeichnis von Verarbeitungstätigkeiten</b> jede Art hinzu, wie Sie personenbezogene Daten verwenden, mit Zweck, Rechtsgrundlage, Daten, Empfängern, Auftragsverarbeitern und Aufbewahrung.</li>
+          <li>Haken Sie die zutreffenden Kriterien für eine Datenschutz-Folgenabschätzung an. Zwei oder mehr bedeuten meist, dass vor Beginn der Verarbeitung eine Datenschutz-Folgenabschätzung nötig ist.</li>
+          <li>Klicken Sie unter <b>KI-Inventar</b> für jedes KI-Werkzeug, das Beschäftigte nutzen, und jede KI-Funktion, die Sie entwickeln, auf <b>KI-System hinzufügen</b>. Geben Sie die verantwortliche Person ein, die Daten, die es sieht, die Risikostufe, ob Menschen seine Ausgaben prüfen, ob Nutzer informiert werden und ob der Anbieter mit Ihren Daten trainiert.</li>
+          <li><b>Verzeichnisse exportieren</b> speichert beide Verzeichnisse in einer Excel-Arbeitsmappe.</li>
+        </ol>
+        <h4>Antworten auf KI-Fragen</h4>
+        <ol class="steps">
+          <li>Füllen Sie zuerst das KI-Inventar aus; die Antworten werden daraus geschrieben.</li>
+          <li>Klicken Sie auf <b>Antworten auf KI-Fragen vorschlagen</b>. Die App schreibt vorgeschlagene Aussagen zu den Fragen, die Kunden heute zu KI stellen: Training mit Kundendaten, KI-Anbieter, menschliche Prüfung, Risikostufen nach der KI-Verordnung der EU, Offenlegung, Risikobeurteilung, KI-Richtlinie, ISO 42001 und das NIST AI RMF.</li>
+          <li>Die Datei öffnet sich. Jeder Vorschlag nennt die Einträge des Inventars, auf denen er beruht. Wo Einträge unvollständig sind, sagt er, was fehlt, statt zu raten. Geben Sie die Vorschläge wie in <a href="#approve-proposals">6.3</a> beschrieben frei.</li>
+        </ol>
+        <h4>Vertrauensportal</h4>
+        <ol class="steps">
+          <li>Aktivieren Sie unter <b>Lieferanten</b> bei jedem Lieferanten, der Kundendaten verarbeitet, <b>Als Unterauftragsverarbeiter in unserem Vertrauensportal aufführen</b>.</li>
+          <li>Geben Sie im <b>Unternehmensprofil</b> nur die Zertifizierungen und Audits ein, die Sie tatsächlich haben.</li>
+          <li>Öffnen Sie <b>Berichte</b> und klicken Sie unter <b>Vertrauensportal</b> auf <b>Website erstellen</b>.</li>
+          <li>Laden Sie den erstellten Ordner bei einem beliebigen Hoster für statische Websites hoch. Er enthält den Fingerabdruck Ihres Signaturschlüssels und die Prüfseite für Pakete, damit Kunden überprüfbare Pakete prüfen können (<a href="#verify-pack">6.8</a>).</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/privacy-light.webp" alt="Verarbeitungsverzeichnis mit Rechtsgrundlage, Vorprüfung zur Datenschutz-Folgenabschätzung und Lücken" width="3200" height="2000" loading="lazy"><figcaption>Datenschutz und KI</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">8. Risiko</h2>
+
+      <section class="guide-section" id="risks">
+        <h3>8.1 Risikoregister</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Risikoregister</b>, unter Risiko.</dd></dl>
+        <p>Jedes Risiko hat eine Eintrittswahrscheinlichkeit und eine Auswirkung von 1 bis 5. Ihr Produkt ist die Bewertung: ab 20 kritisch, 12 bis 19 hoch, 5 bis 11 mittel, unter 5 niedrig.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Risikoregister</b>. Klicken Sie auf <b>Risiko hinzufügen</b> oder auf <b>Hinzufügen</b> neben einem aus Ihren Lücken bei den Schutzmaßnahmen vorgeschlagenen Risiko.</li>
+          <li>Geben Sie die verantwortliche Person, Eintrittswahrscheinlichkeit, Auswirkung, die Restbewertung nach der Behandlung, Fälligkeitsdatum, Status und Behandlung ein: mindern, akzeptieren, übertragen oder vermeiden.</li>
+          <li>Fügen Sie die Schutzmaßnahmen hinzu, die das Risiko behandeln, und klicken Sie auf <b>Speichern</b>.</li>
+          <li>Die Heatmap zeigt, wo offene Risiken liegen. Überfällige Termine sind im Register markiert.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/risks.jpg"><source src="../assets/guide/risks.mp4" type="video/mp4"></video><figcaption>Risikoregister</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="vendors">
+        <h3>8.2 Lieferantenrisiko</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Lieferanten</b>, unter Risiko.</dd></dl>
+        <p>Jeder Lieferant wird einer Stufe zugeordnet, je nach den Daten, die er hält, seinem Zugriff auf Ihre Systeme, Ihrer Abhängigkeit von ihm und seiner Anbindung. Ein Lieferant mit regulierten Daten oder Administratorzugriff liegt nie unter Hoch.</p>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Stufe</th><th>Überprüfung</th><th>Fragebogen</th></tr></thead><tbody><tr><td>Kritisch</td><td>Alle 12 Monate</td><td>44 Fragen, dazu sein SOC-2-Bericht oder ISO-27001-Zertifikat</td></tr><tr><td>Hoch</td><td>Alle 12 Monate</td><td>30 Fragen</td></tr><tr><td>Mittel</td><td>Alle 24 Monate</td><td>15 Fragen</td></tr><tr><td>Niedrig</td><td>Registriert halten</td><td>Nicht nötig</td></tr></tbody></table></div>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Lieferanten</b> und klicken Sie auf <b>Lieferanten hinzufügen</b>. Wählen Sie die Daten, die er hält, seinen Zugriff, was passiert, wenn er ausfällt, und wie er angebunden ist, und klicken Sie dann auf <b>Lieferanten hinzufügen</b>.</li>
+          <li>Klicken Sie auf <b>Fragebogen erstellen</b>, um einen Excel-Fragebogen passend zur Stufe zu speichern, und senden Sie ihn an den Lieferanten.</li>
+          <li>Kommt er zurück, klicken Sie auf <b>Antworten bewerten</b> und wählen die Datei. Die App zeigt eine Bewertung, Warnsignale und das Restrisiko.</li>
+          <li>Klicken Sie nach jeder Überprüfung auf <b>Heute überprüft</b>. Die nächste Überprüfung erscheint im Kalender.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/vendors.jpg"><source src="../assets/guide/vendors.mp4" type="video/mp4"></video><figcaption>Lieferantenrisiko</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="vulnerabilities">
+        <h3>8.3 Schwachstellen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Schwachstellen</b>, unter Risiko.</dd><dt>Sie brauchen</dt><dd>Ein Scan-Export aus Nessus, Tenable, Qualys, Microsoft Defender oder OpenVAS, als CSV oder Excel.</dd></dl>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Schweregrad</th><th>Beheben bis</th></tr></thead><tbody><tr><td>Auf der CISA-Liste Known Exploited</td><td>7 Tage</td></tr><tr><td>Kritisch</td><td>14 Tage</td></tr><tr><td>Hoch</td><td>30 Tage</td></tr><tr><td>Mittel</td><td>90 Tage</td></tr><tr><td>Niedrig</td><td>180 Tage</td></tr></tbody></table></div>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Schwachstellen</b> und klicken Sie auf <b>Scan importieren</b>. Neue Befunde werden hinzugefügt. Befunde, die in einem neueren Scan desselben Scanners und Assets fehlen, werden als behoben markiert.</li>
+          <li>Klicken Sie auf <b>Behoben</b>, wenn ein Befund erledigt ist, oder auf <b>Risiko akzeptieren</b> und schreiben Sie den Grund.</li>
+          <li>Klicken Sie auf <b>Liste bekannter ausgenutzter Schwachstellen aktualisieren</b>, um den Katalog der CISA herunterzuladen. Jeder Befund darauf erhält die kürzere Frist.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/vulns-light.webp" alt="Befunde aus Scannern mit Schweregrad und Behebungsfristen" width="3200" height="2000" loading="lazy"><figcaption>Schwachstellen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="access-reviews">
+        <h3>8.4 Zugriffsüberprüfungen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Zugriffsüberprüfungen</b>, unter Risiko.</dd><dt>Sie brauchen</dt><dd>Die Benutzerliste des zu überprüfenden Systems (Okta, Microsoft Entra ID, Google Workspace, AWS IAM, GitHub oder eine beliebige Administrationsseite), als CSV oder Excel.</dd></dl>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Zugriffsüberprüfungen</b>, geben Sie das System und die prüfende Person ein und klicken Sie auf <b>Benutzerexport auswählen</b>.</li>
+          <li>Lesen Sie die Markierungen. Administratoren, Konten ohne Mehr-Faktor-Authentisierung, seit 90 Tagen ungenutzte Konten, als ausgeschieden markierte Personen und Konten, die nicht in der Mitarbeiterliste stehen, werden markiert.</li>
+          <li>Wählen Sie für jedes Konto <b>Behalten</b>, <b>Ändern</b> oder <b>Entziehen</b>. <b>Alle nicht markierten Konten behalten</b> entscheidet den Rest auf einmal.</li>
+          <li>Klicken Sie auf <b>Überprüfung abschließen</b>. Die Aufzeichnung wird als Nachweis gespeichert, und die nächste Überprüfung erscheint im Kalender.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/access-light.webp" alt="Eine Zugriffsüberprüfung mit markierten Konten und den Entscheidungen Behalten, Ändern oder Entziehen" width="3200" height="2000" loading="lazy"><figcaption>Zugriffsüberprüfungen</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">9. Betrieb</h2>
+
+      <section class="guide-section" id="incidents">
+        <h3>9.1 Vorfallreaktion</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Sicherheitsvorfälle</b>, unter Betrieb.</dd></dl>
+        <p>Ein Sicherheitsvorfall listet die Stellen, die eventuell informiert werden müssen, und die Frist für jede auf, abgeleitet aus Ihrem Unternehmensprofil und dem, was der Vorfall betrifft: Ihr Cyberversicherer, Datenschutzaufsichtsbehörden nach DSGVO, Behörden nach NIS2 und DORA, die SEC, das HHS, das NY DFS, Kartenorganisationen, US-Bundesstaaten und Kunden.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Sicherheitsvorfälle</b> und klicken Sie auf <b>Vorfall erfassen</b>. Wählen Sie Art und Schweregrad, geben Sie ein, wann Sie davon Kenntnis erlangt haben und was er betrifft, und klicken Sie auf <b>Reaktion starten</b>.</li>
+          <li>Folgen Sie dem <b>Erster Schritt</b> und haken Sie dann jeden Schritt des Ablaufplans ab, sobald er erledigt ist.</li>
+          <li>Fügen Sie Einträge zur Zeitleiste hinzu, wenn Entscheidungen fallen. Ändern Sie den Status, wenn der Vorfall eingedämmt, behoben und abgeschlossen ist.</li>
+          <li>Ist eine Meldung erfolgt, klicken Sie darunter auf <b>Als gemeldet markieren</b>.</li>
+          <li>Klicken Sie auf <b>Vorfallbericht</b>, um einen Bericht für Geschäftsleitung, Versicherer und Rechtsberatung zu speichern.</li>
+        </ol>
+        <p class="notice">Welche Meldepflichten gelten, ist eine rechtliche Entscheidung. Die Fristen sorgen dafür, dass keine übersehen wird; bestätigen Sie sie mit der Rechtsberatung.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/incidents.jpg"><source src="../assets/guide/incidents.mp4" type="video/mp4"></video><figcaption>Vorfallreaktion</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="calendar-reports">
+        <h3>9.2 Kalender und Berichte</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Kalender</b> und <b>Berichte</b>, unter Betrieb.</dd></dl>
+        <p>Der Kalender listet jede wiederkehrende Tätigkeit auf: die aus Ihren Schutzmaßnahmen (Zugriffsüberprüfungen, Wiederherstellungstests, Schulungen, Penetrationstests), Überprüfungen von Lieferanten und Richtlinien, vertragliche Zusagen und kommende Termine von Standards.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Kalender</b>. Die Einträge sind gruppiert in überfällig, fällig in 30 Tagen und später.</li>
+          <li>Ist eine Tätigkeit erledigt, setzen Sie das Datum und klicken Sie auf <b>Erledigt</b>.</li>
+          <li>Öffnen Sie <b>Berichte</b> und klicken Sie auf die Schaltfläche des benötigten Dokuments aus der Tabelle unten.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Bericht</th><th>Schaltfläche</th><th>Für</th></tr></thead>
+          <tbody>
+            <tr><td>Bericht zur Sicherheitslage</td><td><b>Bericht erstellen</b></td><td>Geschäftsleitung und Aufsichtsrat. Aus dem Browser als PDF drucken.</td></tr>
+            <tr><td>Arbeitsmappe zum Compliance-Erfüllungsgrad</td><td><b>Arbeitsmappe erstellen</b></td><td>Prüfer: alle Rahmenwerke, Ihre Schutzmaßnahmen und die Erklärung zur Anwendbarkeit.</td></tr>
+            <tr><td>Sicherheitsrichtlinien</td><td><b>Richtlinien erstellen</b></td><td>Alle siebzehn Richtlinien als Word, HTML und Markdown.</td></tr>
+            <tr><td>Vertrauenspaket für Kunden</td><td><b>Vertrauenspaket öffnen</b></td><td>Kunden. Siehe <a href="#trust-pack">6.6</a>.</td></tr>
+            <tr><td>Auditpaket</td><td><b>Paket erstellen</b></td><td>Prüfer. Siehe <a href="#evidence">7.5</a>.</td></tr>
+            <tr><td>Vertrauensportal</td><td><b>Website erstellen</b></td><td>Kunden. Siehe <a href="#privacy-ai">7.6</a>.</td></tr>
+            <tr><td>Verzeichnisse zu Datenschutz und KI</td><td><b>Verzeichnisse exportieren</b></td><td>Verarbeitungsverzeichnis und KI-Inventar in einer Arbeitsmappe.</td></tr>
+            <tr><td>Schulungen und Bestätigungen</td><td><b>Bericht erstellen</b></td><td>Prüfer: wer welche Richtlinie unterschrieben und wer Schulungen abgeschlossen hat.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/calendar-reports.jpg"><source src="../assets/guide/calendar-reports.mp4" type="video/mp4"></video><figcaption>Kalender und Berichte</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="people-training">
+        <h3>9.3 Mitarbeitende und Schulungen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Mitarbeitende und Schulungen</b>, unter Betrieb.</dd></dl>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Mitarbeitende und Schulungen</b>. Klicken Sie auf <b>Mitarbeiterliste importieren</b> (CSV oder Excel mit Namen und E-Mail-Adressen) oder auf <b>Person hinzufügen</b>.</li>
+          <li>Um Unterschriften unter Richtlinien festzuhalten, haken Sie die Personen an, die unterschrieben haben, wählen Richtlinie und Datum und klicken auf <b>Unterschriften festhalten</b>. Nur freigegebene Richtlinien können unterschrieben werden, je Version.</li>
+          <li>Um Schulungen festzuhalten, haken Sie die Personen an, die sie abgeschlossen haben, wählen den Kurs und klicken auf <b>Schulung festhalten</b>. Die Sicherheitssensibilisierung ist nach zwölf Monaten erneut fällig.</li>
+          <li><b>Bericht zu den Mitarbeitenden</b> speichert die Aufzeichnungen in Excel für den Prüfer.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/de/people-light.webp" alt="Beschäftigte mit Schulungsstand und fehlenden Unterschriften unter Richtlinien" width="3200" height="2000" loading="lazy"><figcaption>Mitarbeitende und Schulungen</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="automated-checks">
+        <h3>9.4 Automatische Prüfungen</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Automatische Prüfungen</b>, unter Betrieb.</dd></dl>
+        <p>Prüfungen sammeln Nachweise für Sie. Prüfungen von Domains und GitHub laufen jede Woche erneut, solange die App geöffnet ist. Prüfungen von Identitäten und Geräten lesen die Exporte, die Sie aus Ihren Administrationskonsolen herunterladen.</p>
+        <ol class="steps">
+          <li>Fügen Sie unter <b>Domain-Sicherheit</b> Ihre Domains hinzu und klicken Sie auf <b>Jetzt prüfen</b>. Jede Domain erhält eine Note von A bis F für ihre E-Mail- und Web-Sicherheitseinstellungen: SPF, DKIM, DMARC, MTA-STS, DNSSEC, CAA, das Zertifikat, TLS-Versionen, die HTTPS-Weiterleitung und Sicherheits-Header.</li>
+          <li>Geben Sie unter <b>GitHub</b> Ihre Organisation und ein fein abgestuftes Nur-Lese-Token ein und klicken Sie auf <b>Jetzt prüfen</b>. Das Token wird im Schlüsselbund Ihres Systems aufbewahrt.</li>
+          <li>Klicken Sie unter <b>Identitätsanbieter</b> und <b>Geräte</b> auf <b>Export auswählen</b> und wählen Sie den Benutzer- oder Geräteexport aus Okta, Entra ID, Google Workspace, Intune, Jamf oder Kandji.</li>
+          <li>Lesen Sie unter <b>Was die Prüfungen über Ihre Schutzmaßnahmen sagen</b> den Status, auf den jedes Ergebnis hinweist, und klicken Sie auf <b>Diese Status übernehmen</b>, um sie anzuwenden.</li>
+        </ol>
+        <p>Um die Prüfungen aus einer geplanten Aufgabe oder einem Cron-Job zu starten, verwenden Sie <code>qa program run-checks</code>.</p>
+        <figure class="guide-clip"><img src="../assets/app/de/monitoring-light.webp" alt="Automatische Prüfungen für Domains, GitHub, den Identitätsanbieter und Geräte" width="3200" height="2000" loading="lazy"><figcaption>Automatische Prüfungen</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">10. Intellinaire und KI</h2>
+      <p class="guide-cat-lede">KI ist optional. Ohne sie kommen Antworten nur aus Ihrer Bibliothek. Mit ihr erhalten Fragen, die nur teilweise zu Ihrer Bibliothek passen, eine entworfene Antwort, geschrieben aus den zitierten freigegebenen Antworten und gegen sie geprüft, bevor Sie sie sehen. Ein Entwurf, der mehr behauptet, wird verworfen.</p>
+
+      <section class="guide-section" id="ai-local">
+        <h3>10.1 KI auf Ihrem Computer</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>KI-Entwürfe</b>, unter Intellinaire, <b>Auf diesem Computer</b>.</dd><dt>Sie brauchen</dt><dd>llama.cpp, Ollama oder LM Studio, installiert und mit einem Modell gestartet.</dd></dl>
+        <p>Ein Modell auf Ihrem eigenen Computer hält jede Frage auf diesem Computer.</p>
+        <ol class="steps">
+          <li>Starten Sie den Modellserver. Zum Beispiel: <code>ollama run llama3.2</code> für Ollama, den lokalen Server in LM Studio oder <code>llama-server -m your-model.gguf --host 127.0.0.1 --port 8089 -c 8192</code> für llama.cpp.</li>
+          <li>Öffnen Sie in der App <b>KI-Entwürfe</b> und klicken Sie unter <b>Auf diesem Computer</b> auf die passende Karte.</li>
+          <li>Prüfen Sie die <b>Adresse</b> des Servers. Geben Sie den Modellnamen ein oder klicken Sie auf <b>Liste laden</b> und wählen Sie einen.</li>
+          <li>Klicken Sie auf <b>Verbindung testen</b>. Das Modell beantwortet eine Testfrage.</li>
+          <li>Klicken Sie auf <b>Dieses Modell verwenden</b>. Ihr nächster Fragebogen wird mit eingeschalteten Entwürfen beantwortet.</li>
+        </ol>
+        <p class="guide-note">Die Geschwindigkeit der Entwürfe hängt von Ihrem Computer ab. Während das Modell schreibt, läuft das Video mit fünffacher Geschwindigkeit und zeigt das auf dem Bildschirm an.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-local.jpg"><source src="../assets/guide/ai-local.mp4" type="video/mp4"></video><figcaption>KI auf Ihrem Computer</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="ai-cloud">
+        <h3>10.2 KI mit einem Cloud-Dienst</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>KI-Entwürfe</b>, <b>Cloud-Dienste</b>.</dd><dt>Sie brauchen</dt><dd>Ihren eigenen API-Schlüssel für OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter oder einen anderen OpenAI-kompatiblen Dienst.</dd></dl>
+        <p>Nur die Frage und bis zu drei passende freigegebene Antworten werden gesendet, und nur nachdem Sie es erlaubt haben. Der Dienst stellt Ihnen die Nutzung direkt in Rechnung.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>KI-Entwürfe</b> und klicken Sie unter <b>Internetdienste</b> auf den Dienst.</li>
+          <li>Fügen Sie Ihren API-Schlüssel ein und klicken Sie auf <b>Schlüssel speichern</b>. Der Schlüssel wird nur auf diesem Computer gespeichert. Sie können ihn stattdessen in einer Umgebungsvariablen setzen, etwa <code>ANTHROPIC_API_KEY</code>.</li>
+          <li>Geben Sie den Modellnamen ein oder klicken Sie auf <b>Liste laden</b> und wählen Sie einen.</li>
+          <li>Aktivieren Sie das Kästchen, das das Senden von Fragen und passenden freigegebenen Antworten an diesen Dienst erlaubt.</li>
+          <li>Klicken Sie auf <b>Verbindung testen</b> und dann auf <b>Dieses Modell verwenden</b>.</li>
+          <li>Um einen gespeicherten Schlüssel zu entfernen, klicken Sie auf <b>Gespeicherten Schlüssel entfernen</b>.</li>
+        </ol>
+        <p class="guide-note">In diesem Video wird kein Schlüssel eingegeben, und nichts wird gesendet.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-cloud.jpg"><source src="../assets/guide/ai-cloud.mp4" type="video/mp4"></video><figcaption>KI mit einem Cloud-Dienst</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="ai-off">
+        <h3>10.3 KI-Entwürfe ausschalten</h3>
+        <ol class="steps">
+          <li>Öffnen Sie <b>KI-Entwürfe</b>. <b>Derzeit aktiv</b> zeigt das Modell, das Antworten entwirft.</li>
+          <li>Klicken Sie auf <b>KI ausschalten</b>. Von da an kommen Antworten nur aus Ihrer freigegebenen Bibliothek.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-off.jpg"><source src="../assets/guide/ai-off.mp4" type="video/mp4"></video><figcaption>KI-Entwürfe ausschalten</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="mcp">
+        <h3>10.4 Einen KI-Assistenten verbinden (MCP)</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>KI-Entwürfe</b>, die Karte <b>KI-Assistenten (MCP)</b> unten auf der Seite.</dd><dt>Sie brauchen</dt><dd>Ein Assistent mit MCP-Unterstützung, etwa Claude Desktop, ChatGPT Desktop oder Cursor, auf demselben Computer.</dd></dl>
+        <p>Ein so verbundener Assistent kann Ihre freigegebenen Antworten durchsuchen, die Antwort abrufen, die die App auf eine Frage geben würde, Truth Check ausführen und Ihren Erfüllungsgrad lesen. Er kann neue Formulierungen vorschlagen, die auf Ihre Freigabe warten. Die Verbindung läuft nur, solange der Assistent sie nutzt, spricht nur mit diesem Assistenten, nutzt kein Netzwerk und ist aus, bis Sie sie einschalten.</p>
+        <ol class="steps">
+          <li>Öffnen Sie <b>KI-Entwürfe</b> und scrollen Sie zu <b>KI-Assistenten (MCP)</b>.</li>
+          <li>Aktivieren Sie <b>KI-Assistenten die Nutzung von Questionnaire Autopilot erlauben</b>. Darunter erscheint der Einrichtungstext für Ihren Computer.</li>
+          <li>Klicken Sie für Claude Desktop auf <b>Kopieren</b> neben <b>Claude Desktop: in claude_desktop_config.json eintragen</b> und fügen Sie den Text in diese Datei ein. Kopieren Sie für Cursor den Text für <code>.cursor/mcp.json</code>. Kopieren Sie für jeden anderen Assistenten den Befehl unter <b>Jeder andere MCP-Client</b>.</li>
+          <li>Starten Sie den Assistenten neu. Er führt Questionnaire Autopilot nun unter seinen Werkzeugen.</li>
+          <li>Zeigt die Karte Vorschläge von Assistenten, die auf Prüfung warten, klicken Sie auf <b>Vorschläge öffnen</b> und geben Sie sie wie in <a href="#approve-proposals">6.3</a> beschrieben frei.</li>
+          <li>Jede Nutzung durch einen Assistenten wird im Aktivitätsprotokoll aufgeführt. Um jeden Zugriff zu beenden, deaktivieren Sie das Kästchen.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/ai-drafting.webp" alt="Die Seite KI-Entwürfe: Modelle auf diesem Computer, Cloud-Dienste, die Einstellungen des gewählten Modells und die Karte KI-Assistenten (MCP)" width="3200" height="2000" loading="lazy"><figcaption>KI-Entwürfe, mit der Karte KI-Assistenten (MCP) unten</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="intellinaire">
+        <h3>10.5 Intellinaire, der Assistent</h3>
+        <dl class="guide-meta"><dt>Wo</dt><dd><b>Unterhaltungen</b>, unter Intellinaire, oder <b>Intellinaire fragen</b> unten im Menü.</dd><dt>Sie brauchen</dt><dd>Ein Modell, eingerichtet auf der Seite KI-Entwürfe (<a href="#ai-local">10.1</a> oder <a href="#ai-cloud">10.2</a>).</dd></dl>
+        <p>Intellinaire beantwortet Fragen zur App und zu Ihrer Arbeit, bereitet Änderungen zur Freigabe vor und hilft bei anderer Arbeit, etwa beim Schreiben oder Analysieren. Es weiß, von welcher Seite Sie kamen und welche Frage Sie auf der Prüfseite ausgewählt haben, sodass sich „Verbessere diese Antwort“ auf diese Frage bezieht.</p>
+        <h4>Eine Frage stellen</h4>
+        <ol class="steps">
+          <li>Öffnen Sie <b>Unterhaltungen</b>, klicken Sie auf <b>Intellinaire fragen</b> oder drücken Sie <kbd>Strg</kbd>, <kbd>Umschalt</kbd> und <kbd>I</kbd>.</li>
+          <li>Geben Sie Ihre Frage ein und drücken Sie <kbd>Enter</kbd>. Drücken Sie <kbd>Umschalt</kbd> und <kbd>Enter</kbd> für eine neue Zeile.</li>
+          <li>Jeder Schritt von Intellinaire, etwa das Lesen der Prüfliste oder das Durchsuchen Ihrer Bibliothek, wird über der Antwort aufgeführt. Klicken Sie auf einen Schritt, um zu sehen, was gelesen wurde.</li>
+          <li>Stellen Sie Folgefragen in derselben Unterhaltung; der Zusammenhang bleibt erhalten.</li>
+          <li>Um eine Antwort anzuhalten, klicken Sie auf die rote Stopp-Schaltfläche. Zeigen Sie auf eine Antwort, um sie zu kopieren oder neu schreiben zu lassen. Zeigen Sie auf Ihre eigene Nachricht, um sie zu bearbeiten und erneut zu senden.</li>
+        </ol>
+        <p>Der Kreis neben dem Modellnamen zeigt, wie viel vom Gedächtnis des Modells die Unterhaltung belegt. Ist er voll, werden ältere Nachrichten automatisch zusammengefasst.</p>
+        <h4>Änderungen und Freigaben</h4>
+        <p>Intellinaire kann eine neue Antwort auf eine Frage in der Prüfung vorbereiten, eine neue oder geänderte Antwort in Ihrer Bibliothek, Schutzbegriffe, Einstellungen wie Firmenname oder Darstellung sowie Aufgaben wie das Ausführen der Beispielfirma oder das Erstellen des Vertrauenspakets. Es nimmt nie selbst eine Änderung vor.</p>
+        <ol class="steps">
+          <li>Bitten Sie um die Änderung, zum Beispiel „Verbessere die Antwort auf Q12 nur mit freigegebenen Nachweisen“ oder „Füge Salesforce zu den Schutzbegriffen hinzu“.</li>
+          <li>In der Antwort erscheint eine Karte <b>Vorgeschlagene Änderung</b>. Bei einer Antwort zeigt sie die neue Formulierung im Vergleich zur aktuellen Antwort, mit dem Urteil der Aussagenprüfung.</li>
+          <li>Klicken Sie auf <b>Freigeben</b>, um die Änderung anzuwenden, oder auf <b>Ablehnen</b>, um alles so zu lassen.</li>
+          <li>Bei einer geänderten Antwort exportieren Sie die endgültige Datei von der Prüfseite, um sie in die Datei des Kunden zu schreiben.</li>
+        </ol>
+        <p class="guide-note">Änderungen an der Bibliothek funktionieren mit CSV-Bibliotheken. Bevor eine Bibliotheksdatei geändert wird, wird die vorherige Version daneben gespeichert, mit Datum und Uhrzeit im Namen.</p>
+        <h4>Dateien, Bilder und Websuche</h4>
+        <ol class="steps">
+          <li>Um eine Datei anzuhängen, klicken Sie auf die Büroklammer, ziehen Sie die Datei in die Unterhaltung oder fügen Sie sie ein. Excel-, Word-, PDF-, CSV-, Text- und Code-Dateien bis 8 MB können angehängt werden.</li>
+          <li>Um ein Bild anzuhängen, klicken Sie auf die Bild-Schaltfläche, ziehen Sie es hinein oder fügen Sie einen Screenshot ein. Modelle, die Bilder annehmen, können es lesen.</li>
+          <li>Damit Intellinaire für eine Nachricht im Web sucht, klicken Sie vor dem Senden auf <b>Im Web suchen</b>. Die verwendeten Quellen werden unter der Antwort aufgeführt.</li>
+          <li>Für vollständigere Web-Ergebnisse öffnen Sie <b>Unterhaltungseinstellungen</b> oben rechts in der Unterhaltung und fügen einen API-Schlüssel für Brave Search oder Tavily hinzu. Ohne Schlüssel wird eine einfache Suche verwendet.</li>
+        </ol>
+        <p class="guide-note">Mit einem Cloud-Modell fragt die App vor der ersten Nachricht einmal nach Ihrer Erlaubnis. Ihre Nachrichten, angehängten Dateien und die App-Details, die Intellinaire liest, werden dann an diesen Dienst gesendet. Sie können die Erlaubnis in den Unterhaltungseinstellungen widerrufen. API-Schlüssel werden nie an ein Modell gesendet.</p>
+        <h4>Unterhaltungen verwalten</h4>
+        <ol class="steps">
+          <li>Klicken Sie oben in der Liste der Unterhaltungen auf <b>Neue Unterhaltung</b> oder drücken Sie <kbd>Strg</kbd>, <kbd>Umschalt</kbd> und <kbd>O</kbd>.</li>
+          <li>Finden Sie eine Unterhaltung in der nach Datum gruppierten Liste oder tippen Sie in <b>Unterhaltungen durchsuchen</b>.</li>
+          <li>Zeigen Sie auf eine Unterhaltung und klicken Sie auf die drei Punkte. Dort stehen <b>Umbenennen</b>, <b>Oben anheften</b>, <b>Als Markdown kopieren</b> und <b>Löschen</b> zur Wahl.</li>
+          <li>Um für eine Unterhaltung ein anderes Modell zu verwenden, klicken Sie oben rechts auf den Modellnamen und wählen Sie ein anderes.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/intellinaire-chat.jpg"><source src="../assets/guide/intellinaire-chat.mp4" type="video/mp4"></video><figcaption>Intellinaire, der Assistent</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">11. Referenz</h2>
+
+      <section class="guide-section" id="command-line">
+        <h3>11.1 Kommandozeile</h3>
+        <p>Jede Hauptaufgabe gibt es auch als Befehl, für Skripte und geplante Aufgaben. Die Befehlszeile ist Teil der installierten App und nutzt dieselbe Lizenz; aktivieren Sie die App also zuerst.</p>
+        <ol class="steps">
+          <li>Öffnen Sie ein Terminal. Öffnen Sie unter Windows nach der Installation ein neues Eingabeaufforderungs- oder PowerShell-Fenster; das Installationsprogramm fügt <code>qa</code> Ihrem Pfad hinzu. Verwenden Sie unter Linux nach der Installation des <code>.deb</code> <code>questionnaire-autopilot</code> anstelle von <code>qa</code>, oder den Pfad der AppImage-Datei.</li>
+          <li>Führen Sie <code>qa self-test</code> aus, um zu bestätigen, dass alles funktioniert. Es führt 34 eingebaute Prüfungen aus.</li>
+          <li>Führen Sie den Befehl für Ihre Aufgabe aus den Tabellen unten aus. Befehle, die Dateien schreiben, speichern sie im Ordner, der nach <code>--out</code> angegeben ist. Hängen Sie an jeden Befehl <code>--help</code> an, um seine Optionen aufzulisten.</li>
+        </ol>
+        <h4>Fragebögen und die Bibliothek</h4>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Befehl</th><th>Was er tut</th></tr></thead>
+          <tbody>
+            <tr><td><code>qa demo</code></td><td>Führt die fiktive Beispielfirma aus.</td></tr>
+            <tr><td><code>qa init-library my_answers.csv</code></td><td>Erstellt eine Bibliothek aus der Vorlage.</td></tr>
+            <tr><td><code>qa check-library my_answers.csv</code></td><td>Prüft den Zustand der Bibliothek.</td></tr>
+            <tr><td><code>qa import-history done.xlsx --out approval_candidates.csv</code></td><td>Gewinnt Antworten aus einem ausgefüllten Fragebogen zurück.</td></tr>
+            <tr><td><code>qa preview incoming.xlsx</code></td><td>Zeigt die gefundenen Fragen, Antwortspalten und Quelltabellen, ohne Dateien zu schreiben. Korrigieren Sie sie mit <code>--sheet</code>, <code>--question-col</code>, <code>--answer-col</code> und <code>--id-col</code>.</td></tr>
+            <tr><td><code>qa run incoming.xlsx --library my_answers.csv --out out/acme</code></td><td>Beantwortet einen Fragebogen. Fügen Sie <code>--provider</code> und <code>--model</code> für KI-Entwürfe hinzu und <code>--allow-cloud</code> für einen Cloud-Dienst.</td></tr>
+            <tr><td><code>qa --output-language de run incoming.xlsx --library my_answers.csv --out out/acme</code></td><td>Schreibt die Dateien jedes Befehls in einer anderen Sprache: <code>en</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>pt</code> (Portugal) oder <code>it</code>. Die Option steht vor dem Befehl. Siehe <a href="#language">3.4</a>.</td></tr>
+            <tr><td><code>qa check-final final.xlsx --library my_answers.csv --out out/check</code></td><td>Prüft die endgültige Datei. Endet mit Code 3, solange etwas gefährdet ist.</td></tr>
+            <tr><td><code>qa truth-check final.xlsx --library my_answers.csv</code></td><td>Führt Truth Check aus. Endet mit Code 3, solange es Sperrgründe gibt. Fügen Sie <code>--json</code> für maschinenlesbare Ausgabe hinzu.</td></tr>
+            <tr><td><code>qa verify pack.qaproof</code></td><td>Prüft ein überprüfbares Paket. Endet mit Code 2, wenn die Prüfung fehlschlägt. Fügen Sie <code>--questionnaire</code> oder <code>--evidence</code> hinzu, um Dateien damit zu vergleichen.</td></tr>
+            <tr><td><code>qa build-trust-pack --library my_answers.csv --company "Your Company" --out trust-pack</code></td><td>Erstellt ein Vertrauenspaket für Kunden.</td></tr>
+            <tr><td><code>qa portal parse|start|list</code></td><td>Findet Fragen in eingefügtem Portaltext, beantwortet sie oder listet Sitzungen auf.</td></tr>
+            <tr><td><code>qa interview answers.json</code></td><td>Macht aus den in einer Datei gespeicherten Antworten zum ersten Fragebogen Aussagen zur Freigabe.</td></tr>
+            <tr><td><code>qa memory list|recognise</code></td><td>Listet gemerkte Antworten für Standardfragebögen auf oder prüft, ob eine Datei erkannt wird.</td></tr>
+          </tbody>
+        </table></div>
+        <h4>Programm, Kunden und Schlüssel</h4>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Befehl</th><th>Was er tut</th></tr></thead>
+          <tbody>
+            <tr><td><code>qa program status</code></td><td>Sicherheitswert, Erfüllungsgrad und Fristen. Weitere Aktionen sind <code>readiness</code>, <code>report</code>, <code>policies</code>, <code>audit-package</code>, <code>trust-center</code>, <code>import-scan</code>, <code>run-checks</code> und <code>standards</code>.</td></tr>
+            <tr><td><code>qa ledger list|customer|drift|notice</code></td><td>Was jedem Kunden gesagt wurde, welche Kunden von Änderungen betroffen sind, und ein Entwurf für eine Mitteilung.</td></tr>
+            <tr><td><code>qa commitments import|list|approve|remove</code></td><td>Vertragliche Pflichten gegenüber einem Kunden.</td></tr>
+            <tr><td><code>qa ai-kit</code></td><td>Schlägt Antworten auf KI-Fragen aus dem KI-Inventar vor.</td></tr>
+            <tr><td><code>qa signing-key show|create|replace|backup|restore</code></td><td>Verwaltet den Signaturschlüssel.</td></tr>
+            <tr><td><code>qa mcp</code></td><td>Die MCP-Verbindung für KI-Assistenten. Assistenten starten sie selbst; schalten Sie sie zuerst unter KI-Entwürfe ein.</td></tr>
+            <tr><td><code>qa license status</code></td><td>Zeigt die Lizenz dieses Computers. <code>qa license activate KEY</code> aktiviert sie, <code>qa license deactivate</code> gibt sie frei.</td></tr>
+            <tr><td><code>qa version</code></td><td>Zeigt die Version.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/command-line.jpg"><source src="../assets/guide/command-line.mp4" type="video/mp4"></video><figcaption>Kommandozeile</figcaption></figure>
+      </section>
+
+      <section class="guide-section guide-ref" id="statuses">
+        <h3>11.2 Status und Bewertungen</h3>
+        <p>Eine Übersicht der Bezeichnungen, die die App verwendet. Jede wird im angegebenen Abschnitt ausführlich erklärt.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Wo</th><th>Bezeichnungen</th><th>Abschnitt</th></tr></thead>
+          <tbody>
+            <tr><td>Beantwortete Fragen</td><td>Zugeordnet, Entworfen, Vorgeschlagen, Nachweis fehlt, Rechtliche Prüfung, Markiert, Entwurf blockiert, Geprüft</td><td><a href="#answer-questionnaire">5.3</a></td></tr>
+            <tr><td>Prüfergebnisse</td><td>Freigegebene Formulierung, Stimmig, Nicht in der Bibliothek, Rechtlich zu bestätigen, Gefährdet, Unbeantwortet</td><td><a href="#review-and-edit">5.4</a></td></tr>
+            <tr><td>Truth Check und Kundenhinweise</td><td>Sperrgrund, Sollte behoben werden, Hinweis</td><td><a href="#truth-check">5.5</a>, <a href="#customers">5.9</a></td></tr>
+            <tr><td>Vertragliche Pflichten</td><td>Vorgeschlagen, freigegeben</td><td><a href="#customers">5.9</a></td></tr>
+            <tr><td>Zustand der Bibliothek</td><td>Aktiv, Weitergabe erlaubt, Läuft bald ab, Abgelaufen, Zurückgestellt</td><td><a href="#library-health">6.4</a></td></tr>
+            <tr><td>Vorschläge</td><td><code>REVIEW_REQUIRED</code>, <code>APPROVED</code></td><td><a href="#approve-proposals">6.3</a></td></tr>
+            <tr><td>Anforderungen der Rahmenwerke</td><td>Erfüllt, teilweise erfüllt, Lücke, nicht bewertet</td><td><a href="#frameworks">7.1</a></td></tr>
+            <tr><td>Schutzmaßnahmen</td><td>Umgesetzt, Teilweise, Geplant, Nicht umgesetzt, Entfällt, nicht bewertet</td><td><a href="#safeguards">7.3</a></td></tr>
+            <tr><td>Risiken</td><td>Kritisch (20 bis 25), Hoch (12 bis 19), Mittel (5 bis 11), Niedrig (unter 5)</td><td><a href="#risks">8.1</a></td></tr>
+            <tr><td>Lieferanten</td><td>Kritisch, Hoch, Mäßig, Niedrig</td><td><a href="#vendors">8.2</a></td></tr>
+            <tr><td>Domain-Noten</td><td>A bis F</td><td><a href="#automated-checks">9.4</a></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="shortcuts">
+        <h3>11.3 Tastenkürzel</h3>
+        <p>Verwenden Sie auf einem Mac <kbd>Befehlstaste</kbd>, wo in dieser Tabelle <kbd>Strg</kbd> steht.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Tasten</th><th>Wo</th><th>Was er tut</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Strg</kbd> <kbd>K</kbd></td><td>Überall</td><td>Öffnet die Schnellaktionen.</td></tr>
+            <tr><td><kbd>Strg</kbd> <kbd>Umschalt</kbd> <kbd>I</kbd></td><td>Überall</td><td>Öffnet Intellinaire.</td></tr>
+            <tr><td><kbd>Strg</kbd> <kbd>Umschalt</kbd> <kbd>O</kbd></td><td>Unterhaltungen</td><td>Beginnt eine neue Unterhaltung.</td></tr>
+            <tr><td><kbd>Enter</kbd>, <kbd>Umschalt</kbd> <kbd>Enter</kbd></td><td>Unterhaltungen</td><td>Sendet die Nachricht; fügt eine neue Zeile ein.</td></tr>
+            <tr><td><kbd>Pfeil nach oben</kbd>, <kbd>Pfeil nach unten</kbd></td><td>Prüfen und bearbeiten</td><td>Springt zur vorherigen oder nächsten Frage.</td></tr>
+            <tr><td><kbd>C</kbd>, <kbd>D</kbd>, <kbd>N</kbd>, <kbd>B</kbd></td><td>Begleitfenster für Portale</td><td>Antwort kopieren; als erledigt markieren und zur nächsten; nächste; zurück.</td></tr>
+            <tr><td><kbd>Strg</kbd> und Mausrad</td><td>Bibliotheksatlas</td><td>Vergrößert und verkleinert.</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Fenster und Listen</td><td>Schließt die Schnellaktionen oder das Lizenzfenster.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="file-types">
+        <h3>11.4 Unterstützte Dateien</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Zweck</th><th>Dateitypen</th></tr></thead>
+          <tbody>
+            <tr><td>Zu beantwortende oder zu prüfende Fragebögen</td><td>Excel (<code>.xlsx</code>, <code>.xlsm</code>), Word (<code>.docx</code>), PDF, CSV und Text. Ältere <code>.xls</code>- und <code>.doc</code>-Dateien müssen zuerst im neueren Format gespeichert werden.</td></tr>
+            <tr><td>Antwortbibliothek</td><td>CSV oder Excel. Änderungen des Assistenten an der Bibliothek funktionieren nur mit CSV.</td></tr>
+            <tr><td>Verträge</td><td>Word (<code>.docx</code>), PDF oder Text, oder eingefügter Text.</td></tr>
+            <tr><td>Scans, Benutzerlisten und Mitarbeiterlisten</td><td>Exporte als CSV oder Excel.</td></tr>
+            <tr><td>Nachweise</td><td>Jede Datei.</td></tr>
+            <tr><td>Anhänge in Unterhaltungen</td><td>Excel, Word, PDF, CSV, Text, Code und Bilder, bis 8 MB.</td></tr>
+          </tbody>
+        </table></div>
+        <p>PDF-Fragebögen mit Formularfeldern werden direkt ausgefüllt. Bei einem PDF ohne Formularfelder werden die Antworten in Word- und Excel-Dokumente geschrieben, nummeriert wie die Fragen im PDF. Ein gescanntes PDF, das nur Bilder enthält, hat keinen lesbaren Text; bitten Sie den Kunden um ein anderes Format.</p>
+      </section>
+
+      <section class="guide-section" id="troubleshooting">
+        <h3>11.5 Fehlerbehebung und Support</h3>
+        <ol class="steps">
+          <li><b>Die App meldet „Ein Teil der App wurde beim Laden blockiert“.</b> Ein Werbeblocker oder Webfilter, etwa AdGuard, filtert die Verbindung der App zu sich selbst. Erlauben Sie in diesem Programm <code>127.0.0.1</code> oder fügen Sie Questionnaire Autopilot zu seinen Ausnahmen hinzu, und öffnen Sie die App dann erneut.</li>
+          <li><b>Windows meldet „Der Computer wurde durch Windows geschützt“.</b> Klicken Sie auf <b>Weitere Informationen</b> und dann auf <b>Trotzdem ausführen</b>.</li>
+          <li><b>Das AppImage startet unter Linux nicht.</b> Installieren Sie das Paket <code>libfuse2</code> (<code>libfuse2t64</code> unter Ubuntu 24.04 und neuer), oder verwenden Sie die <code>.deb</code>-Datei.</li>
+          <li><b>Bei der Aktivierung heißt es, der Schlüssel sei bereits auf drei Computern aktiv.</b> Deaktivieren Sie einen davon im Lizenzfenster, oder schreiben Sie an <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a>, wenn dieser Computer nicht mehr verfügbar ist.</li>
+          <li><b>Die App bittet, die Lizenz zu bestätigen.</b> Sie hat den Lizenzdienst seit 30 Tagen nicht erreicht, oder das Datum des Computers wurde geändert. Verbinden Sie sich mit dem Internet, öffnen Sie das Lizenzfenster und klicken Sie auf <b>Jetzt prüfen</b>.</li>
+          <li><b>Die Vorschau findet keine Fragen oder die falschen.</b> Öffnen Sie <b>Zuordnung beim Einlesen korrigieren</b> und geben Sie Tabellenblatt und Fragenspalte selbst an. Ein Fragebogen braucht eine Spalte mit Fragen, meist mit Frage, Anforderung oder Kontrolle überschrieben.</li>
+          <li><b>Eine Frage, die Sie zugeordnet erwartet hatten, steht auf Nachweis fehlt.</b> Fügen Sie die Formulierung des Kunden in die Spalte <code>keywords</code> der passenden Bibliothekszeile ein, oder fügen Sie eine neue freigegebene Antwort hinzu.</li>
+          <li><b>Der Export stoppt wegen Sperrgründen aus Truth Check.</b> Siehe <a href="#truth-check">5.5</a>.</li>
+          <li><b>Verbindung testen schlägt bei einem lokalen Modell fehl.</b> Stellen Sie sicher, dass der Modellserver läuft und die Adresse in der App zu seinem Port passt.</li>
+          <li><b>Ein KI-Assistent führt Questionnaire Autopilot nicht auf.</b> Stellen Sie sicher, dass das Kästchen auf der Karte KI-Assistenten (MCP) aktiviert ist, dass der Einrichtungstext genau wie kopiert eingefügt wurde, und starten Sie den Assistenten neu.</li>
+          <li><b>Alles andere.</b> Schreiben Sie an <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a>, mit Ihrem Betriebssystem, der unten im Menü angezeigten Version und dem, was Sie gesehen haben. Wenn wir die App auf Ihrem Computer nicht zum Laufen bringen, erhalten Sie innerhalb von 14 Tagen nach dem Kauf eine Erstattung.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/troubleshooting.jpg"><source src="../assets/guide/troubleshooting.mp4" type="video/mp4"></video><figcaption>Fehlerbehebung: von einem Werbeblocker blockiert</figcaption></figure>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+
+<footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="index.html"><img src="../assets/icon.png" alt="" width="32" height="32"><span>PrautoForge</span></a><p>Questionnaire Autopilot<br>Sicherheit, Regelkonformität und Fragebögen auf Ihrem eigenen Computer.</p></div><div><p class="footer-label">Entdecken</p><a href="workflow.html">Ablauf</a><a href="pricing.html">Preise &amp; Voraussetzungen</a><a href="user-guide.html">Benutzerhandbuch</a><a href="guides/index.html">Artikel &amp; Vorlage</a><a href="/de/changelog.html">Neuerungen</a></div><div><p class="footer-label">Unsere Apps</p><a href="/itsypetsy/">itsyPetsy: Tierbetreuung in Ihrer Nähe</a><a href="/penble/">Penble: Dating und echte Abendessen</a></div><div><p class="footer-label">Hilfe &amp; Richtlinien</p><a href="support.html">Support</a><a href="privacy.html">Datenschutz</a><a href="terms.html">Bedingungen &amp; Erstattungen</a><a href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a></div><div class="footer-base"><nav class="footer-langs lang-switch" aria-label="Sprache"><a href="../user-guide.html" lang="en" hreflang="en">English</a><a href="user-guide.html" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="../fr/user-guide.html" lang="fr" hreflang="fr">Français</a><a href="../es/user-guide.html" lang="es" hreflang="es">Español</a><a href="../pt/user-guide.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../it/user-guide.html" lang="it" hreflang="it">Italiano</a></nav><nav class="socials" aria-label="Soziale Medien"><a href="https://www.instagram.com/prautofautoq/" rel="me noopener" target="_blank" aria-label="PrautoForge auf Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></nav><p class="copyright">© 2026 PrautoForge.</p></div></div></footer>
+</body>
+</html>

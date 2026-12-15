@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guida utente, Questionnaire Autopilot</title>
+  <meta name="description" content="Il manuale completo di Questionnaire Autopilot: installazione e licenza, risposta e controllo dei questionari, questionari su portale, clienti e contratti, la libreria di risposte, i pacchetti verificabili, il programma di sicurezza, la redazione con IA e la riga di comando, passo per passo.">
+  <meta name="theme-color" content="#0c0c0b">
+  <link rel="canonical" href="https://prautoforge.com/it/user-guide.html">
+  <link rel="icon" href="../assets/icon.png">
+  <script src="../assets/theme.js"></script>
+  <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../style.css"><script src="../assets/navigation.js" defer></script><link rel="alternate" hreflang="en" href="https://prautoforge.com/user-guide.html"><link rel="alternate" hreflang="de" href="https://prautoforge.com/de/user-guide.html"><link rel="alternate" hreflang="fr" href="https://prautoforge.com/fr/user-guide.html"><link rel="alternate" hreflang="es" href="https://prautoforge.com/es/user-guide.html"><link rel="alternate" hreflang="pt-BR" href="https://prautoforge.com/pt/user-guide.html"><link rel="alternate" hreflang="it" href="https://prautoforge.com/it/user-guide.html"><link rel="alternate" hreflang="x-default" href="https://prautoforge.com/user-guide.html"></head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto</a><header class="site-header"><div class="shell nav-shell"><a class="brand" href="index.html" aria-label="Home page di PrautoForge"><img src="../assets/icon.png" alt="" width="34" height="34"><span>PrautoForge</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav class="main-nav" id="primary-nav" aria-label="Navigazione principale"><a href="index.html">Prodotto</a><a href="workflow.html">Flusso di lavoro</a><a href="pricing.html">Prezzi</a><a href="user-guide.html" aria-current="page">Guida utente</a><a href="guides/index.html">Articoli</a><a class="nav-support" href="support.html">Assistenza</a></nav><a class="nav-cta" href="index.html#buy">Scarica l'app</a><details class="lang-pick"><summary aria-label="Lingua: Italiano" title="Lingua"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></svg><span>IT</span></summary><div class="lang-list"><a href="../user-guide.html" lang="en" hreflang="en">English</a><a href="../de/user-guide.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/user-guide.html" lang="fr" hreflang="fr">Français</a><a href="../es/user-guide.html" lang="es" hreflang="es">Español</a><a href="../pt/user-guide.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="user-guide.html" lang="it" hreflang="it" aria-current="page">Italiano</a></div></details><button class="theme-switch" type="button" aria-label="Passa da chiaro a scuro"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div></header>
+
+
+<main id="main" class="shell guide-shell">
+  <div class="guide-intro">
+    <p class="eyebrow">Guida utente, versione 1.7.6</p>
+    <h1>Guida utente di Questionnaire Autopilot.</h1>
+    <p class="doc-lede">Questa guida spiega ogni parte di Questionnaire Autopilot, dall'installazione alla riga di comando. È scritta per chi risponde ai questionari di sicurezza e per chi si occupa della sicurezza, che lavorino o meno nell'IT.</p>
+    <div class="guide-howto">
+      <p><b>Come è organizzata questa guida.</b> La parte 1 spiega cosa fa l'app e i termini che usa; leggila per prima se l'app è nuova per te. Le parti 2 e 3 trattano l'installazione e la disposizione della finestra. Le parti da 4 a 10 seguono il menu a sinistra dell'app, gruppo per gruppo, così ogni sezione si trova nello stesso ordine che vedi sullo schermo. La parte 11 è materiale di riferimento: comandi, stati, scorciatoie, tipi di file e risoluzione dei problemi.</p>
+      <p><b>Come è scritta ogni sezione.</b> Una sezione descrive un'attività. Comincia indicando dove trovare la pagina nell'app e cosa ti serve prima di iniziare, seguono passi numerati e, quando utile, un'immagine o un breve video degli stessi passi. Le parole in <b>grassetto</b> sono le etichette esatte che vedi sullo schermo. Le parole in <code>questo stile</code> sono nomi di file o cartelle, o comandi da digitare.</p>
+      <p><b>L'azienda di esempio.</b> Immagini e video usano Examplify Inc., un'azienda fittizia i cui file di esempio sono inclusi nell'app, così puoi seguire ogni sezione prima di usare i tuoi file. Alcuni video sono stati registrati con una versione precedente; dove una schermata è cambiata da allora, i passi scritti sono corretti per la versione 1.7.6. I video non hanno audio e non mostrano le finestre del sistema operativo, come la selezione dei file. I video mostrano l'app in inglese.</p>
+    </div>
+  </div>
+
+  <div class="guide-layout">
+    <nav class="guide-toc" aria-label="Sezioni della guida utente">
+      <p class="footer-label">1. Prima di iniziare</p>
+      <a href="#about">1.1 Cosa fa l'app</a>
+      <a href="#terms">1.2 Termini usati in questa guida</a>
+      <a href="#requirements">1.3 Requisiti di sistema</a>
+      <a href="#data">1.4 Dove sono conservate le tue informazioni</a>
+      <a href="#roadmap">1.5 Primi passi consigliati</a>
+      <p class="footer-label">2. Installazione e licenza</p>
+      <a href="#install">2.1 Installare e disinstallare</a>
+      <a href="#trial">2.2 Prova gratuita</a>
+      <a href="#activate">2.3 Attivare e gestire la licenza</a>
+      <p class="footer-label">3. Orientarsi</p>
+      <a href="#layout">3.1 La finestra e il menu</a>
+      <a href="#first-run">3.2 Prima prova con l'azienda di esempio</a>
+      <a href="#appearance-and-shortcuts">3.3 Aspetto e azioni rapide</a>
+      <a href="#language">3.4 Lingua delle schermate e dei file</a>
+      <p class="footer-label">4. Programma di sicurezza</p>
+      <a href="#overview">4.1 Panoramica</a>
+      <a href="#company-profile">4.2 Profilo aziendale e backup</a>
+      <a href="#team-workspace">4.3 Area di lavoro del team, Le mie attività e registro delle attività</a>
+      <p class="footer-label">5. Questionari</p>
+      <a href="#library-atlas">5.1 La pagina Area di lavoro e l'atlante della libreria</a>
+      <a href="#interview">5.2 Il tuo primo questionario</a>
+      <a href="#answer-questionnaire">5.3 Rispondere a un questionario</a>
+      <a href="#review-and-edit">5.4 Rivedere e modificare le risposte</a>
+      <a href="#truth-check">5.5 I rilievi di Truth Check</a>
+      <a href="#export-final">5.6 Esportare il file finale</a>
+      <a href="#check-before-sending">5.7 Controllo prima dell'invio</a>
+      <a href="#portal">5.8 Questionari su portale e la finestra di supporto</a>
+      <a href="#customers">5.9 Clienti, contratti e avvisi di modifica</a>
+      <a href="#standard-memory">5.10 Questionari annuali: SIG, CAIQ, HECVAT e VSA</a>
+      <p class="footer-label">6. Libreria di risposte</p>
+      <a href="#create-library">6.1 Creare la libreria di risposte</a>
+      <a href="#build-library">6.2 Costruire la libreria dai questionari passati</a>
+      <a href="#approve-proposals">6.3 Approvare le dichiarazioni proposte</a>
+      <a href="#library-health">6.4 Controllare lo stato della libreria</a>
+      <a href="#guard-terms">6.5 Termini controllati</a>
+      <a href="#trust-pack">6.6 Pacchetto di fiducia per i clienti</a>
+      <a href="#signing-key">6.7 La chiave di firma</a>
+      <a href="#verify-pack">6.8 Come un cliente verifica un pacchetto verificabile</a>
+      <p class="footer-label">7. Conformità</p>
+      <a href="#frameworks">7.1 Preparazione ai framework</a>
+      <a href="#standards">7.2 Norme e aggiornamenti</a>
+      <a href="#safeguards">7.3 Valutare le misure di sicurezza</a>
+      <a href="#policies">7.4 Politiche di sicurezza</a>
+      <a href="#evidence">7.5 Evidenze e pacchetto di audit</a>
+      <a href="#privacy-ai">7.6 Privacy, IA e Centro di fiducia</a>
+      <p class="footer-label">8. Rischio</p>
+      <a href="#risks">8.1 Registro dei rischi</a>
+      <a href="#vendors">8.2 Rischio fornitori</a>
+      <a href="#vulnerabilities">8.3 Vulnerabilità</a>
+      <a href="#access-reviews">8.4 Revisioni degli accessi</a>
+      <p class="footer-label">9. Operazioni</p>
+      <a href="#incidents">9.1 Risposta agli incidenti</a>
+      <a href="#calendar-reports">9.2 Calendario e report</a>
+      <a href="#people-training">9.3 Persone e formazione</a>
+      <a href="#automated-checks">9.4 Controlli automatici</a>
+      <p class="footer-label">10. Intellinaire e IA</p>
+      <a href="#ai-local">10.1 IA sul tuo computer</a>
+      <a href="#ai-cloud">10.2 IA con un servizio cloud</a>
+      <a href="#ai-off">10.3 Disattivare la redazione con IA</a>
+      <a href="#mcp">10.4 Collegare un assistente IA (MCP)</a>
+      <a href="#intellinaire">10.5 Intellinaire, l'assistente</a>
+      <p class="footer-label">11. Riferimento</p>
+      <a href="#command-line">11.1 Riga di comando</a>
+      <a href="#statuses">11.2 Stati e valutazioni</a>
+      <a href="#shortcuts">11.3 Scorciatoie da tastiera</a>
+      <a href="#file-types">11.4 File supportati</a>
+      <a href="#troubleshooting">11.5 Risoluzione dei problemi e assistenza</a>
+    </nav>
+
+    <div class="guide-body">
+
+      <h2 class="guide-cat">1. Prima di iniziare</h2>
+      <p class="guide-cat-lede">Leggi questa parte una volta prima di iniziare. Spiega cosa fa l'app, le parole usate in questa guida e dove sono conservate le tue informazioni.</p>
+
+      <section class="guide-section guide-ref" id="about">
+        <h3>1.1 Cosa fa l'app</h3>
+        <p>Questionnaire Autopilot aiuta un'azienda a rispondere ai questionari di sicurezza che le inviano i clienti e a gestire il programma di sicurezza che quelle risposte descrivono. Ha tre aree principali, che corrispondono ai gruppi del menu dell'app.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Area</th><th>A cosa serve</th><th>Dove in questa guida</th></tr></thead>
+          <tbody>
+            <tr><td>Questionari</td><td>Compilare il questionario di un cliente con risposte che la tua azienda ha già approvato, rivedere il risultato, controllarlo prima dell'invio e tenere traccia di ciò che è stato detto a ciascun cliente.</td><td>Parte 5</td></tr>
+            <tr><td>Libreria di risposte</td><td>Tenere le risposte approvate con cui si compila ogni questionario, verificare che siano aggiornate e condividere con i clienti quelle che scegli.</td><td>Parte 6</td></tr>
+            <tr><td>Programma di sicurezza</td><td>Seguire la preparazione a framework come SOC 2 e ISO 27001, con misure di sicurezza, policy, evidenze, rischi, fornitori, incidenti e report.</td><td>Parti 4, 7, 8 e 9</td></tr>
+          </tbody>
+        </table></div>
+        <p>Tre principi valgono ovunque nell'app:</p>
+        <ul class="guide-list-plain">
+          <li><b>Si usano solo formulazioni approvate.</b> Una risposta viene compilata solo con le tue risposte approvate. Se nessuna si applica, la domanda viene messa da parte per una persona. Niente viene inventato.</li>
+          <li><b>Ogni risposta viene controllata.</b> Prima che un file arrivi a un cliente, ogni risposta viene confrontata con le tue risposte approvate e con le registrazioni del tuo programma di sicurezza. Tutto ciò che dichiara senza che queste lo supportino viene segnalato.</li>
+          <li><b>Il tuo lavoro resta sul tuo computer.</b> L'app funziona sul tuo computer e non invia nulla da nessuna parte di sua iniziativa. Le uniche eccezioni sono quelle che attivi tu: un servizio di IA cloud, la ricerca web nell'assistente, la verifica della licenza e la verifica degli aggiornamenti delle norme. Ognuna è descritta dove si configura.</li>
+        </ul>
+      </section>
+
+      <section class="guide-section guide-ref" id="terms">
+        <h3>1.2 Termini usati in questa guida</h3>
+        <dl class="guide-terms">
+          <dt>Questionario</dt><dd>L'elenco di domande di sicurezza che ti invia un cliente o un potenziale cliente, di solito come file Excel o Word, o su un portale web. Il cliente è chiamato anche acquirente.</dd>
+          <dt>Libreria di risposte</dt><dd>Un foglio di calcolo di risposte approvate dalla tua azienda, una risposta per riga, ciascuna con chi l'ha approvata, quando e dove si trova la prova. Chiamato anche le tue risposte approvate.</dd>
+          <dt>Dichiarazione approvata</dt><dd>Una riga della libreria di risposte. Le risposte ai questionari si costruiscono solo con dichiarazioni approvate.</dd>
+          <dt>Evidenze</dt><dd>La prova dietro una dichiarazione o una misura di sicurezza, come una policy, un report di audit, un'esportazione di configurazione o un ticket. Il riferimento è scritto nella libreria; i file si possono conservare nella pagina Evidenza.</dd>
+          <dt>Controllo delle affermazioni</dt><dd>Il controllo che confronta la formulazione di una risposta con le tue dichiarazioni approvate, così una risposta non può dichiarare più di quanto dicono.</dd>
+          <dt>Truth Check</dt><dd>Il controllo che confronta le risposte con le registrazioni del tuo programma di sicurezza, come misure, formazione, revisioni degli accessi e date delle evidenze. Trova risposte che un tempo erano vere ma non lo sono più.</dd>
+          <dt>Termini controllati</dt><dd>Parole che scegli tu, come una certificazione o una normativa, che possono comparire in una risposta solo quando una dichiarazione approvata le supporta.</dd>
+          <dt>Cartella dei risultati</dt><dd>La cartella in cui l'app salva i file che produce. La sua posizione è indicata come <b>Salva i risultati in</b> in ogni pagina che scrive file.</dd>
+          <dt>Cartella del programma</dt><dd>La cartella che contiene il tuo programma di sicurezza: misure, policy, rischi, fornitori, file di evidenza, registrazioni dei clienti e proposte. Vedi <a href="#data">1.4</a>.</dd>
+          <dt>Framework</dt><dd>Un insieme pubblicato di requisiti di sicurezza, come SOC 2, ISO 27001 o NIST CSF 2.0.</dd>
+          <dt>Misura di sicurezza</dt><dd>Una misura di sicurezza, come l'autenticazione a più fattori o i backup. L'app ha 52 misure; ogni requisito di un framework è mappato sulle misure che lo soddisfano.</dd>
+          <dt>Pacchetto di fiducia</dt><dd>Una pagina di panoramica sulla sicurezza per i clienti, creata solo dalle dichiarazioni che hai segnato come condivisibili.</dd>
+          <dt>Centro di fiducia</dt><dd>Un piccolo sito web sulla tua sicurezza, creato dall'app, che pubblichi sull'hosting che preferisci.</dd>
+          <dt>Pacchetto verificabile</dt><dd>Un file <code>.qaproof</code> creato insieme a un questionario compilato. È firmato dalla tua azienda, così il cliente può verificare che le risposte siano esattamente quelle che hai inviato.</dd>
+          <dt>Chiave di firma</dt><dd>La chiave con cui la tua azienda firma i pacchetti verificabili e il Centro di fiducia. Viene creata sul tuo computer e non lo lascia mai, a meno che tu non ne faccia un backup.</dd>
+          <dt>Obbligo</dt><dd>Un impegno trovato in un contratto con un cliente, come un termine di notifica o la localizzazione dei dati, che approvi nella pagina Clienti.</dd>
+          <dt>Intellinaire</dt><dd>L'assistente integrato nell'app. Usa un modello di IA che scegli tu e non cambia mai nulla senza la tua approvazione.</dd>
+          <dt>MCP</dt><dd>Model Context Protocol, lo standard che permette ad assistenti IA come Claude Desktop o Cursor di usare strumenti sul tuo computer. Vedi <a href="#mcp">10.4</a>.</dd>
+        </dl>
+      </section>
+
+      <section class="guide-section guide-ref" id="requirements">
+        <h3>1.3 Requisiti di sistema</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Computer</th><th>Requisito</th></tr></thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 o 11, 64 bit. Non servono diritti di amministratore per l'installazione.</td></tr>
+            <tr><td>macOS</td><td>macOS 11 o successivo, su Apple silicon o Intel.</td></tr>
+            <tr><td>Linux</td><td>64 bit, con il pacchetto <code>.deb</code> o l'AppImage. Su Linux l'app si apre nel browser e funziona comunque solo sul tuo computer.</td></tr>
+            <tr><td>Internet</td><td>Serve per attivare un codice di licenza acquistato, per confermare la licenza al massimo una volta alla settimana e per le funzioni facoltative che la usano. L'app continua a funzionare offline per 30 giorni tra una conferma e l'altra.</td></tr>
+            <tr><td>Modello di IA</td><td>Facoltativo. Un modello sul tuo computer (llama.cpp, Ollama o LM Studio) o una tua chiave per un servizio cloud. L'app non include alcun modello.</td></tr>
+          </tbody>
+        </table></div>
+        <p>Un codice di licenza attiva l'app su un massimo di tre computer di proprietà o sotto il controllo della tua organizzazione.</p>
+      </section>
+
+      <section class="guide-section guide-ref" id="data">
+        <h3>1.4 Dove sono conservate le tue informazioni</h3>
+        <p>Tutto ciò che l'app salva resta in normali cartelle del tuo computer. Niente viene conservato in un account online.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Cosa</th><th>Dove</th></tr></thead>
+          <tbody>
+            <tr><td>Impostazioni, licenza e conversazioni con Intellinaire</td><td>La cartella delle impostazioni: <code>%APPDATA%\Questionnaire Autopilot</code> su Windows, <code>~/Library/Application Support/Questionnaire Autopilot</code> su macOS, <code>~/.config/Questionnaire Autopilot</code> su Linux. Le conversazioni sono nella sua cartella <code>chats</code>.</td></tr>
+            <tr><td>Programma di sicurezza, file di evidenza, registrazioni dei clienti, memoria dei questionari e proposte</td><td>La cartella del programma. È la cartella delle impostazioni qui sopra, a meno che tu non abbia scelto una cartella condivisa in <b>Area di lavoro del team</b> (vedi <a href="#team-workspace">4.3</a>). Le proposte in attesa di approvazione sono nella sua cartella <code>proposals</code>.</td></tr>
+            <tr><td>I file prodotti dall'app: questionari compilati, report, pacchetti di fiducia, policy</td><td>La cartella dei risultati, per impostazione predefinita una cartella chiamata <code>Questionnaire Autopilot</code> nella tua cartella personale. Cambiala con <b>Modificare</b> accanto a <b>Salva i risultati in</b>.</td></tr>
+            <tr><td>La tua libreria di risposte</td><td>Dove hai salvato il file. L'app lo legge da lì e non lo sposta mai.</td></tr>
+            <tr><td>Le chiavi API e la chiave di firma</td><td>Conservate solo su questo computer, protette dal tuo account Windows su Windows, o in un file che solo il tuo account utente può leggere su macOS e Linux.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="guide-note">L'app fa un backup del programma ogni giorno e prima di ogni modifica importante. Vedi <a href="#company-profile">4.2</a> per ripristinarne uno.</p>
+      </section>
+
+      <section class="guide-section" id="roadmap">
+        <h3>1.5 Primi passi consigliati</h3>
+        <p>Se l'app è nuova per te, segui questo ordine. Ogni passo rimanda alla sezione che lo spiega.</p>
+        <ol class="steps">
+          <li>Installa l'app e avvia la prova gratuita o attiva la licenza. Vedi da <a href="#install">2.1</a> a <a href="#activate">2.3</a>.</li>
+          <li>Esegui una volta l'azienda di esempio per vedere un questionario completo dall'inizio alla fine. Vedi <a href="#first-run">3.2</a>.</li>
+          <li>Crea la tua libreria di risposte. Se la tua azienda non ha mai risposto a un questionario, usa <a href="#interview">5.2 Il tuo primo questionario</a>. Se l'ha già fatto, recupera le risposte passate con <a href="#build-library">6.2</a>. Altrimenti parti dal modello in <a href="#create-library">6.1</a>.</li>
+          <li>Rispondi al tuo primo questionario reale, rivedilo ed esporta il file finale. Vedi da <a href="#answer-questionnaire">5.3</a> a <a href="#export-final">5.6</a>.</li>
+          <li>Quando sei pronto, configura il programma di sicurezza: prima il profilo aziendale, poi le misure di sicurezza. Preparazione, policy e report derivano da lì. Vedi le parti 4 e 7.</li>
+          <li>Se vuoi, configura la redazione con IA e l'assistente. Vedi la parte 10.</li>
+        </ol>
+      </section>
+
+      <h2 class="guide-cat">2. Installazione e licenza</h2>
+
+      <section class="guide-section" id="install">
+        <h3>2.1 Installare e disinstallare</h3>
+        <dl class="guide-meta"><dt>Ti serve</dt><dd>Il file ZIP per il tuo computer, dal download della prova gratuita o dalla ricevuta d'acquisto.</dd></dl>
+        <p>Il download è un file ZIP con il nome del tuo computer, per esempio <code>QuestionnaireAutopilot-1.7.6-Windows-x64.zip</code>. Contiene il programma di installazione, un file <code>START HERE</code>, queste guide come file e un elenco di checksum.</p>
+        <h4>Windows 10 e 11</h4>
+        <ol class="steps">
+          <li>Apri lo ZIP e fai doppio clic su <code>QuestionnaireAutopilot-Setup-1.7.6.exe</code>.</li>
+          <li>Se Windows mostra “PC protetto da Windows”, fai clic su <b>Ulteriori informazioni</b>, poi su <b>Esegui comunque</b>. Compare perché il programma di installazione non è ancora firmato.</li>
+          <li>Il programma di installazione è in inglese. Mantieni la cartella suggerita e fai clic su <b>Next</b>. L'app si installa solo per il tuo account utente.</li>
+          <li>Seleziona <b>Create a desktop shortcut</b> se vuoi un collegamento sul desktop, fai clic su <b>Next</b>, poi su <b>Install</b>.</li>
+          <li>Fai clic su <b>Finish</b>. L'app si apre. In seguito aprila dal menu Start o dal collegamento sul desktop.</li>
+          <li>Per disinstallarla, apri <b>Impostazioni</b> di Windows, poi <b>App</b>, trova Questionnaire Autopilot e scegli <b>Disinstalla</b>.</li>
+        </ol>
+        <h4>macOS</h4>
+        <ol class="steps">
+          <li>Apri lo ZIP in modo da vedere <b>Questionnaire Autopilot.app</b>.</li>
+          <li>Trascina Questionnaire Autopilot sulla cartella <b>Applicazioni</b> nel Finder, poi fai doppio clic su di essa in Applicazioni.</li>
+          <li>La prima volta, macOS dice che non può verificare l'app. Fai clic su <b>Fine</b>, apri <b>Impostazioni di Sistema</b>, poi <b>Privacy e sicurezza</b>, scorri verso il basso e fai clic su <b>Apri comunque</b> accanto a Questionnaire Autopilot. Conferma con la password. macOS lo chiede una sola volta.</li>
+          <li>Per disinstallarla, trascina Questionnaire Autopilot da Applicazioni nel Cestino.</li>
+        </ol>
+        <h4>Linux</h4>
+        <ol class="steps">
+          <li>Su Ubuntu, Debian e sistemi simili, fai doppio clic sul file <code>.deb</code> e fai clic su <b>Installa</b> in Software o App Center. Disinstallala dallo stesso punto.</li>
+          <li>Su altri sistemi, fai clic con il tasto destro sul file <code>.AppImage</code>, scegli <b>Proprietà</b>, poi <b>Permessi</b>, e consentine l'esecuzione come programma. Fai doppio clic per avviarlo. Elimina il file per disinstallarlo.</li>
+        </ol>
+        <p class="guide-note">La disinstallazione conserva le impostazioni e il programma. Per rimuovere anche quelli, elimina la cartella delle impostazioni indicata in <a href="#data">1.4</a>.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/install.jpg"><source src="../assets/guide/install.mp4" type="video/mp4"></video><figcaption>Installare e disinstallare su Windows</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="trial">
+        <h3>2.2 Prova gratuita</h3>
+        <p>La prova è l'app completa. Ogni funzione è disponibile per 14 giorni su un computer, senza carta e senza account.</p>
+        <ol class="steps">
+          <li>Apri l'app. Nella schermata di attivazione, fai clic su <b>Avvia la prova gratuita</b>. L'app si apre sulla pagina Panoramica.</li>
+          <li>In alto a destra nella finestra compaiono <b>Prova gratuita</b> e il tempo rimanente, per esempio <b>Mancano 9 giorni</b>. L'ultimo giorno mostra le ore rimanenti.</li>
+          <li>Per conservare il tuo lavoro dopo la prova, acquista una licenza e inserisci il codice: fai clic sull'indicatore della prova in alto a destra, incolla il codice e fai clic su <b>Attiva</b>. Tutto ciò che hai creato resta esattamente com'è.</li>
+        </ol>
+        <p>Quando la prova finisce, l'app si apre sulla schermata di attivazione finché non viene inserito un codice di licenza. Il tuo lavoro resta sul computer. Se decidi di non acquistare, apri <b>Non acquisti? Rimuovi il tuo lavoro da questo computer</b> in quella schermata per eliminarlo. La prova si può fare una sola volta per computer; rimuovere l'app o i suoi dati non ne avvia una nuova.</p>
+        <figure class="guide-clip"><img src="../assets/guide/trial.jpg" alt="La schermata di attivazione con Avvia la prova gratuita e Acquista una licenza sopra il campo del codice di licenza" width="1920" height="1080" loading="lazy"><figcaption>La schermata di attivazione propone la prova gratuita</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="activate">
+        <h3>2.3 Attivare e gestire la licenza</h3>
+        <dl class="guide-meta"><dt>Ti serve</dt><dd>Il tuo codice di licenza, dall'email della ricevuta d'acquisto.</dd></dl>
+        <p>Esistono due tipi di codice. Un codice PrautoForge inizia con <code>QA2</code> e viene verificato sul tuo computer, quindi si attiva senza internet. Un codice Lemon Squeezy viene verificato online, quindi il computer deve essere connesso per attivarlo. In seguito funzionano entrambi allo stesso modo.</p>
+        <ol class="steps">
+          <li>Copia il codice di licenza dalla ricevuta. Spazi, trattini e a capo sono accettati, quindi copialo così come appare.</li>
+          <li>Nella schermata di attivazione, incollalo in <b>Codice di licenza</b> e fai clic su <b>Attiva</b>.</li>
+          <li>L'app si apre sulla pagina Panoramica. In alto a destra compaiono la licenza e i suoi computer, per esempio <b>Dispositivi 1/3</b>.</li>
+        </ol>
+        <p>L'attivazione invia solo il codice e un nome per il computer, come “Windows computer 3F2A9C”. I tuoi questionari, la libreria e i file non vengono mai inviati. Finché il computer è online, l'app conferma la licenza al massimo una volta alla settimana; senza internet continua a funzionare per 30 giorni dall'ultima conferma.</p>
+        <h4>La finestra Licenza</h4>
+        <ol class="steps">
+          <li>Fai clic su <b>Licenza</b> in fondo al menu, oppure sull'indicatore dei dispositivi in alto a destra.</li>
+          <li>La finestra mostra a chi è concessa la licenza dell'app, il tipo di licenza, il codice, <b>Dispositivi</b> (su quanti computer è attivo il codice rispetto al limite), il nome e il codice di questo computer e, per i codici acquistati nello store, quando la licenza è stata confermata l'ultima volta.</li>
+          <li>Fai clic su <b>Controlla ora</b> per confermare subito la licenza, per esempio dopo che il computer è rimasto offline a lungo.</li>
+        </ol>
+        <h4>Spostare la licenza su un altro computer</h4>
+        <ol class="steps">
+          <li>Sul vecchio computer apri la finestra Licenza e fai clic su <b>Disattiva questo computer</b>, poi di nuovo per confermare.</li>
+          <li>Sul nuovo computer attiva l'app con lo stesso codice.</li>
+        </ol>
+        <h4>Computer senza accesso a internet</h4>
+        <ol class="steps">
+          <li>Nella schermata di attivazione apri <b>Usa un file di licenza (computer offline e licenze del proprietario)</b> e annota il codice del computer mostrato.</li>
+          <li>Scrivi a <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> con il numero d'ordine e quel codice del computer.</li>
+          <li>Quando arriva il file di licenza, riapri la stessa sezione e trascina il file nel riquadro, oppure fai clic su <b>Scegli il file</b>. Un file di licenza funziona solo sul computer per cui è stato emesso.</li>
+        </ol>
+        <p class="notice">Dal 31 marzo 2027 l'app non contatta più Lemon Squeezy, lo store che emetteva i codici di licenza prima di quella data. I computer attivati prima restano con licenza. Per attivare un nuovo computer con un codice Lemon Squeezy dopo quella data, scrivi a <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> con la ricevuta per ricevere un codice sostitutivo.</p>
+        <p class="guide-note">Se un computer è stato sostituito o perso prima che potessi disattivarlo, scrivi a <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> con il numero d'ordine.</p>
+      </section>
+
+      <h2 class="guide-cat">3. Orientarsi</h2>
+
+      <section class="guide-section" id="layout">
+        <h3>3.1 La finestra e il menu</h3>
+        <p>L'app ha una sola finestra. Il menu è a sinistra, la pagina su cui lavori occupa il centro e la barra in alto mostra dove ti trovi e la ricerca delle azioni rapide.</p>
+        <ol class="steps">
+          <li>Trova nel menu la pagina che ti serve. È raggruppato così:
+            <ul>
+              <li><b>Programma di sicurezza</b> (senza titolo, in cima): Panoramica, Le mie attività, Profilo aziendale.</li>
+              <li><b>Questionari</b>: Area di lavoro, Rispondi a un questionario, Rivedi e modifica, Controllo prima dell'invio, Questionario su portale, Clienti.</li>
+              <li><b>Libreria di risposte</b>: Crea la tua libreria, Stato della libreria, Pacchetto di fiducia per i clienti.</li>
+              <li><b>Conformità</b>: Framework, Norme e aggiornamenti, Misure di sicurezza, Politiche, Evidenza, Privacy e IA.</li>
+              <li><b>Rischio</b>: Registro dei rischi, Fornitori, Vulnerabilità, Revisioni degli accessi.</li>
+              <li><b>Operazioni</b>: Incidenti, Calendario, Persone e formazione, Controlli automatici, Report, Registro delle attività.</li>
+              <li><b>Intellinaire</b>: Redazione con IA, Conversazione.</li>
+            </ul>
+          </li>
+          <li>Un numero accanto a una voce del menu indica qualcosa in attesa: le domande dell'ultima revisione, o elementi aperti come vulnerabilità oltre la scadenza di correzione.</li>
+          <li>La riga in cima alla pagina mostra il gruppo e la pagina, per esempio <b>Questionari</b>, <b>Rivedi e modifica</b>.</li>
+          <li>In fondo al menu ci sono l'interruttore <b>Modalità scura</b>, il pulsante <b>Lingua</b>, <b>Chiedi a Intellinaire</b>, il numero di versione e <b>Licenza</b>.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/workspace-light.webp" alt="La finestra dell'app con il menu a sinistra, raggruppato per area, e la pagina Area di lavoro" width="3200" height="2000" loading="lazy"><figcaption>La finestra, con il menu raggruppato per area</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="first-run">
+        <h3>3.2 Prima prova con l'azienda di esempio</h3>
+        <p>L'azienda di esempio mostra un questionario completo dall'inizio alla fine, senza nulla da configurare. Usa solo i file di esempio fittizi.</p>
+        <ol class="steps">
+          <li>Apri <b>Area di lavoro</b> in Questionari.</li>
+          <li>Fai clic su <b>Inizia con l'azienda di esempio</b>. L'app legge un questionario di esempio di 40 domande, mostra le domande trovate e risponde con la libreria di esempio.</li>
+          <li>Attendi la fine dell'elaborazione. Il riepilogo mostra quante domande hanno una risposta proposta e quante richiedono una persona.</li>
+          <li>Fai clic su <b>Rivedi le risposte</b> per esaminare i risultati. Continua con <a href="#review-and-edit">5.4 Rivedere e modificare le risposte</a>.</li>
+        </ol>
+        <p class="guide-note">Per vedere le pagine del programma di sicurezza con contenuti di esempio, fai clic su <b>Esplora l'azienda di esempio</b> nella pagina Panoramica. Vedi <a href="#overview">4.1</a>.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/first-run.jpg"><source src="../assets/guide/first-run.mp4" type="video/mp4"></video><figcaption>Prima prova e azienda di esempio</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="appearance-and-shortcuts">
+        <h3>3.3 Aspetto e azioni rapide</h3>
+        <ol class="steps">
+          <li>Usa l'interruttore <b>Modalità scura</b> in fondo al menu per passare da scuro a chiaro. L'app ricorda la tua scelta.</li>
+          <li>Premi <kbd>Ctrl</kbd> e <kbd>K</kbd> (<kbd>Command</kbd> e <kbd>K</kbd> su Mac), oppure fai clic sulla casella di ricerca in cima alla finestra, per aprire l'elenco delle azioni rapide.</li>
+          <li>Digita parte del nome di una pagina o di un'attività, per esempio “stato”, e premi <kbd>Enter</kbd> per aprirla. Usa le frecce per muoverti nell'elenco ed <kbd>Esc</kbd> per chiuderlo.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/appearance-and-shortcuts.jpg"><source src="../assets/guide/appearance-and-shortcuts.mp4" type="video/mp4"></video><figcaption>Aspetto e azioni rapide</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="language">
+        <h3>3.4 Lingua delle schermate e dei file</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd>Il pulsante <b>Lingua</b> (un globo con la lingua attuale) accanto a <b>Modalità scura</b>, in fondo al menu.</dd></dl>
+        <p>L'app ha due scelte di lingua separate. <b>Schermate</b> è la lingua in cui lavori. <b>File che crei</b> è la lingua delle cartelle di lavoro, dei file Word e PDF, dei report, delle policy e dei pacchetti che l'app scrive. Puoi lavorare in una lingua e inviare file a un cliente in un'altra.</p>
+        <ol class="steps">
+          <li>Fai clic su <b>Lingua</b> in fondo al menu. Si apre un breve elenco in due parti.</li>
+          <li>In <b>Schermate</b>, scegli English, Deutsch, Français, Español, Português (Brasil), Português (Portugal) o Italiano. La pagina cambia subito. Ciò che hai digitato senza salvare, la domanda selezionata, i pannelli aperti e la tua posizione nella pagina restano com'erano.</li>
+          <li>In <b>File che crei</b>, scegli English, Deutsch, Français, Español, Português (Brasil), Português (Portugal) o Italiano. Un messaggio conferma la scelta. Ogni file che esporti da quel momento usa quella lingua per il testo scritto dall'app: titoli, stati, spiegazioni, policy, procedure di risposta e report.</li>
+          <li>Per cambiare lingua dalla tastiera, premi <kbd>Ctrl</kbd> e <kbd>K</kbd> (<kbd>Command</kbd> e <kbd>K</kbd> su Mac), digita “lingua” e premi <kbd>Enter</kbd>.</li>
+        </ol>
+        <p>L'app ricorda entrambe le scelte. Al primo avvio le schermate usano la lingua del computer, se l'app la offre, altrimenti l'inglese. Un computer impostato in portoghese riceve Português (Portugal), a meno che non sia impostato sul Brasile. I file partono in inglese finché non scegli un'altra lingua. La schermata di attivazione della licenza, la finestra di supporto per i portali e le risposte di Intellinaire seguono la lingua delle schermate.</p>
+        <p class="guide-note">Le tue parole non vengono mai tradotte: risposte, dichiarazioni nella libreria, domande dei clienti, nomi, evidenze e nomi dei file restano esattamente come sono stati scritti. La riga di comando, i file JSON e i file CSV letti da altri strumenti, i programmi di installazione, <code>verify.html</code> e il manuale di riferimento restano in inglese. I questionari vengono abbinati alla libreria in inglese, quindi le domande in altre lingue richiedono ancora una persona.</p>
+        <p>Dalla riga di comando, aggiungi <code>--output-language</code> prima del comando per scegliere la lingua dei file che scrive, per esempio <code>qa --output-language de run incoming.xlsx --library my_answers.csv --out out/acme</code>. I codici sono <code>en</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>pt</code> (Portogallo) e <code>it</code>.</p>
+        <figure class="guide-clip"><img src="../assets/app/it/language-menu-light.webp" alt="L'elenco Lingua aperto in fondo al menu, con Schermate e File che crei" width="3200" height="2000" loading="lazy"><figcaption>L'elenco Lingua, con una scelta per le schermate e una per i file</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">4. Programma di sicurezza</h2>
+      <p class="guide-cat-lede">Le pagine in cima al menu mostrano lo stato dell'intero programma di sicurezza e contengono i dati aziendali usati dalle altre pagine.</p>
+
+      <section class="guide-section" id="overview">
+        <h3>4.1 Panoramica</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Panoramica</b>, in cima al menu.</dd></dl>
+        <p>La panoramica mostra il punteggio di sicurezza su 100, la preparazione per ogni framework seguito, i rischi aperti, i fornitori da rivedere, gli incidenti aperti, le prossime scadenze e i numeri su evidenze, rilievi, formazione, revisioni degli accessi e controlli automatici.</p>
+        <ol class="steps">
+          <li>Fai clic su <b>Panoramica</b>.</li>
+          <li>Prima di configurare il tuo programma, fai clic su <b>Esplora l'azienda di esempio</b> per caricare il programma di Examplify Inc., oppure su <b>Configura la mia azienda</b> per iniziare il tuo.</li>
+          <li>Fai clic su qualsiasi numero, framework, scadenza o passo successivo per aprirne la pagina.</li>
+          <li>Se una scheda indica, per esempio, <b>1 cliente interessato da modifiche</b>, qualcosa che hai detto a un cliente non è più supportato dalla libreria o dal programma. Fai clic su <b>Clienti</b> in quella scheda. Vedi <a href="#customers">5.9</a>.</li>
+          <li>Per tornare in seguito a un programma vuoto, apri <b>Profilo aziendale</b> e fai clic due volte su <b>Rimuovi tutti i dati del programma</b>. Prima viene fatto un backup.</li>
+        </ol>
+        <p>Il punteggio di sicurezza pesa ogni misura in base a quanto riduce il rischio reale: autenticazione a più fattori, backup e patch contano più di una policy della scrivania pulita.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/overview.jpg"><source src="../assets/guide/overview.mp4" type="video/mp4"></video><figcaption>La panoramica del programma di sicurezza</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="company-profile">
+        <h3>4.2 Profilo aziendale e backup</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Profilo aziendale</b>, in cima al menu.</dd></dl>
+        <p>Il profilo decide quali framework vengono suggeriti, quali termini di notifica valgono per un incidente e quali nomi compaiono nelle policy. Ogni campo viene salvato quando lo lasci.</p>
+        <ol class="steps">
+          <li>Inserisci il nome dell'azienda, il settore, il responsabile della sicurezza e dove le persone segnalano gli incidenti.</li>
+          <li>Scegli i dati che detieni (personali, dei clienti, sanitari, di carte di pagamento, di conti finanziari) e dove operi.</li>
+          <li>Scegli ciò che ti riguarda: vendita alle aziende, società quotata negli Stati Uniti, soggetto NIS2, entità finanziaria dell'UE soggetta a DORA o regolamentazione del NY DFS.</li>
+          <li>Inserisci in ore il termine di preavviso dei contratti con i clienti. Gli incidenti con dati dei clienti lo usano come scadenza.</li>
+          <li>In <b>Framework da seguire</b>, fai clic su ogni framework per aggiungerlo o toglierlo.</li>
+          <li>In <b>Backup</b>, fai clic su <b>Esegui il backup ora</b> prima di una modifica importante. Una copia viene fatta anche ogni giorno, e prima di caricare l'azienda di esempio, rimuovere il programma o ripristinare.</li>
+          <li>Per tornare a un backup, fai clic su <b>Ripristina</b> accanto e di nuovo per confermare. La versione sostituita viene salvata prima.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/company-profile.jpg"><source src="../assets/guide/company-profile.mp4" type="video/mp4"></video><figcaption>Profilo aziendale</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="team-workspace">
+        <h3>4.3 Area di lavoro del team, Le mie attività e registro delle attività</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Profilo aziendale</b>, <b>Area di lavoro del team</b>; <b>Le mie attività</b>; <b>Registro delle attività</b> in Operazioni.</dd><dt>Ti serve</dt><dd>Una cartella condivisa dal tuo team, come OneDrive, Google Drive, Dropbox o un'unità di rete, se più persone lavorano sul programma.</dd></dl>
+        <ol class="steps">
+          <li>Apri <b>Profilo aziendale</b> e trova <b>Area di lavoro del team</b>.</li>
+          <li>Inserisci il tuo nome per il registro delle attività.</li>
+          <li>Per condividere il programma, fai clic su <b>Scegli la cartella</b> accanto a Cartella del programma, seleziona la cartella condivisa e fai clic su <b>Salva l'area di lavoro</b>. Il programma viene copiato lì.</li>
+          <li>Su ogni altro computer, scegli la stessa cartella. I salvataggi vengono bloccati durante la scrittura, così due persone non sovrascrivono mai le modifiche l'una dell'altra.</li>
+          <li>Apri <b>Le mie attività</b> per vedere le misure, i rischi, le revisioni dei fornitori, le revisioni degli accessi e gli incidenti il cui responsabile sei tu.</li>
+          <li>Apri <b>Registro delle attività</b> per vedere ogni modifica con l'ora e il nome della persona, compreso ogni uso da parte di un assistente IA collegato. Scegli una persona in <b>Mostra le modifiche di</b> per vedere solo le sue.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/overview-light.webp" alt="La panoramica con Le mie attività e Registro delle attività nel menu" width="3200" height="2000" loading="lazy"><figcaption>Le mie attività e la panoramica</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">5. Questionari</h2>
+      <p class="guide-cat-lede">L'ordine abituale è: rispondere al questionario (5.3), rivedere le risposte (5.4), gestire eventuali rilievi di Truth Check (5.5), esportare il file finale (5.6) e inviarlo tu. L'app non invia mai nulla a un cliente.</p>
+
+      <section class="guide-section" id="library-atlas">
+        <h3>5.1 La pagina Area di lavoro e l'atlante della libreria</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Area di lavoro</b>, in Questionari.</dd></dl>
+        <p>L'area di lavoro è il punto di partenza per i questionari. Mostra le tue risposte approvate come un atlante: ogni punto è una risposta, e le risposte sullo stesso argomento stanno insieme in una fascia con il nome dell'argomento accanto. Sotto, <b>Configurazione</b> mostra tre passi: le tue risposte approvate, la redazione con IA e il tuo primo questionario.</p>
+        <ol class="steps">
+          <li>In <b>Le tue risposte approvate</b>, fai clic su <b>Scegli il file</b> per selezionare la libreria, oppure su <b>Creane una nuova</b> per partire dal modello.</li>
+          <li>Trascina l'atlante per ruotarlo. Punta una risposta per vederne la domanda.</li>
+          <li>Fai clic su una risposta per aprire una scheda con la risposta completa, il riferimento all'evidenza, chi l'ha approvata e quando, la data di scadenza, se è condivisibile e quante domande dell'ultima elaborazione l'hanno usata.</li>
+          <li>Fai clic su <b>Chiedi a Intellinaire</b> nella scheda per fare domande all'assistente su quella risposta.</li>
+          <li>Fai clic su un argomento sotto l'atlante per mostrare solo le sue risposte. Fai di nuovo clic per mostrarle tutte.</li>
+          <li>Scrivi in <b>Trova una risposta</b> per evidenziare ogni risposta che contiene il testo.</li>
+          <li>Usa i pulsanti <b>+</b> e <b>&minus;</b> per lo zoom, oppure tieni premuto <kbd>Ctrl</kbd> e scorri. L'ultimo pulsante ripristina la vista.</li>
+        </ol>
+        <p>Le risposte scadute appaiono come anelli, quelle messe da parte più piccole e grigie. Mentre si risponde a un questionario, ogni domanda raggiunge le risposte che ha usato, nel colore del suo risultato.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/library-atlas.jpg"><source src="../assets/guide/library-atlas.mp4" type="video/mp4"></video><figcaption>L'atlante della libreria</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="interview">
+        <h3>5.2 Il tuo primo questionario</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Area di lavoro</b>, <b>Primo questionario? Prepara le risposte in 15 minuti</b>.</dd><dt>Usalo quando</dt><dd>La tua azienda non ha ancora una libreria di risposte né un report SOC 2.</dd></dl>
+        <p>L'app fa domande semplici su come lavora la tua azienda e trasforma le tue risposte in dichiarazioni da approvare. Se è il tuo provider cloud a occuparsi di qualcosa, la dichiarazione lo dice. Se qualcosa non è ancora attuato, la dichiarazione dice “Non ancora, previsto entro” una data che scegli, e un rischio viene aggiunto al registro dei rischi perché venga fatto.</p>
+        <ol class="steps">
+          <li>Nella pagina Area di lavoro, fai clic su <b>Primo questionario? Prepara le risposte in 15 minuti</b>.</li>
+          <li>Rispondi a ogni domanda facendo clic sulla scelta vera oggi: dove funzionano i tuoi sistemi, come accede il personale, autenticazione a più fattori, portatili, cifratura, backup, log, revisione del codice, ingressi e uscite del personale, fornitori, il contatto per la sicurezza e l'uso dell'IA. Alcune scelte chiedono un dettaglio in più, come per quanti mesi si conservano i log.</li>
+          <li>Se scegli una risposta diversa dalla prima, inserisci la <b>Data prevista</b> entro cui sarà attuata.</li>
+          <li>Fai clic su <b>Crea le mie dichiarazioni</b>. Il risultato mostra quante dichiarazioni sono pronte per la revisione e quanti rischi sono stati aggiunti.</li>
+          <li>Fai clic su <b>Apri le dichiarazioni</b>. Leggi ogni dichiarazione, correggi tutto ciò che non è esattamente vero e approva quelle che accetti. Vedi <a href="#approve-proposals">6.3</a>.</li>
+          <li>Usa il file approvato come libreria di risposte, poi rispondi al questionario. Vedi <a href="#answer-questionnaire">5.3</a>.</li>
+        </ol>
+        <p class="notice">Le dichiarazioni descrivono solo ciò che hai detto all'app. Leggile una per una prima di approvarle; una volta approvate, possono comparire nelle risposte ai clienti.</p>
+        <figure class="guide-clip"><img src="../assets/guide/interview.webp" alt="Il tuo primo questionario: domande semplici su dove funzionano i sistemi, come accede il personale e l'autenticazione a più fattori, ciascuna con delle scelte" width="3200" height="2000" loading="lazy"><figcaption>Il tuo primo questionario</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="answer-questionnaire">
+        <h3>5.3 Rispondere a un questionario</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Rispondi a un questionario</b>, in Questionari.</dd><dt>Ti serve</dt><dd>Il questionario del cliente così come l'ha inviato (Excel, Word, PDF o CSV; vedi <a href="#file-types">11.4</a>) e la tua libreria di risposte.</dd></dl>
+        <ol class="steps">
+          <li>Fai clic sulla scheda <b>Questionario del cliente</b> e scegli il file del cliente.</li>
+          <li>Fai clic sulla scheda <b>Risposte approvate</b> e scegli la tua libreria, se non è già mostrata.</li>
+          <li>Controlla <b>Salva i risultati in</b>. Fai clic su <b>Modificare</b> per scegliere un'altra cartella.</li>
+          <li>Controlla <b>Redazione con IA</b>. Indica <b>Disattivata</b> finché non configuri un modello (parte 10). Senza IA, le risposte vengono associate, mai redatte.</li>
+          <li>Fai clic su <b>Anteprima delle domande</b>. L'app mostra quante domande ha trovato e, per ciascuna, l'ID, la domanda, dove si trova nel file e dove verrà scritta la risposta.</li>
+          <li>Confronta l'anteprima con il file. Se mancano domande o viene usata la colonna sbagliata, apri <b>Correggi la lettura del file</b>, indica il foglio, la tabella o la pagina e la colonna di domande, risposte o ID (un'intestazione, una lettera o un numero, contando da 1), poi fai di nuovo clic su <b>Anteprima delle domande</b>.</li>
+          <li>Quando l'anteprima è corretta, fai clic su <b>Usa queste domande</b> e attendi la fine dell'elaborazione.</li>
+          <li>Leggi il riepilogo. Mostra quante domande hanno una risposta proposta, quante richiedono una persona e il risultato di Truth Check. Fai clic su <b>Rivedi le risposte</b> per continuare.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/answer-preview.webp" alt="L'anteprima: 40 domande trovate, ciascuna con ID, domanda, riga di origine e posizione della risposta, sopra il pulsante Usa queste domande" width="3200" height="2000" loading="lazy"><figcaption>Passo 5: l'anteprima, prima di rispondere</figcaption></figure>
+        <p>Ogni domanda riceve uno stato:</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Stato</th><th>Significato</th><th>Cosa fare</th></tr></thead>
+          <tbody>
+            <tr><td>Corrispondente</td><td>La tua risposta approvata, copiata parola per parola.</td><td>Verifica che si adatti alla formulazione del cliente.</td></tr>
+            <tr><td>Redatta</td><td>Scritta dal modello di IA a partire da dichiarazioni approvate e controllata rispetto ad esse. Solo con la redazione con IA attiva.</td><td>Leggila confrontandola con le dichiarazioni citate, poi approvala.</td></tr>
+            <tr><td>Suggerita</td><td>Sono state trovate risposte approvate correlate, ma nessuna risponde esattamente alla domanda.</td><td>Scegli o combina le risposte suggerite.</td></tr>
+            <tr><td>Servono evidenze</td><td>Nessuna risposta approvata copre la domanda. Niente è stato inventato.</td><td>Chiedi al responsabile una risposta approvata e aggiungila alla libreria.</td></tr>
+            <tr><td>Revisione legale</td><td>Una domanda contrattuale, di responsabilità o legale. Mai redatta.</td><td>Inoltrala a chi si occupa dei contratti.</td></tr>
+            <tr><td>Segnalata</td><td>La cella contiene istruzioni o una formula, quindi non è stata elaborata.</td><td>Leggi tu la cella e rispondi.</td></tr>
+            <tr><td>Bozza bloccata</td><td>Una bozza dell'IA dichiarava più di quanto dicono le dichiarazioni, quindi è stata scartata.</td><td>Scrivi la risposta partendo dalle dichiarazioni elencate.</td></tr>
+          </tbody>
+        </table></div>
+        <p>La cartella dei risultati riceve una copia compilata del file del cliente (l'originale non viene mai modificato), un report di revisione, una coda di revisione e un elenco delle evidenze mancanti. Le risposte negli elenchi a discesa di Excel vengono compilate solo dove una risposta approvata dice chiaramente sì, no o non applicabile; tutto ciò che è meno chiaro viene lasciato a una persona.</p>
+        <figure class="guide-clip"><img src="../assets/guide/answer-result.webp" alt="Il riepilogo dopo un'elaborazione: 12 domande su 40 con risposta, il conteggio per ogni stato e il risultato di Truth Check" width="3200" height="2000" loading="lazy"><figcaption>Passo 8: il riepilogo dopo l'elaborazione</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="review-and-edit">
+        <h3>5.4 Rivedere e modificare le risposte</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Rivedi e modifica</b>, in Questionari, oppure <b>Rivedi le risposte</b> dopo un'elaborazione.</dd></dl>
+        <ol class="steps">
+          <li>Usa i filtri (<b>Tutte</b>, <b>Richiedono una persona</b>, <b>Redatta</b>, <b>Corrispondente</b>, <b>Modificate</b>) o la casella di ricerca per trovare le domande. Inizia da <b>Richiedono una persona</b>.</li>
+          <li>Fai clic su una domanda. La sua risposta compare accanto alle dichiarazioni approvate da cui deriva. Usa le frecce per passare da una domanda all'altra.</li>
+          <li>Modifica la risposta nella casella. Il verdetto sotto si aggiorna mentre scrivi.</li>
+          <li>Per una risposta redatta che accetti, fai clic su <b>Approva questa formulazione</b>.</li>
+          <li>Fai clic su <b>Usa la formulazione approvata</b> per rimettere il testo approvato, su <b>Cancella</b> per svuotare la risposta, o su <b>Ripristina l'originale</b> per annullare le tue modifiche.</li>
+          <li>Leggi ogni rilievo di Truth Check mostrato sotto il verdetto. Vedi <a href="#truth-check">5.5</a>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Verdetto</th><th>Significato</th></tr></thead>
+          <tbody>
+            <tr><td>Formulazione approvata</td><td>Esattamente la tua risposta approvata.</td></tr>
+            <tr><td>Coerente</td><td>Formulazione modificata che resta entro le tue dichiarazioni approvate.</td></tr>
+            <tr><td>Non in libreria</td><td>Niente nella tua libreria copre la risposta, quindi non può essere controllata.</td></tr>
+            <tr><td>Legale da confermare</td><td>Una domanda legale o contrattuale ha una risposta. Conferma che i consulenti legali l'hanno approvata.</td></tr>
+            <tr><td>A rischio</td><td>La risposta dichiara qualcosa che le tue risposte approvate non supportano.</td></tr>
+            <tr><td>Senza risposta</td><td>Non è stata ancora inserita alcuna risposta.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/review-and-edit.jpg"><source src="../assets/guide/review-and-edit.mp4" type="video/mp4"></video><figcaption>Rivedere e modificare le risposte</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="truth-check">
+        <h3>5.5 I rilievi di Truth Check</h3>
+        <p>Truth Check confronta ogni risposta con le registrazioni del tuo programma di sicurezza: misure, policy, formazione, revisioni degli accessi, controlli automatici, date delle evidenze e inventario dell'IA. Una risposta vera quando è stata approvata può smettere di esserlo; per esempio, una risposta dice che tutto il personale usa l'autenticazione a più fattori, ma l'ultima revisione degli accessi ha trovato un amministratore senza.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Gravità</th><th>Significato</th><th>Effetto</th></tr></thead>
+          <tbody>
+            <tr><td>Bloccante</td><td>Le tue stesse registrazioni contraddicono la risposta.</td><td>Il file finale non viene esportato finché non confermi i blocchi.</td></tr>
+            <tr><td>Da correggere</td><td>La risposta non è sbagliata, ma le registrazioni alla base sono incomplete, per esempio manca un file di evidenza aggiornato.</td><td>Viene segnalato; l'esportazione continua.</td></tr>
+            <tr><td>Nota</td><td>Informazione da considerare.</td><td>Viene segnalato; l'esportazione continua.</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>In <b>Rivedi e modifica</b>, seleziona una domanda con un rilievo. Ogni rilievo indica la registrazione da cui proviene, per esempio una revisione degli accessi o una registrazione della formazione.</li>
+          <li>Decidi cosa è sbagliato: la risposta o la registrazione. Correggi la risposta, oppure correggi la registrazione nella sua pagina (per esempio registra la formazione mancante in Persone e formazione).</li>
+          <li>Quando un rilievo propone una nuova formulazione, fai clic su <b>Usa e approva la formulazione proposta</b> per usarla.</li>
+          <li>Se all'esportazione restano blocchi, l'app li elenca e offre <b>Conferma i blocchi ed esporta</b>. La conferma registra che li hai visti; non modifica né approva alcuna risposta. Se in seguito cambia una risposta o una registrazione, ti viene chiesto di nuovo.</li>
+        </ol>
+        <p class="notice">Un pacchetto verificabile registra che i blocchi sono stati confermati e da chi, e il cliente lo vede quando verifica il pacchetto. Correggi i blocchi dove puoi prima dell'invio.</p>
+        <figure class="guide-clip"><img src="../assets/guide/export-blockers.webp" alt="Non pronto. Truth Check: 3 blocchi, ciascuno con la domanda e la registrazione da cui deriva, con il pulsante Conferma i blocchi ed esporta" width="3200" height="2000" loading="lazy"><figcaption>Blocchi elencati prima dell'esportazione</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="export-final">
+        <h3>5.6 Esportare il file finale</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Rivedi e modifica</b>, <b>Esporta il file finale</b> in alto a destra.</dd></dl>
+        <ol class="steps">
+          <li>Sopra le domande, scrivi il nome del cliente in <b>Cliente</b>. L'esportazione viene così registrata nella pagina Clienti (<a href="#customers">5.9</a>).</li>
+          <li>Lascia selezionato <b>Crea anche un pacchetto verificabile</b> per creare un file <code>.qaproof</code> firmato che il cliente può verificare (<a href="#verify-pack">6.8</a>). Deselezionalo se il cliente non ne ha bisogno.</li>
+          <li>Fai clic su <b>Esporta il file finale</b>. Ogni risposta viene controllata ancora una volta, nel file così come verrà inviato.</li>
+          <li>Se vengono elencati dei blocchi, gestiscili come descritto in <a href="#truth-check">5.5</a>.</li>
+          <li>Leggi il risultato. <b>Pronto per l'invio</b> significa che nessuna risposta afferma più di quanto supporti la tua libreria; altrimenti vengono elencate le risposte da correggere. Fai clic sul riferimento di una domanda per andarci direttamente.</li>
+          <li>Fai clic su <b>Apri la cartella</b>. La cartella <code>final</code> contiene il questionario compilato nel formato del cliente, <code>final_answers.csv</code> e, se l'hai selezionato, il pacchetto verificabile con <code>verify.html</code> accanto. Fai clic su <b>Apri il report del controllo prima dell'invio</b> per conservare una traccia del controllo.</li>
+          <li>Invia tu il questionario compilato al cliente. Se hai creato un pacchetto verificabile, invia insieme il file <code>.qaproof</code> e <code>verify.html</code>.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/review-export.webp" alt="Rivedi e modifica: il campo Cliente con Northwind Bank, la casella del pacchetto verificabile selezionata e il pulsante Esporta il file finale" width="3200" height="2000" loading="lazy"><figcaption>Passi da 1 a 3: il cliente, l'opzione del pacchetto verificabile ed Esporta il file finale</figcaption></figure>
+        <p>Per i file Excel, la copia compilata mantiene il layout, la formattazione e le risposte che il cliente aveva già inserito. Per i file Word vengono mantenuti tabelle, paragrafi numerati e controlli contenuto, e le note di revisione vanno in una colonna o in un commento di Word. Le proposte dell'IA che non hai approvato non vengono mai scritte nel file.</p>
+        <figure class="guide-clip"><img src="../assets/guide/export-result.webp" alt="Il risultato dell'esportazione con il riepilogo di Truth Check, il nome del file del pacchetto verificabile e i pulsanti per aprire il report e la cartella" width="3200" height="2000" loading="lazy"><figcaption>Il risultato dell'esportazione, con il pacchetto verificabile</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="check-before-sending">
+        <h3>5.7 Controllo prima dell'invio</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Controllo prima dell'invio</b>, in Questionari.</dd><dt>Usalo quando</dt><dd>Il file finale è stato modificato fuori dall'app, per esempio da colleghi in Excel.</dd></dl>
+        <ol class="steps">
+          <li>Fai clic sulla scheda <b>Questionario finale</b> e scegli il file che stai per inviare.</li>
+          <li>Fai clic sulla scheda <b>Risposte approvate</b> e scegli la tua libreria.</li>
+          <li>Fai clic su <b>Esegui il controllo</b>. Conferma l'anteprima delle domande e delle posizioni delle risposte, come in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>Correggi nel file ogni risposta contrassegnata come <b>A rischio</b>, poi esegui di nuovo il controllo finché non indica <b>Pronto per l'invio</b>.</li>
+          <li>Fai clic su <b>Apri il report del controllo prima dell'invio</b> per conservare una traccia del controllo insieme al questionario. Le nuove formulazioni scritte dal tuo team vengono salvate in <code>library_candidates.csv</code>, pronte per essere approvate nella libreria (<a href="#approve-proposals">6.3</a>).</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/check-before-sending.jpg"><source src="../assets/guide/check-before-sending.mp4" type="video/mp4"></video><figcaption>Controllo prima dell'invio</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="portal">
+        <h3>5.8 Questionari su portale e la finestra di supporto</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Questionario su portale</b>, in Questionari.</dd><dt>Usalo quando</dt><dd>Il questionario del cliente si trova in un portale web come OneTrust, Whistic, ServiceNow, Ariba o Coupa.</dd></dl>
+        <p>L'app non può accedere a un portale e non vi scrive mai. Copi invece il testo della pagina del portale nell'app, l'app risponde alle domande con la tua libreria e una piccola finestra di supporto resta sopra il portale così puoi copiarvi ogni risposta.</p>
+        <ol class="steps">
+          <li>Nel portale, apri la pagina del questionario. Premi <kbd>Ctrl</kbd> e <kbd>A</kbd>, poi <kbd>Ctrl</kbd> e <kbd>C</kbd>, per copiarne tutto il testo (<kbd>Command</kbd> su Mac). Funziona anche un semplice elenco di domande.</li>
+          <li>Nell'app, apri <b>Questionario su portale</b>. Inserisci il <b>Cliente</b> e il nome del <b>Portale</b>, poi incolla il testo nella casella grande.</li>
+          <li>Fai clic su <b>Trova le domande</b>. Le domande trovate vengono elencate con le eventuali scelte sotto, come Sì, No e Non applicabile.</li>
+          <li>Deseleziona tutto ciò che non è una domanda, poi fai clic su <b>Rispondi a queste domande</b>. Si apre la finestra di supporto.</li>
+          <li>Nella finestra di supporto, leggi la domanda. Se dopo <b>Scegli</b> compare una scelta, selezionala nel portale. Fai clic su <b>Copia la risposta</b> e incolla la risposta nel campo di risposta del portale.</li>
+          <li>Fai clic su <b>Segna come fatta</b> per passare alla domanda successiva, oppure su <b>Successiva</b> e <b>Indietro</b> per spostarti senza segnare. I tasti <kbd>C</kbd> (copia), <kbd>D</kbd> (segna come fatta e avanti), <kbd>N</kbd> (successiva) e <kbd>B</kbd> (indietro) fanno lo stesso.</li>
+          <li>Quando la finestra di supporto indica che nessuna risposta approvata copre una domanda, rispondi tu nel portale o lasciala al responsabile della sicurezza. I rilievi di Truth Check compaiono sotto la risposta.</li>
+          <li>Quando hai finito, fai clic su <b>Termina e registra</b>. Le risposte segnate come fatte vengono registrate per quel cliente nella pagina Clienti.</li>
+        </ol>
+        <p>Una scelta viene selezionata per te solo quando una risposta approvata dice chiaramente sì, no o non applicabile. Per continuare più tardi, apri <b>Questionario su portale</b> e fai clic su <b>Apri la finestra di supporto</b> accanto alla sessione in <b>Sessioni del portale</b>.</p>
+        <figure class="guide-clip"><img src="../assets/guide/portal.webp" alt="Questionario su portale: i nomi del cliente e del portale, il testo incollato del portale e cinque domande trovate con le loro scelte" width="3200" height="2000" loading="lazy"><figcaption>Passi da 2 a 4: le domande trovate nel testo incollato</figcaption></figure>
+        <figure class="guide-clip narrow"><img src="../assets/guide/companion.webp" alt="La finestra di supporto: la domanda, la scelta da selezionare, la risposta approvata, i rilievi di Truth Check e i pulsanti Copia la risposta, Segna come fatta e Successiva" width="880" height="1360" loading="lazy"><figcaption>La finestra di supporto</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="customers">
+        <h3>5.9 Clienti, contratti e avvisi di modifica</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Clienti</b>, in Questionari.</dd></dl>
+        <p>La pagina Clienti registra cosa è stato detto a ogni cliente e cosa promette ogni contratto. Quando qualcosa cambia, elenca i clienti interessati e può preparare una comunicazione. Niente viene mai inviato al posto tuo.</p>
+        <p>Viene registrata una voce a ogni esportazione con il nome di un cliente: un questionario compilato, una sessione su portale, un pacchetto di fiducia o il Centro di fiducia. Contiene la data, un checksum del file e le risposte esatte inviate.</p>
+        <h4>Importare un contratto</h4>
+        <ol class="steps">
+          <li>In <b>Importa un contratto</b>, inserisci il <b>Cliente</b>.</li>
+          <li>Fai clic su <b>Scegli un file di contratto</b> e scegli il contratto, l'accordo sul trattamento dei dati o l'allegato di sicurezza (Word, PDF o testo), oppure incolla il testo nella casella e fai clic su <b>Trova gli obblighi nel testo incollato</b>.</li>
+          <li>Ogni obbligo trovato viene elencato con la frase da cui deriva e contrassegnato come <b>proposto</b>. L'app cerca termini di notifica degli incidenti, preavviso sui sub-responsabili, localizzazione dei dati, cifratura, penetration test, cancellazione, diritti di audit, assicurazione, verifiche dei precedenti, autenticazione a più fattori e conservazione dei log.</li>
+          <li>Leggi ogni frase. Fai clic su <b>Approva</b> per gli obblighi applicabili, oppure su <b>Rimuovi</b> per quelli che non lo sono.</li>
+        </ol>
+        <h4>Gestire gli avvisi di modifica</h4>
+        <ol class="steps">
+          <li>Leggi gli avvisi sotto ogni cliente. Un avviso compare quando una dichiarazione approvata che hai inviato viene modificata, scade o viene ritirata; quando il tuo programma non supporta più ciò che hai detto al cliente; oppure quando un obbligo approvato è in conflitto con il programma, per esempio un contratto richiede una notifica entro 24 ore ma le tue procedure di risposta ne prevedono 72.</li>
+          <li>Decidi sulla causa: correggere il programma o la libreria, informare il cliente, o entrambe le cose.</li>
+          <li>Per informare il cliente, fai clic su <b>Prepara una comunicazione</b>. Una lettera Word viene scritta nella cartella dei risultati e aperta. Modificala prima di inviarla.</li>
+        </ol>
+        <p>I penetration test promessi nei contratti e una revisione annuale degli impegni di ciascun cliente compaiono nel calendario.</p>
+        <figure class="guide-clip"><img src="../assets/guide/customers.webp" alt="La pagina Clienti: un cliente interessato da modifiche, con blocchi per un termine di notifica di 24 ore, un report di penetration test scaduto e l'autenticazione a più fattori mancante, seguiti dagli obblighi contrattuali" width="3200" height="2000" loading="lazy"><figcaption>Un cliente con avvisi di modifica e obblighi approvati</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="standard-memory">
+        <h3>5.10 Questionari annuali: SIG, CAIQ, HECVAT e VSA</h3>
+        <p>Molti clienti inviano ogni anno lo stesso questionario standard. L'app riconosce i file SIG (Lite e Core), CAIQ (versioni 4.0 e 4.1), HECVAT 4 e VSA dai nomi dei fogli e dagli ID delle domande, e ricorda le risposte che invii, domanda per domanda.</p>
+        <ol class="steps">
+          <li>Rispondi ed esporta un questionario standard come al solito (da <a href="#answer-questionnaire">5.3</a> a <a href="#export-final">5.6</a>). Il riepilogo dopo l'elaborazione dice, per esempio, <b>Riconosciuto come CAIQ</b>, e le risposte esportate vengono ricordate.</li>
+          <li>Quando arriva l'edizione dell'anno successivo, rispondi allo stesso modo. Una domanda riceve di nuovo una risposta automatica solo quando ID e significato sono invariati e le dichiarazioni approvate alla base della risposta dell'anno scorso sono ancora approvate con la stessa formulazione.</li>
+          <li>Il riepilogo mostra quante hanno ricevuto di nuovo una risposta e quante sono da rivedere. In <b>Rivedi e modifica</b>, leggi le note sulle altre: <b>Riformulata</b> (l'ID è lo stesso ma la domanda è cambiata), <b>Rinumerata</b> (la stessa domanda ha un nuovo ID), oppure una risposta che l'ultima volta hai scritto a mano, proposta come suggerimento.</li>
+        </ol>
+        <p class="guide-note">L'app non contiene contenuti di questi questionari. Vengono ricordate solo le tue risposte compilate, nella cartella <code>memory</code> della cartella del programma.</p>
+      </section>
+
+      <h2 class="guide-cat">6. Libreria di risposte</h2>
+      <p class="guide-cat-lede">La libreria è l'unica fonte delle risposte ai questionari. Mantenerla accurata e aggiornata è il compito più importante dell'app.</p>
+
+      <section class="guide-section" id="create-library">
+        <h3>6.1 Creare la libreria di risposte</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Area di lavoro</b>, <b>Creane una nuova</b> in Le tue risposte approvate.</dd><dt>Ti serve</dt><dd>Excel o qualsiasi programma che modifica file CSV.</dd></dl>
+        <ol class="steps">
+          <li>Nella pagina Area di lavoro, fai clic su <b>Creane una nuova</b>. Il file <code>my_approved_answers.csv</code> viene creato nella cartella dei risultati, e la cartella si apre.</li>
+          <li>Apri il file in Excel. Aggiungi una riga per ogni risposta approvata, usando le colonne qui sotto, e sostituisci la riga di esempio.</li>
+          <li>Salva il file come CSV o Excel. La pagina Area di lavoro ora mostra la tua libreria. Per usare un altro file in seguito, fai clic su <b>Modificare</b>.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Colonna</th><th>Cosa inserire</th></tr></thead>
+          <tbody>
+            <tr><td><code>id</code></td><td>Un riferimento stabile per la risposta, per esempio ENC-001.</td></tr>
+            <tr><td><code>topic</code></td><td>Un argomento breve, per esempio Encryption.</td></tr>
+            <tr><td><code>question</code></td><td>La domanda a cui risponde questa risposta.</td></tr>
+            <tr><td><code>answer</code></td><td>Il testo esatto approvato dal responsabile della sicurezza.</td></tr>
+            <tr><td><code>evidence_ref</code></td><td>Dove si trova la prova, per esempio una sezione di una policy o un report di audit.</td></tr>
+            <tr><td><code>approved_by</code>, <code>approved_at</code></td><td>Chi ha approvato la risposta, e la data nel formato AAAA-MM-GG.</td></tr>
+            <tr><td><code>expires_at</code></td><td>Facoltativo. Dopo questa data la risposta non viene più usata.</td></tr>
+            <tr><td><code>keywords</code></td><td>Facoltativo. Altre parole che i clienti usano per questo argomento, per aiutare l'app a trovare la risposta.</td></tr>
+            <tr><td><code>owner</code></td><td>Facoltativo. La persona o il team che mantiene aggiornata la risposta.</td></tr>
+            <tr><td><code>applies_to</code></td><td>Facoltativo. Il prodotto, la regione o l'ambiente in cui la risposta è vera.</td></tr>
+            <tr><td><code>shareable</code></td><td>Facoltativo. <code>yes</code> solo se la risposta può comparire in un pacchetto di fiducia per i clienti. Altrimenti resta privata.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/create-library.jpg"><source src="../assets/guide/create-library.mp4" type="video/mp4"></video><figcaption>Creare la libreria di risposte</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="build-library">
+        <h3>6.2 Costruire la libreria dai questionari passati</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Crea la tua libreria</b>, in Libreria di risposte.</dd><dt>Ti serve</dt><dd>Un questionario già compilato dal tuo team, in Excel, Word, PDF compilabile o CSV.</dd></dl>
+        <ol class="steps">
+          <li>Fai clic sulla scheda <b>Questionario compilato</b> e scegli il file.</li>
+          <li>Fai clic su <b>Recupera le risposte</b> e conferma l'anteprima delle domande e delle posizioni delle risposte, come in <a href="#answer-questionnaire">5.3</a>.</li>
+          <li>Le risposte vengono salvate in <code>approval_candidates.csv</code> nella cartella dei risultati. Le domande senza risposta e le risposte che erano formule vengono escluse.</li>
+          <li>Approva le risposte che accetti, come descritto in <a href="#approve-proposals">6.3</a>, e usa il file come libreria.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/build-library.jpg"><source src="../assets/guide/build-library.mp4" type="video/mp4"></video><figcaption>Costruire la libreria dai questionari passati</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="approve-proposals">
+        <h3>6.3 Approvare le dichiarazioni proposte</h3>
+        <p>Diverse funzioni propongono dichiarazioni invece di scriverle nella libreria. Nessuna viene usata in una risposta finché una persona non la approva. Le proposte sono file CSV con le stesse colonne della libreria e una colonna <code>decision</code> in più.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Proposte da</th><th>File</th></tr></thead>
+          <tbody>
+            <tr><td>Crea la tua libreria (<a href="#build-library">6.2</a>)</td><td><code>approval_candidates.csv</code> nella cartella dei risultati</td></tr>
+            <tr><td>Controllo prima dell'invio (<a href="#check-before-sending">5.7</a>)</td><td><code>library_candidates.csv</code> nella cartella dei risultati</td></tr>
+            <tr><td>Il tuo primo questionario (<a href="#interview">5.2</a>)</td><td><code>proposals/first_library.csv</code> nella cartella del programma</td></tr>
+            <tr><td>Kit di risposte sull'IA (<a href="#privacy-ai">7.6</a>)</td><td><code>proposals/ai_answer_kit.csv</code> nella cartella del programma</td></tr>
+            <tr><td>Assistenti IA (<a href="#mcp">10.4</a>)</td><td><code>proposals/mcp_proposals.csv</code> nella cartella del programma</td></tr>
+          </tbody>
+        </table></div>
+        <ol class="steps">
+          <li>Apri il file in Excel. L'app lo apre per te quando una pagina offre un pulsante come <b>Apri le dichiarazioni</b> o <b>Apri le proposte</b>.</li>
+          <li>Leggi la colonna <code>answer</code> di ogni riga. Correggi la formulazione finché non è esattamente vera.</li>
+          <li>Per ogni riga che accetti, imposta <code>decision</code> su <code>APPROVED</code> e compila <code>approved_by</code>, <code>approved_at</code> (AAAA-MM-GG) ed <code>evidence_ref</code>.</li>
+          <li>Salva il file. Poi usalo come libreria (per la prima libreria), oppure copia le righe approvate nel file di libreria esistente. Le righe la cui decisione non è <code>APPROVED</code> non vengono mai usate.</li>
+          <li>Apri <b>Stato della libreria</b> e fai clic su <b>Controlla la libreria</b> per verificare che le nuove righe siano state lette (<a href="#library-health">6.4</a>).</li>
+        </ol>
+      </section>
+
+      <section class="guide-section" id="library-health">
+        <h3>6.4 Controllare lo stato della libreria</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Stato della libreria</b>, in Libreria di risposte.</dd><dt>Quando</dt><dd>Prima di un periodo intenso e ogni volta che le risposte cambiano.</dd></dl>
+        <ol class="steps">
+          <li>Scegli la tua libreria nella scheda <b>Risposte approvate</b>.</li>
+          <li>Fai clic su <b>Controlla la libreria</b>.</li>
+          <li>Leggi i conteggi: <b>Attivo</b>, <b>Condivisibile</b>, <b>In scadenza</b> entro 30 giorni, <b>Scaduta</b> e <b>Accantonate</b>.</li>
+          <li>Gestisci ogni nota sotto i conteggi: rinnova le approvazioni scadute, risolvi le risposte che si contraddicono e correggi le righe accantonate.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/library-health.jpg"><source src="../assets/guide/library-health.mp4" type="video/mp4"></video><figcaption>Controllare lo stato della libreria</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="guard-terms">
+        <h3>6.5 Termini controllati</h3>
+        <p>I termini controllati sono parole che il tuo team vuole trattare come certificazioni, per esempio una normativa, un nome di prodotto o un livello di servizio. Una risposta che ne usa uno viene accettata solo se le tue risposte approvate lo supportano.</p>
+        <ol class="steps">
+          <li>Crea un file di testo chiamato <code>guard_terms.txt</code> nella stessa cartella della libreria.</li>
+          <li>Scrivi un termine per riga. Le righe che iniziano con <code>#</code> vengono ignorate.</li>
+          <li>Apri <b>Stato della libreria</b> e fai clic su <b>Controlla la libreria</b>. I termini trovati vengono elencati sotto le note.</li>
+          <li>Da quel momento, una risposta che usa un termine controllato non supportato dalle tue risposte approvate viene contrassegnata come <b>A rischio</b>, nella revisione e nel controllo prima dell'invio.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/guard-terms.jpg"><source src="../assets/guide/guard-terms.mp4" type="video/mp4"></video><figcaption>Termini controllati</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="trust-pack">
+        <h3>6.6 Pacchetto di fiducia per i clienti</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Pacchetto di fiducia per i clienti</b>, in Libreria di risposte.</dd><dt>Ti serve</dt><dd>Una libreria con <code>shareable</code> impostato su <code>yes</code> nelle risposte che i clienti possono vedere.</dd></dl>
+        <ol class="steps">
+          <li>Nella libreria, imposta <code>shareable</code> su <code>yes</code> per ogni risposta che si può condividere in sicurezza.</li>
+          <li>Apri <b>Pacchetto di fiducia per i clienti</b>, scegli la libreria e inserisci il <b>Nome dell'azienda</b> come lo conoscono i clienti.</li>
+          <li>Fai clic su <b>Crea il pacchetto di fiducia</b>. Le risposte private e scadute vengono escluse automaticamente. Se Truth Check trova blocchi, vengono elencati per primi, come in <a href="#truth-check">5.5</a>.</li>
+          <li>Fai clic su <b>Apri il pacchetto di fiducia</b> e leggilo prima di inviarlo. La pagina funziona offline e non fa richieste di rete.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/trust-pack.jpg"><source src="../assets/guide/trust-pack.mp4" type="video/mp4"></video><figcaption>Pacchetto di fiducia per i clienti</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="signing-key">
+        <h3>6.7 La chiave di firma</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Pacchetto di fiducia per i clienti</b>, la scheda <b>Chiave di firma per pacchetti di risposte verificabili</b>.</dd></dl>
+        <p>I pacchetti verificabili e il Centro di fiducia sono firmati con la chiave di firma della tua azienda. La chiave viene creata sul tuo computer la prima volta che esporti un pacchetto verificabile. La sua <b>impronta digitale</b>, un breve codice mostrato nella scheda, è ciò che i clienti confrontano per verificare che un pacchetto provenga da te.</p>
+        <ol class="steps">
+          <li>Apri <b>Pacchetto di fiducia per i clienti</b> e trova la scheda della chiave di firma. Se non c'è ancora una chiave, fai clic su <b>Crea la chiave</b> oppure esporta il tuo primo pacchetto verificabile.</li>
+          <li>Pubblica l'impronta digitale dove i clienti possono trovarla. La creazione del Centro di fiducia (<a href="#privacy-ai">7.6</a>) lo fa per te.</li>
+          <li>Fai un backup della chiave: fai clic su <b>Esegui il backup della chiave</b>, poi di nuovo per confermare. Conserva il file di backup con la stessa cura di una password; chiunque lo abbia può firmare a nome della tua azienda.</li>
+          <li>Per usare la chiave su un altro computer, per esempio quello di un collega, fai clic lì su <b>Ripristina da un backup</b> e scegli il file di backup.</li>
+          <li>Se la chiave potrebbe essere stata esposta, fai clic su <b>Sostituisci la chiave</b>, poi di nuovo per confermare, e ricrea il Centro di fiducia. La vecchia chiave resta elencata come ritirata, quindi i pacchetti firmati con essa vengono ancora verificati correttamente.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/signing-key.webp" alt="La scheda della chiave di firma con l'impronta digitale della chiave e i pulsanti Esegui il backup della chiave, Ripristina da un backup e Sostituisci la chiave" width="3200" height="2000" loading="lazy"><figcaption>La scheda della chiave di firma</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="verify-pack">
+        <h3>6.8 Come un cliente verifica un pacchetto verificabile</h3>
+        <p>Invia questa sezione a un cliente che riceve da te un file <code>.qaproof</code>. La verifica avviene interamente nel browser del cliente; non viene caricato nulla. La pagina di verifica è in inglese.</p>
+        <ol class="steps">
+          <li>Apri nel browser <code>verify.html</code>, la pagina di verifica che l'azienda invia con il pacchetto. La stessa pagina si trova sul sito del Centro di fiducia dell'azienda.</li>
+          <li>Trascina il file <code>.qaproof</code> sulla pagina, oppure premi <kbd>Enter</kbd> per sceglierlo.</li>
+          <li>Leggi il risultato. <b>Signature valid</b> significa che le risposte sono esattamente quelle firmate dall'azienda. La pagina elenca ogni risposta con le dichiarazioni approvate alla base, chi le ha approvate e quando, i riferimenti alle evidenze e i conteggi di Truth Check al momento dell'invio.</li>
+          <li>Confronta l'impronta digitale mostrata con quella della pagina di fiducia dell'azienda, o con una che l'azienda ti ha dato separatamente. Una firma valida dimostra chi ha firmato solo se l'impronta è davvero dell'azienda.</li>
+          <li>Per verificare che un file sia quello elencato, trascina il questionario compilato o un file di evidenza su <b>Check a file against the pack</b>. La pagina indica se corrisponde.</li>
+        </ol>
+        <p>La stessa verifica è disponibile dalla riga di comando: <code>qa verify pack.qaproof</code>.</p>
+      </section>
+
+      <h2 class="guide-cat">7. Conformità</h2>
+      <p class="guide-cat-lede">Le pagine della conformità seguono la tua preparazione per ogni framework. Tutto parte dalle misure di sicurezza: valutale una volta, e preparazione, policy e report ne derivano.</p>
+
+      <section class="guide-section" id="frameworks">
+        <h3>7.1 Preparazione ai framework</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Framework</b>, in Conformità.</dd></dl>
+        <p>L'app copre 16 framework: SOC 2, ISO 27001, NIST CSF 2.0, CIS Controls, HIPAA Security, PCI DSS 4.0, NIS2, requisiti delle assicurazioni cyber, GDPR, ISO 42001, il NIST AI RMF, l'AI Act dell'UE, CMMC Livello 1, NIST 800-171, Cyber Essentials e l'Essential Eight. Framework elenca ogni requisito di ogni framework seguito, con le misure che lo coprono e il suo stato: soddisfatto, parzialmente soddisfatto, lacuna o non valutato.</p>
+        <ol class="steps">
+          <li>Apri <b>Framework</b> e scegli la scheda di un framework che segui. Aggiungi o rimuovi framework in <b>Framework da seguire</b> nel profilo aziendale.</li>
+          <li>Fai clic su <b>Lacune</b> per elencare solo i requisiti non ancora coperti.</li>
+          <li>Fai clic sul nome di una misura sotto un requisito per valutarla nella pagina Misure di sicurezza.</li>
+          <li>Fai clic su <b>Esporta la cartella di lavoro sulla preparazione</b> per salvare una cartella di lavoro Excel con tutti i framework, le tue misure e la dichiarazione di applicabilità ISO 27001, oppure su <b>Esporta la mappatura</b> per salvare i requisiti e le misure di un framework.</li>
+        </ol>
+        <p>Un requisito è soddisfatto quando tutte le sue misure sono attuate; una misura parzialmente attuata conta la metà.</p>
+        <p class="notice">La preparazione è la tua valutazione di quanto sei pronto per un audit o una valutazione. L'esito lo decide l'auditor.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/frameworks.jpg"><source src="../assets/guide/frameworks.mp4" type="video/mp4"></video><figcaption>Preparazione ai framework</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="standards">
+        <h3>7.2 Norme e aggiornamenti</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Norme e aggiornamenti</b>, in Conformità.</dd></dl>
+        <p>Le norme cambiano: escono nuove edizioni, le scadenze si spostano, le regole vengono proposte o sospese. Questa pagina mostra l'edizione seguita da ogni framework e ogni modifica datata, e ti permette di aggiungere framework tuoi.</p>
+        <ol class="steps">
+          <li>Leggi <b>Cosa cambia</b>. Ogni framework che segui compare con la sua edizione, la fonte ufficiale e una cronologia contrassegnata come in vigore, in arrivo, proposta o sospesa. Le date in arrivo compaiono anche nelle scadenze della panoramica e nel calendario.</li>
+          <li>Fai clic su <b>Cerca aggiornamenti</b>. Se PrautoForge ha pubblicato un aggiornamento delle norme firmato, l'app mostra ogni framework che modifica e la tua preparazione prima e dopo. Fai clic su <b>Installa l'aggiornamento</b> per applicarlo, oppure su <b>Non ora</b>. Su un computer senza internet, scegli <b>Aggiornamenti</b>, poi <b>Apri un file di aggiornamento</b>.</li>
+          <li>Per aggiungere i requisiti di un cliente o uno standard interno, scegli <b>I tuoi framework</b>, poi <b>Importa da un foglio di calcolo</b> (un requisito per riga, in una colonna chiamata Requirement, con una colonna ID facoltativa) oppure <b>Nuovo framework</b>.</li>
+          <li>Controlla le misure che l'app suggerisce per ogni requisito: rimuovi quella che non va bene, aggiungine una da <b>Aggiungi una misura di sicurezza</b> oppure fai clic su <b>Suggerita, conferma</b>. Poi fai clic su <b>Salva il framework</b>. Compare nella pagina Framework con la sua preparazione.</li>
+          <li>In <b>Cronologia della preparazione</b>, vedi il tuo punteggio di sicurezza nell'ultimo anno. Prima di un audit o di una riunione del consiglio, salva un'istantanea con nome con <b>Registra ora</b>.</li>
+        </ol>
+        <p class="notice">Installare un aggiornamento non modifica mai le valutazioni delle misure. Gli aggiornamenti sono firmati da PrautoForge, e l'app rifiuta qualsiasi file che non lo sia.</p>
+        <figure class="guide-clip"><img src="../assets/app/standards-light.webp" alt="Norme e aggiornamenti: ogni framework con la sua edizione, la fonte ufficiale e le modifiche datate" width="3200" height="2000" loading="lazy"><figcaption>Norme e aggiornamenti</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="safeguards">
+        <h3>7.3 Valutare le misure di sicurezza</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Misure di sicurezza</b>, in Conformità.</dd></dl>
+        <p>52 misure di sicurezza, raggruppate per area, coprono ciò che chiedono i framework. Valuti ciascuna una volta, e ogni framework usa il risultato.</p>
+        <ol class="steps">
+          <li>Apri <b>Misure di sicurezza</b>. Le schede filtrano per stato: non valutata, non attuata, in parte o attuata.</li>
+          <li>Fai clic su una misura. Il pannello mostra la domanda e cosa significa “attuata” per essa.</li>
+          <li>Scegli <b>Attuata</b>, <b>In parte</b>, <b>Pianificata</b>, <b>Non attuata</b> o <b>N/A</b>.</li>
+          <li>Inserisci il responsabile, l'evidenza (un documento, un report o un ticket) ed eventuali note. Allega un file di evidenza dallo stesso pannello, se ne hai uno.</li>
+          <li>Se hai scelto una libreria di risposte, <b>Usa la mia libreria</b> segna come parzialmente attuate le misure descritte dalle tue risposte approvate, citandole. Conferma ciascuna prima di segnarla come attuata.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/safeguards.jpg"><source src="../assets/guide/safeguards.mp4" type="video/mp4"></video><figcaption>Valutare le misure di sicurezza</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="policies">
+        <h3>7.4 Politiche di sicurezza</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Politiche</b>, in Conformità.</dd></dl>
+        <p>Diciassette policy vengono scritte dal profilo aziendale e dalle misure che ciascuna regola, con i riferimenti ai framework.</p>
+        <ol class="steps">
+          <li>Apri <b>Politiche</b> e fai clic su una politica per leggerla.</li>
+          <li>Adattala al modo in cui lavora la tua azienda: fai clic su <b>Salva come Word</b> e modificala in Word.</li>
+          <li>Quando è approvata, inserisci chi l'ha approvata e la versione, poi fai clic su <b>Approva</b>. La revisione annuale compare nel calendario, e il personale può firmarla (<a href="#people-training">9.3</a>).</li>
+          <li><b>Scrivi tutte le politiche</b> salva ogni politica in Word, HTML e Markdown nella cartella <code>policies</code> della cartella dei risultati.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/policies.jpg"><source src="../assets/guide/policies.mp4" type="video/mp4"></video><figcaption>Policy di sicurezza</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="evidence">
+        <h3>7.5 Evidenze e pacchetto di audit</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Evidenza</b>, in Conformità.</dd></dl>
+        <p>I file di evidenza vengono copiati nella cartella del programma sotto la misura che dimostrano, ciascuno con un checksum SHA-256 (un'impronta del contenuto del file) e una data di scadenza facoltativa.</p>
+        <ol class="steps">
+          <li>Apri <b>Evidenza</b>. Scegli la misura, dai un titolo al file e, per certificati o report, una data di scadenza.</li>
+          <li>Fai clic su <b>Scegli un file e aggiungilo</b>.</li>
+          <li>Leggi il numero <b>Coperte</b>: quante misure segnate come attuate hanno un'evidenza valida. I file scaduti sono contrassegnati.</li>
+          <li>Fai clic su <b>Crea il pacchetto di audit</b>. Lo ZIP contiene la cartella di lavoro sulla preparazione, la dichiarazione di applicabilità, le policy, il registro dei rischi, i fornitori, i rilievi, le revisioni degli accessi, le registrazioni del personale, i registri, il registro delle attività e ogni file di evidenza, con un indice dei checksum.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/evidence-light.webp" alt="La pagina Evidenza con i file per misura, la copertura e il pulsante del pacchetto di audit" width="3200" height="2000" loading="lazy"><figcaption>Evidenze</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="privacy-ai">
+        <h3>7.6 Privacy, IA e Centro di fiducia</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Privacy e IA</b>, in Conformità; <b>Report</b>, in Operazioni.</dd></dl>
+        <h4>Registro dei trattamenti e inventario dell'IA</h4>
+        <ol class="steps">
+          <li>Apri <b>Privacy e IA</b>. In <b>Registro dei trattamenti</b>, aggiungi ogni modo in cui usi dati personali, con finalità, base giuridica, dati, destinatari, responsabili e conservazione.</li>
+          <li>Seleziona i criteri della DPIA che si applicano. Due o più di solito indicano che serve una valutazione d'impatto sulla protezione dei dati prima di iniziare il trattamento.</li>
+          <li>In <b>Inventario dell'IA</b>, fai clic su <b>Aggiungi un sistema di IA</b> per ogni strumento di IA usato dal personale e ogni funzione di IA che sviluppi. Inserisci il responsabile, i dati che vede, il livello di rischio, se una persona rivede i risultati, se gli utenti vengono informati e se il fornitore si addestra sui tuoi dati.</li>
+          <li><b>Esporta i registri</b> salva entrambi i registri in un'unica cartella di lavoro Excel.</li>
+        </ol>
+        <h4>Risposte alle domande sull'IA</h4>
+        <ol class="steps">
+          <li>Completa prima l'inventario dell'IA; le risposte vengono scritte a partire da esso.</li>
+          <li>Fai clic su <b>Proponi risposte alle domande sull'IA</b>. L'app scrive dichiarazioni proposte per le domande che oggi i clienti fanno sull'IA: addestramento sui dati dei clienti, fornitori di IA, revisione umana, livelli di rischio dell'AI Act dell'UE, trasparenza, valutazione dei rischi, policy sull'IA, ISO 42001 e NIST AI RMF.</li>
+          <li>Il file si apre. Ogni proposta indica le registrazioni dell'inventario su cui si basa. Dove le registrazioni sono incomplete, dice cosa manca invece di tirare a indovinare. Approva le proposte come descritto in <a href="#approve-proposals">6.3</a>.</li>
+        </ol>
+        <h4>Sito del Centro di fiducia</h4>
+        <ol class="steps">
+          <li>In <b>Fornitori</b>, seleziona <b>Elenca come sub-responsabile nel nostro Centro di fiducia</b> per ogni fornitore che tratta dati dei clienti.</li>
+          <li>Nel <b>Profilo aziendale</b>, inserisci solo le certificazioni e gli audit che hai davvero.</li>
+          <li>Apri <b>Report</b> e fai clic su <b>Crea il sito</b> in <b>Sito del Centro di fiducia</b>.</li>
+          <li>Carica la cartella creata su qualsiasi hosting di siti statici. Contiene l'impronta digitale della tua chiave di firma e la pagina di verifica dei pacchetti, così i clienti possono verificare i pacchetti verificabili (<a href="#verify-pack">6.8</a>).</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/privacy-light.webp" alt="Registro dei trattamenti con base giuridica, screening della DPIA e lacune" width="3200" height="2000" loading="lazy"><figcaption>Privacy e IA</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">8. Rischio</h2>
+
+      <section class="guide-section" id="risks">
+        <h3>8.1 Registro dei rischi</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Registro dei rischi</b>, in Rischio.</dd></dl>
+        <p>Ogni rischio ha una probabilità e un impatto da 1 a 5. Il loro prodotto è il punteggio: 20 e oltre è critico, da 12 a 19 alto, da 5 a 11 medio, sotto 5 basso.</p>
+        <ol class="steps">
+          <li>Apri <b>Registro dei rischi</b>. Fai clic su <b>Aggiungi un rischio</b>, oppure su <b>Aggiungi</b> accanto a un rischio suggerito dalle lacune nelle misure.</li>
+          <li>Inserisci il responsabile, la probabilità, l'impatto, il livello residuo dopo il trattamento, la scadenza, lo stato e il trattamento: mitigare, accettare, trasferire o evitare.</li>
+          <li>Aggiungi le misure che trattano il rischio, poi fai clic su <b>Salva</b>.</li>
+          <li>Usa la mappa di calore per vedere dove si trovano i rischi aperti. Le scadenze superate sono contrassegnate nel registro.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/risks.jpg"><source src="../assets/guide/risks.mp4" type="video/mp4"></video><figcaption>Registro dei rischi</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="vendors">
+        <h3>8.2 Rischio fornitori</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Fornitori</b>, in Rischio.</dd></dl>
+        <p>Ogni fornitore viene collocato in un livello in base ai dati che detiene, al suo accesso ai tuoi sistemi, a quanto dipendi da lui e a come si collega. Un fornitore con dati regolamentati o accesso amministrativo non scende mai sotto Alto.</p>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Livello</th><th>Revisione</th><th>Questionario</th></tr></thead><tbody><tr><td>Critico</td><td>Ogni 12 mesi</td><td>44 domande, più il suo report SOC 2 o il certificato ISO 27001</td></tr><tr><td>Alto</td><td>Ogni 12 mesi</td><td>30 domande</td></tr><tr><td>Moderato</td><td>Ogni 24 mesi</td><td>15 domande</td></tr><tr><td>Basso</td><td>Tenere registrato</td><td>Non serve</td></tr></tbody></table></div>
+        <ol class="steps">
+          <li>Apri <b>Fornitori</b> e fai clic su <b>Aggiungi un fornitore</b>. Scegli i dati che detiene, il suo accesso, cosa succede se smette di funzionare e come si collega, poi fai clic su <b>Aggiungi un fornitore</b>.</li>
+          <li>Fai clic su <b>Crea il questionario</b> per salvare un questionario Excel dimensionato sul livello e invialo al fornitore.</li>
+          <li>Quando torna, fai clic su <b>Valuta le sue risposte</b> e scegli il file. L'app mostra una valutazione, i segnali d'allarme e il rischio residuo.</li>
+          <li>Fai clic su <b>Rivisto oggi</b> dopo ogni revisione. La revisione successiva compare nel calendario.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/vendors.jpg"><source src="../assets/guide/vendors.mp4" type="video/mp4"></video><figcaption>Rischio fornitori</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="vulnerabilities">
+        <h3>8.3 Vulnerabilità</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Vulnerabilità</b>, in Rischio.</dd><dt>Ti serve</dt><dd>Un'esportazione di scansione da Nessus, Tenable, Qualys, Microsoft Defender o OpenVAS, in CSV o Excel.</dd></dl>
+        <div class="table-wrap"><table class="guide-table"><thead><tr><th>Gravità</th><th>Correggere entro</th></tr></thead><tbody><tr><td>Nell'elenco Known Exploited della CISA</td><td>7 giorni</td></tr><tr><td>Critico</td><td>14 giorni</td></tr><tr><td>Alto</td><td>30 giorni</td></tr><tr><td>Medio</td><td>90 giorni</td></tr><tr><td>Basso</td><td>180 giorni</td></tr></tbody></table></div>
+        <ol class="steps">
+          <li>Apri <b>Vulnerabilità</b> e fai clic su <b>Importa una scansione</b>. I nuovi rilievi vengono aggiunti. I rilievi assenti da una scansione più recente dello stesso scanner e asset vengono segnati come corretti.</li>
+          <li>Fai clic su <b>Corretto</b> quando un rilievo è risolto, oppure su <b>Accetta il rischio</b> e scrivi il motivo.</li>
+          <li>Fai clic su <b>Aggiorna l'elenco delle vulnerabilità sfruttate note</b> per scaricare il catalogo della CISA. Ogni rilievo che vi compare riceve la scadenza più breve.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/vulns-light.webp" alt="Rilievi degli scanner con gravità e scadenze di correzione" width="3200" height="2000" loading="lazy"><figcaption>Vulnerabilità</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="access-reviews">
+        <h3>8.4 Revisioni degli accessi</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Revisioni degli accessi</b>, in Rischio.</dd><dt>Ti serve</dt><dd>L'elenco utenti del sistema che stai rivedendo (Okta, Microsoft Entra ID, Google Workspace, AWS IAM, GitHub o qualsiasi pagina di amministrazione), in CSV o Excel.</dd></dl>
+        <ol class="steps">
+          <li>Apri <b>Revisioni degli accessi</b>, inserisci il sistema e chi rivede, poi fai clic su <b>Scegli l'esportazione degli utenti</b>.</li>
+          <li>Leggi le segnalazioni. Vengono segnalati amministratori, account senza autenticazione a più fattori, account inutilizzati da 90 giorni, persone indicate come uscite e account non presenti nell'elenco del personale.</li>
+          <li>Scegli <b>Mantenere</b>, <b>Modificare</b> o <b>Revocare</b> per ogni account. <b>Mantieni tutti gli account non segnalati</b> decide il resto in un colpo solo.</li>
+          <li>Fai clic su <b>Completa la revisione</b>. La registrazione viene salvata come evidenza e la revisione successiva compare nel calendario.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/access-light.webp" alt="Una revisione degli accessi con account segnalati e le decisioni mantenere, modificare o revocare" width="3200" height="2000" loading="lazy"><figcaption>Revisioni degli accessi</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">9. Operazioni</h2>
+
+      <section class="guide-section" id="incidents">
+        <h3>9.1 Risposta agli incidenti</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Incidenti</b>, in Operazioni.</dd></dl>
+        <p>Un incidente elenca chi potrebbe dover essere informato e la scadenza per ciascuno, in base al profilo aziendale e a ciò che l'incidente coinvolge: il tuo assicuratore cyber, le autorità per la protezione dei dati ai sensi del GDPR, le autorità NIS2 e DORA, la SEC, l'HHS, il NY DFS, i circuiti delle carte, gli stati USA e i clienti.</p>
+        <ol class="steps">
+          <li>Apri <b>Incidenti</b> e fai clic su <b>Registra un incidente</b>. Scegli tipo e gravità, indica quando ne sei venuto a conoscenza e cosa coinvolge, poi fai clic su <b>Avvia la risposta</b>.</li>
+          <li>Segui la <b>Prima mossa</b>, poi spunta ogni passo della procedura di risposta man mano che viene completato.</li>
+          <li>Aggiungi voci alla cronologia man mano che si prendono decisioni. Cambia lo stato quando l'incidente è contenuto, ripristinato e chiuso.</li>
+          <li>Quando viene fatta una notifica, fai clic su <b>Segna come notificato</b> sotto di essa.</li>
+          <li>Fai clic su <b>Report dell'incidente</b> per salvare un report per direzione, assicuratore e consulenti legali.</li>
+        </ol>
+        <p class="notice">Quali obblighi di notifica si applicano è una decisione legale. Le scadenze fanno sì che nessuno venga dimenticato; confermale con i consulenti legali.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/incidents.jpg"><source src="../assets/guide/incidents.mp4" type="video/mp4"></video><figcaption>Risposta agli incidenti</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="calendar-reports">
+        <h3>9.2 Calendario e report</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Calendario</b> e <b>Report</b>, in Operazioni.</dd></dl>
+        <p>Il calendario elenca ogni attività ricorrente: quelle derivanti dalle misure (revisioni degli accessi, test di ripristino, formazione, penetration test), le revisioni di fornitori e policy, gli impegni contrattuali e le prossime date delle norme.</p>
+        <ol class="steps">
+          <li>Apri <b>Calendario</b>. Le voci sono raggruppate in scadute, in scadenza entro 30 giorni e successive.</li>
+          <li>Quando un'attività è fatta, imposta la data e fai clic su <b>Fatto</b>.</li>
+          <li>Apri <b>Report</b> e fai clic sul pulsante del documento che ti serve, secondo la tabella qui sotto.</li>
+        </ol>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Report</th><th>Pulsante</th><th>Per</th></tr></thead>
+          <tbody>
+            <tr><td>Report sulla postura di sicurezza</td><td><b>Crea il report</b></td><td>Direzione e consiglio. Stampalo in PDF dal browser.</td></tr>
+            <tr><td>Cartella di lavoro sulla preparazione alla conformità</td><td><b>Crea la cartella di lavoro</b></td><td>Auditor: tutti i framework, le tue misure e la dichiarazione di applicabilità.</td></tr>
+            <tr><td>Policy di sicurezza</td><td><b>Scrivi le policy</b></td><td>Tutte le diciassette policy in Word, HTML e Markdown.</td></tr>
+            <tr><td>Pacchetto di fiducia per i clienti</td><td><b>Apri il pacchetto di fiducia</b></td><td>Clienti. Vedi <a href="#trust-pack">6.6</a>.</td></tr>
+            <tr><td>Pacchetto di audit</td><td><b>Crea il pacchetto</b></td><td>Auditor. Vedi <a href="#evidence">7.5</a>.</td></tr>
+            <tr><td>Sito del Centro di fiducia</td><td><b>Crea il sito</b></td><td>Clienti. Vedi <a href="#privacy-ai">7.6</a>.</td></tr>
+            <tr><td>Registri di privacy e IA</td><td><b>Esporta i registri</b></td><td>Il registro dei trattamenti e l'inventario dell'IA in un'unica cartella di lavoro.</td></tr>
+            <tr><td>Formazione e prese visione</td><td><b>Crea il report</b></td><td>Auditor: chi ha firmato quale policy e chi ha completato la formazione.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/calendar-reports.jpg"><source src="../assets/guide/calendar-reports.mp4" type="video/mp4"></video><figcaption>Calendario e report</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="people-training">
+        <h3>9.3 Persone e formazione</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Persone e formazione</b>, in Operazioni.</dd></dl>
+        <ol class="steps">
+          <li>Apri <b>Persone e formazione</b>. Fai clic su <b>Importa l'elenco del personale</b> (CSV o Excel con nomi ed email) oppure su <b>Aggiungi una persona</b>.</li>
+          <li>Per registrare le firme delle policy, seleziona le persone che hanno firmato, scegli la policy e la data e fai clic su <b>Registra le firme</b>. Si possono firmare solo le policy approvate, per versione.</li>
+          <li>Per registrare la formazione, seleziona le persone che l'hanno completata, scegli il corso e fai clic su <b>Registra la formazione</b>. La formazione sulla consapevolezza della sicurezza va ripetuta dopo dodici mesi.</li>
+          <li><b>Report sul personale</b> salva le registrazioni in Excel per l'auditor.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/app/it/people-light.webp" alt="Il personale con lo stato della formazione e le firme mancanti sulle policy" width="3200" height="2000" loading="lazy"><figcaption>Persone e formazione</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="automated-checks">
+        <h3>9.4 Controlli automatici</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Controlli automatici</b>, in Operazioni.</dd></dl>
+        <p>I controlli raccolgono evidenze per te. I controlli di domini e GitHub si ripetono ogni settimana mentre l'app è aperta. I controlli di identità e dispositivi leggono le esportazioni che scarichi dalle console di amministrazione.</p>
+        <ol class="steps">
+          <li>In <b>Sicurezza dei domini</b>, aggiungi i tuoi domini e fai clic su <b>Controlla ora</b>. Ogni dominio riceve un voto da A a F per le impostazioni di sicurezza email e web: SPF, DKIM, DMARC, MTA-STS, DNSSEC, CAA, il certificato, le versioni TLS, il reindirizzamento HTTPS e le intestazioni di sicurezza.</li>
+          <li>In <b>GitHub</b>, inserisci la tua organizzazione e un token granulare di sola lettura, poi fai clic su <b>Controlla ora</b>. Il token viene conservato nel portachiavi del sistema.</li>
+          <li>In <b>Identity provider</b> e <b>Dispositivi</b>, fai clic su <b>Scegli l'esportazione</b> e seleziona l'esportazione di utenti o dispositivi da Okta, Entra ID, Google Workspace, Intune, Jamf o Kandji.</li>
+          <li>In <b>Cosa dicono i controlli delle tue misure di sicurezza</b>, leggi lo stato indicato da ogni risultato e fai clic su <b>Imposta questi stati</b> per applicarli.</li>
+        </ol>
+        <p>Per eseguire i controlli da un'attività pianificata o un job cron, usa <code>qa program run-checks</code>.</p>
+        <figure class="guide-clip"><img src="../assets/app/it/monitoring-light.webp" alt="Controlli automatici per domini, GitHub, identity provider e dispositivi" width="3200" height="2000" loading="lazy"><figcaption>Controlli automatici</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">10. Intellinaire e IA</h2>
+      <p class="guide-cat-lede">L'IA è facoltativa. Senza, le risposte vengono solo dalla tua libreria. Con l'IA, le domande che corrispondono solo in parte alla libreria ricevono una risposta redatta dalle risposte approvate che cita e controllata rispetto ad esse prima che tu la veda. Una bozza che dichiara di più viene scartata.</p>
+
+      <section class="guide-section" id="ai-local">
+        <h3>10.1 IA sul tuo computer</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Redazione con IA</b>, in Intellinaire, <b>Su questo computer</b>.</dd><dt>Ti serve</dt><dd>llama.cpp, Ollama o LM Studio, installato e in esecuzione con un modello.</dd></dl>
+        <p>Un modello sul tuo computer tiene ogni domanda su quel computer.</p>
+        <ol class="steps">
+          <li>Avvia il server del modello. Per esempio: <code>ollama run llama3.2</code> per Ollama, il server locale di LM Studio, oppure <code>llama-server -m your-model.gguf --host 127.0.0.1 --port 8089 -c 8192</code> per llama.cpp.</li>
+          <li>Nell'app, apri <b>Redazione con IA</b> e fai clic sulla scheda corrispondente in <b>Su questo computer</b>.</li>
+          <li>Controlla l'<b>Indirizzo</b> del server. Inserisci il nome del modello, oppure fai clic su <b>Carica l'elenco</b> e scegline uno.</li>
+          <li>Fai clic su <b>Prova la connessione</b>. Il modello risponde a una domanda di prova.</li>
+          <li>Fai clic su <b>Usa questo modello</b>. Il prossimo questionario viene compilato con la redazione attiva.</li>
+        </ol>
+        <p class="guide-note">La velocità della redazione dipende dal tuo computer. Mentre il modello scrive, il video è accelerato cinque volte e lo indica sullo schermo.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-local.jpg"><source src="../assets/guide/ai-local.mp4" type="video/mp4"></video><figcaption>IA sul tuo computer</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="ai-cloud">
+        <h3>10.2 IA con un servizio cloud</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Redazione con IA</b>, <b>Servizi remoti</b>.</dd><dt>Ti serve</dt><dd>La tua chiave API per OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter o un altro servizio compatibile con OpenAI.</dd></dl>
+        <p>Vengono inviate solo la domanda e fino a tre risposte approvate corrispondenti, e solo dopo che lo hai consentito. Il servizio ti fattura direttamente l'utilizzo.</p>
+        <ol class="steps">
+          <li>Apri <b>Redazione con IA</b> e fai clic sul servizio in <b>Servizi remoti</b>.</li>
+          <li>Incolla la chiave API e fai clic su <b>Salva la chiave</b>. La chiave viene conservata solo su questo computer. In alternativa puoi impostarla in una variabile d'ambiente, come <code>ANTHROPIC_API_KEY</code>.</li>
+          <li>Inserisci il nome del modello, oppure fai clic su <b>Carica l'elenco</b> e scegline uno.</li>
+          <li>Seleziona la casella che consente di inviare domande e risposte approvate corrispondenti a quel servizio.</li>
+          <li>Fai clic su <b>Prova la connessione</b>, poi su <b>Usa questo modello</b>.</li>
+          <li>Per rimuovere una chiave salvata, fai clic su <b>Dimentica la chiave salvata</b>.</li>
+        </ol>
+        <p class="guide-note">In questo video non viene inserita alcuna chiave e non viene inviato nulla.</p>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-cloud.jpg"><source src="../assets/guide/ai-cloud.mp4" type="video/mp4"></video><figcaption>IA con un servizio cloud</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="ai-off">
+        <h3>10.3 Disattivare la redazione con IA</h3>
+        <ol class="steps">
+          <li>Apri <b>Redazione con IA</b>. <b>In uso</b> mostra il modello che redige le risposte.</li>
+          <li>Fai clic su <b>Disattiva l'IA</b>. Da quel momento le risposte vengono solo dalla tua libreria approvata.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/ai-off.jpg"><source src="../assets/guide/ai-off.mp4" type="video/mp4"></video><figcaption>Disattivare la redazione con IA</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="mcp">
+        <h3>10.4 Collegare un assistente IA (MCP)</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Redazione con IA</b>, la scheda <b>Assistenti IA (MCP)</b> in fondo alla pagina.</dd><dt>Ti serve</dt><dd>Un assistente che supporta MCP, come Claude Desktop, ChatGPT desktop o Cursor, sullo stesso computer.</dd></dl>
+        <p>Un assistente collegato così può cercare tra le tue risposte approvate, ottenere la risposta che l'app darebbe a una domanda, eseguire Truth Check e leggere il tuo livello di preparazione. Può proporre una nuova formulazione, che attende la tua approvazione. Il collegamento funziona solo mentre l'assistente lo usa, parla solo con quell'assistente, non usa la rete ed è disattivato finché non lo attivi.</p>
+        <ol class="steps">
+          <li>Apri <b>Redazione con IA</b> e scorri fino a <b>Assistenti IA (MCP)</b>.</li>
+          <li>Seleziona <b>Consenti agli assistenti IA di usare Questionnaire Autopilot</b>. Sotto compare il testo di configurazione per il tuo computer.</li>
+          <li>Per Claude Desktop, fai clic su <b>Copia</b> accanto a <b>Claude Desktop: aggiungi a claude_desktop_config.json</b> e aggiungi il testo a quel file. Per Cursor, copia il testo per <code>.cursor/mcp.json</code>. Per qualsiasi altro assistente, copia il comando in <b>Qualsiasi altro client MCP</b>.</li>
+          <li>Riavvia l'assistente. Ora elenca Questionnaire Autopilot tra i suoi strumenti.</li>
+          <li>Quando la scheda mostra proposte degli assistenti in attesa di revisione, fai clic su <b>Apri le proposte</b> e approvale come descritto in <a href="#approve-proposals">6.3</a>.</li>
+          <li>Ogni utilizzo da parte di un assistente compare nel registro attività. Per interrompere ogni accesso, deseleziona la casella.</li>
+        </ol>
+        <figure class="guide-clip"><img src="../assets/guide/ai-drafting.webp" alt="La pagina Redazione con IA: modelli su questo computer, servizi cloud, le impostazioni del modello scelto e la scheda Assistenti IA (MCP)" width="3200" height="2000" loading="lazy"><figcaption>Redazione con IA, con la scheda Assistenti IA (MCP) in fondo</figcaption></figure>
+      </section>
+
+      <section class="guide-section" id="intellinaire">
+        <h3>10.5 Intellinaire, l'assistente</h3>
+        <dl class="guide-meta"><dt>Dove</dt><dd><b>Conversazione</b>, in Intellinaire, oppure <b>Chiedi a Intellinaire</b> in fondo al menu.</dd><dt>Ti serve</dt><dd>Un modello configurato nella pagina Redazione con IA (<a href="#ai-local">10.1</a> o <a href="#ai-cloud">10.2</a>).</dd></dl>
+        <p>Intellinaire risponde a domande sull'app e sul tuo lavoro, prepara modifiche da approvare e aiuta in altri lavori, come scrittura o analisi. Sa da quale pagina arrivi e quale domanda hai selezionato nella pagina Revisione, quindi “Migliora questa risposta” si riferisce a quella domanda.</p>
+        <h4>Fare una domanda</h4>
+        <ol class="steps">
+          <li>Apri <b>Conversazione</b>, fai clic su <b>Chiedi a Intellinaire</b> oppure premi <kbd>Ctrl</kbd>, <kbd>Maiusc</kbd> e <kbd>I</kbd>.</li>
+          <li>Scrivi la domanda e premi <kbd>Invio</kbd>. Premi <kbd>Maiusc</kbd> e <kbd>Invio</kbd> per andare a capo.</li>
+          <li>Ogni passo di Intellinaire, come leggere l'elenco di revisione o cercare nella libreria, è elencato sopra la risposta. Fai clic su un passo per vedere cosa ha letto.</li>
+          <li>Fai domande successive nella stessa conversazione; il contesto viene mantenuto.</li>
+          <li>Per fermare una risposta, fai clic sul pulsante rosso di arresto. Passa il puntatore su una risposta per copiarla o farla riscrivere. Passa il puntatore sul tuo messaggio per modificarlo e inviarlo di nuovo.</li>
+        </ol>
+        <p>Il cerchio accanto al nome del modello mostra quanta memoria del modello usa la conversazione. Quando si riempie, i messaggi più vecchi vengono riassunti automaticamente.</p>
+        <h4>Modifiche e approvazioni</h4>
+        <p>Intellinaire può preparare una nuova risposta per una domanda in revisione, una risposta nuova o aggiornata nella libreria, termini protetti, impostazioni come il nome dell'azienda o l'aspetto, e attività come eseguire l'azienda di esempio o creare il pacchetto di fiducia. Non apporta mai una modifica da solo.</p>
+        <ol class="steps">
+          <li>Chiedi la modifica, per esempio “Migliora la risposta a Q12 usando solo evidenze approvate” oppure “Aggiungi Salesforce ai termini protetti”.</li>
+          <li>Nella risposta compare una scheda <b>Modifica proposta</b>. Per una risposta, mostra la nuova formulazione confrontata con quella attuale, con il verdetto del controllo delle affermazioni.</li>
+          <li>Fai clic su <b>Approva</b> per applicare la modifica, oppure su <b>Rifiuta</b> per lasciare tutto com'è.</li>
+          <li>Per una risposta modificata, esporta il file finale dalla pagina Revisione per scriverla nel file del cliente.</li>
+        </ol>
+        <p class="guide-note">Le modifiche alla libreria funzionano con le librerie CSV. Prima che un file di libreria venga modificato, la versione precedente viene salvata accanto, con data e ora nel nome.</p>
+        <h4>File, immagini e ricerca web</h4>
+        <ol class="steps">
+          <li>Per allegare un file, fai clic sulla graffetta, trascina il file nella conversazione o incollalo. Si possono allegare file Excel, Word, PDF, CSV, di testo e di codice fino a 8 MB.</li>
+          <li>Per allegare un'immagine, fai clic sul pulsante immagine, trascinala o incolla uno screenshot. I modelli che accettano immagini possono leggerla.</li>
+          <li>Per far cercare Intellinaire sul web per un messaggio, fai clic su <b>Cerca sul web</b> prima di inviare. Le fonti usate sono elencate sotto la risposta.</li>
+          <li>Per risultati web più completi, apri <b>Impostazioni della conversazione</b> in alto a destra nella conversazione e aggiungi una chiave API di Brave Search o Tavily. Senza chiave, viene usata una ricerca di base.</li>
+        </ol>
+        <p class="guide-note">Con un modello cloud, l'app chiede una volta il tuo permesso prima del primo messaggio. I tuoi messaggi, i file allegati e i dati dell'app letti da Intellinaire vengono poi inviati a quel servizio. Puoi revocare il permesso nelle impostazioni della conversazione. Le chiavi API non vengono mai inviate a un modello.</p>
+        <h4>Gestire le conversazioni</h4>
+        <ol class="steps">
+          <li>Fai clic su <b>Nuova conversazione</b> in cima all'elenco delle conversazioni, oppure premi <kbd>Ctrl</kbd>, <kbd>Maiusc</kbd> e <kbd>O</kbd>.</li>
+          <li>Trova una conversazione nell'elenco, raggruppato per data, oppure scrivi in <b>Cerca nelle conversazioni</b>.</li>
+          <li>Passa il puntatore su una conversazione e fai clic sui tre puntini per scegliere <b>Rinomina</b>, <b>Fissa in alto</b>, <b>Copia come Markdown</b> o <b>Elimina</b>.</li>
+          <li>Per usare un altro modello in una conversazione, fai clic sul nome del modello in alto a destra e scegline un altro.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/intellinaire-chat.jpg"><source src="../assets/guide/intellinaire-chat.mp4" type="video/mp4"></video><figcaption>Intellinaire, l'assistente</figcaption></figure>
+      </section>
+
+      <h2 class="guide-cat">11. Riferimento</h2>
+
+      <section class="guide-section" id="command-line">
+        <h3>11.1 Riga di comando</h3>
+        <p>Ogni attività principale è disponibile anche come comando, per script e attività pianificate. La riga di comando fa parte dell'app installata e usa la stessa licenza, quindi attiva prima l'app.</p>
+        <ol class="steps">
+          <li>Apri un terminale. Su Windows, dopo l'installazione apri una nuova finestra del Prompt dei comandi o di PowerShell; il programma di installazione aggiunge <code>qa</code> al percorso. Su Linux, usa <code>questionnaire-autopilot</code> al posto di <code>qa</code> dopo aver installato il <code>.deb</code>, oppure il percorso del file AppImage.</li>
+          <li>Esegui <code>qa self-test</code> per verificare che tutto funzioni. Esegue 34 controlli integrati.</li>
+          <li>Esegui il comando per l'attività che ti serve, dalle tabelle qui sotto. I comandi che scrivono file li salvano nella cartella indicata dopo <code>--out</code>. Aggiungi <code>--help</code> a qualsiasi comando per elencarne le opzioni.</li>
+        </ol>
+        <h4>Questionari e libreria</h4>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Comando</th><th>Cosa fa</th></tr></thead>
+          <tbody>
+            <tr><td><code>qa demo</code></td><td>Esegue l'azienda di esempio fittizia.</td></tr>
+            <tr><td><code>qa init-library my_answers.csv</code></td><td>Crea una libreria dal modello.</td></tr>
+            <tr><td><code>qa check-library my_answers.csv</code></td><td>Controlla lo stato della libreria.</td></tr>
+            <tr><td><code>qa import-history done.xlsx --out approval_candidates.csv</code></td><td>Recupera le risposte da un questionario compilato.</td></tr>
+            <tr><td><code>qa preview incoming.xlsx</code></td><td>Mostra le domande, le colonne di risposta e le tabelle di origine trovate, senza scrivere file. Usa <code>--sheet</code>, <code>--question-col</code>, <code>--answer-col</code> e <code>--id-col</code> per correggerle.</td></tr>
+            <tr><td><code>qa run incoming.xlsx --library my_answers.csv --out out/acme</code></td><td>Compila un questionario. Aggiungi <code>--provider</code> e <code>--model</code> per la redazione con IA, e <code>--allow-cloud</code> per un servizio cloud.</td></tr>
+            <tr><td><code>qa --output-language de run incoming.xlsx --library my_answers.csv --out out/acme</code></td><td>Scrive i file di qualsiasi comando in un'altra lingua: <code>en</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>pt</code> (Portogallo) o <code>it</code>. L'opzione va prima del comando. Vedi <a href="#language">3.4</a>.</td></tr>
+            <tr><td><code>qa check-final final.xlsx --library my_answers.csv --out out/check</code></td><td>Controlla il file finale. Termina con codice 3 finché qualcosa è a rischio.</td></tr>
+            <tr><td><code>qa truth-check final.xlsx --library my_answers.csv</code></td><td>Esegue Truth Check. Termina con codice 3 finché ci sono blocchi. Aggiungi <code>--json</code> per un output leggibile da una macchina.</td></tr>
+            <tr><td><code>qa verify pack.qaproof</code></td><td>Controlla un pacchetto verificabile. Termina con codice 2 se il controllo non va a buon fine. Aggiungi <code>--questionnaire</code> o <code>--evidence</code> per confrontare dei file con esso.</td></tr>
+            <tr><td><code>qa build-trust-pack --library my_answers.csv --company "Your Company" --out trust-pack</code></td><td>Crea un pacchetto di fiducia per i clienti.</td></tr>
+            <tr><td><code>qa portal parse|start|list</code></td><td>Trova le domande nel testo incollato da un portale, le compila o elenca le sessioni.</td></tr>
+            <tr><td><code>qa interview answers.json</code></td><td>Trasforma le risposte al primo questionario salvate in un file in affermazioni da approvare.</td></tr>
+            <tr><td><code>qa memory list|recognise</code></td><td>Elenca le risposte memorizzate per i questionari standard, oppure verifica se un file viene riconosciuto.</td></tr>
+          </tbody>
+        </table></div>
+        <h4>Programma, clienti e chiavi</h4>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Comando</th><th>Cosa fa</th></tr></thead>
+          <tbody>
+            <tr><td><code>qa program status</code></td><td>Punteggio di postura, preparazione e scadenze. Altre azioni sono <code>readiness</code>, <code>report</code>, <code>policies</code>, <code>audit-package</code>, <code>trust-center</code>, <code>import-scan</code>, <code>run-checks</code> e <code>standards</code>.</td></tr>
+            <tr><td><code>qa ledger list|customer|drift|notice</code></td><td>Cosa è stato detto a ogni cliente, quali clienti sono interessati dalle modifiche e una bozza di avviso.</td></tr>
+            <tr><td><code>qa commitments import|list|approve|remove</code></td><td>Gli obblighi contrattuali verso un cliente.</td></tr>
+            <tr><td><code>qa ai-kit</code></td><td>Propone risposte alle domande sull'IA a partire dall'inventario dell'IA.</td></tr>
+            <tr><td><code>qa signing-key show|create|replace|backup|restore</code></td><td>Gestisce la chiave di firma.</td></tr>
+            <tr><td><code>qa mcp</code></td><td>Il collegamento MCP per gli assistenti IA. Gli assistenti lo avviano da soli; attivalo prima in Redazione con IA.</td></tr>
+            <tr><td><code>qa license status</code></td><td>Mostra la licenza di questo computer. <code>qa license activate KEY</code> la attiva e <code>qa license deactivate</code> la libera.</td></tr>
+            <tr><td><code>qa version</code></td><td>Mostra la versione.</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/command-line.jpg"><source src="../assets/guide/command-line.mp4" type="video/mp4"></video><figcaption>Riga di comando</figcaption></figure>
+      </section>
+
+      <section class="guide-section guide-ref" id="statuses">
+        <h3>11.2 Stati e valutazioni</h3>
+        <p>Un riepilogo delle etichette usate dall'app. Ognuna è spiegata per intero nella sezione indicata.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Dove</th><th>Etichette</th><th>Sezione</th></tr></thead>
+          <tbody>
+            <tr><td>Domande compilate</td><td>Corrispondente, Redatta, Suggerita, Servono evidenze, Revisione legale, Segnalata, Bozza bloccata, Riesaminato</td><td><a href="#answer-questionnaire">5.3</a></td></tr>
+            <tr><td>Esiti della verifica</td><td>Formulazione approvata, Coerente, Non in libreria, Legale da confermare, A rischio, Senza risposta</td><td><a href="#review-and-edit">5.4</a></td></tr>
+            <tr><td>Truth Check e avvisi ai clienti</td><td>Bloccante, Da correggere, Nota</td><td><a href="#truth-check">5.5</a>, <a href="#customers">5.9</a></td></tr>
+            <tr><td>Obblighi contrattuali</td><td>Proposta, approvata</td><td><a href="#customers">5.9</a></td></tr>
+            <tr><td>Stato della libreria</td><td>Attivo, Condivisibili, In scadenza, Scaduta, Accantonate</td><td><a href="#library-health">6.4</a></td></tr>
+            <tr><td>Proposte</td><td><code>REVIEW_REQUIRED</code>, <code>APPROVED</code></td><td><a href="#approve-proposals">6.3</a></td></tr>
+            <tr><td>Requisiti dei framework</td><td>Soddisfatto, soddisfatto in parte, lacuna, non valutato</td><td><a href="#frameworks">7.1</a></td></tr>
+            <tr><td>Misure di sicurezza</td><td>Attuata, In parte, Pianificata, Non attuata, N/A, non valutata</td><td><a href="#safeguards">7.3</a></td></tr>
+            <tr><td>Rischi</td><td>Critico (da 20 a 25), Alto (da 12 a 19), Medio (da 5 a 11), Basso (sotto 5)</td><td><a href="#risks">8.1</a></td></tr>
+            <tr><td>Fornitori</td><td>Critico, Alto, Moderato, Basso</td><td><a href="#vendors">8.2</a></td></tr>
+            <tr><td>Voti dei domini</td><td>Da A a F</td><td><a href="#automated-checks">9.4</a></td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="shortcuts">
+        <h3>11.3 Scorciatoie da tastiera</h3>
+        <p>Su un Mac, usa <kbd>Comando</kbd> dove questa tabella indica <kbd>Ctrl</kbd>.</p>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Tasti</th><th>Dove</th><th>Cosa fa</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd> <kbd>K</kbd></td><td>Ovunque</td><td>Apre l'elenco delle azioni rapide.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> <kbd>Maiusc</kbd> <kbd>I</kbd></td><td>Ovunque</td><td>Apre Intellinaire.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> <kbd>Maiusc</kbd> <kbd>O</kbd></td><td>Conversazione</td><td>Avvia una nuova conversazione.</td></tr>
+            <tr><td><kbd>Invio</kbd>, <kbd>Maiusc</kbd> <kbd>Invio</kbd></td><td>Conversazione</td><td>Invia il messaggio; va a capo.</td></tr>
+            <tr><td><kbd>Freccia su</kbd>, <kbd>Freccia giù</kbd></td><td>Rivedi e modifica</td><td>Passa alla domanda precedente o successiva.</td></tr>
+            <tr><td><kbd>C</kbd>, <kbd>D</kbd>, <kbd>N</kbd>, <kbd>B</kbd></td><td>Finestra di supporto del portale</td><td>Copia la risposta; segna come fatta e passa alla successiva; successiva; indietro.</td></tr>
+            <tr><td><kbd>Ctrl</kbd> e rotellina</td><td>Atlante della libreria</td><td>Ingrandisce e riduce.</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Finestre ed elenchi</td><td>Chiude l'elenco delle azioni rapide o la finestra Licenza.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section class="guide-section guide-ref" id="file-types">
+        <h3>11.4 File supportati</h3>
+        <div class="table-wrap"><table class="guide-table">
+          <thead><tr><th>Uso</th><th>Tipi di file</th></tr></thead>
+          <tbody>
+            <tr><td>Questionari da compilare o controllare</td><td>Excel (<code>.xlsx</code>, <code>.xlsm</code>), Word (<code>.docx</code>), PDF, CSV e testo. I vecchi file <code>.xls</code> e <code>.doc</code> vanno prima salvati nel formato più recente.</td></tr>
+            <tr><td>Libreria di risposte</td><td>CSV o Excel. Le modifiche dell'assistente alla libreria funzionano solo con CSV.</td></tr>
+            <tr><td>Contratti</td><td>Word (<code>.docx</code>), PDF o testo, oppure testo incollato.</td></tr>
+            <tr><td>Scansioni, elenchi utenti ed elenchi del personale</td><td>Esportazioni CSV o Excel.</td></tr>
+            <tr><td>Evidenze</td><td>Qualsiasi file.</td></tr>
+            <tr><td>Allegati delle conversazioni</td><td>Excel, Word, PDF, CSV, testo, codice e immagini, fino a 8 MB.</td></tr>
+          </tbody>
+        </table></div>
+        <p>I questionari PDF con campi modulo vengono compilati direttamente. Per un PDF senza campi modulo, le risposte vengono scritte in documenti Word ed Excel numerati come le domande del PDF. Un PDF scansionato che contiene solo immagini non ha testo da leggere; chiedi al cliente un altro formato.</p>
+      </section>
+
+      <section class="guide-section" id="troubleshooting">
+        <h3>11.5 Risoluzione dei problemi e assistenza</h3>
+        <ol class="steps">
+          <li><b>L'app mostra “Il caricamento di una parte dell'app è stato bloccato”.</b> Un ad blocker o un filtro web, come AdGuard, sta filtrando la connessione dell'app con sé stessa. In quel programma, consenti <code>127.0.0.1</code> o aggiungi Questionnaire Autopilot alle esclusioni, poi riapri l'app.</li>
+          <li><b>Windows mostra “PC protetto da Windows”.</b> Fai clic su <b>Ulteriori informazioni</b>, poi su <b>Esegui comunque</b>.</li>
+          <li><b>L'AppImage non si avvia su Linux.</b> Installa il pacchetto <code>libfuse2</code> (<code>libfuse2t64</code> su Ubuntu 24.04 e successivi), oppure usa il file <code>.deb</code>.</li>
+          <li><b>L'attivazione dice che la chiave è già attiva su tre computer.</b> Disattivane uno nella finestra Licenza, oppure scrivi a <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> se quel computer non è più disponibile.</li>
+          <li><b>L'app chiede di confermare la licenza.</b> Non raggiunge il servizio licenze da 30 giorni, oppure la data del computer è stata cambiata. Connettiti a Internet, apri la finestra Licenza e fai clic su <b>Controlla ora</b>.</li>
+          <li><b>L'anteprima non trova domande, o trova quelle sbagliate.</b> Apri <b>Correggi la lettura del file</b> e indica tu il foglio e la colonna delle domande. Un questionario ha bisogno di una colonna di domande, di solito intitolata Domanda, Requisito o Controllo.</li>
+          <li><b>Una domanda che ti aspettavi corrispondente risulta Servono evidenze.</b> Aggiungi la formulazione del cliente alla colonna <code>keywords</code> della riga corrispondente della libreria, oppure aggiungi una nuova risposta approvata.</li>
+          <li><b>L'esportazione si ferma per blocchi di Truth Check.</b> Vedi <a href="#truth-check">5.5</a>.</li>
+          <li><b>Prova la connessione non riesce con un modello locale.</b> Verifica che il server del modello sia in esecuzione e che l'indirizzo nell'app corrisponda alla sua porta.</li>
+          <li><b>Un assistente IA non elenca Questionnaire Autopilot.</b> Verifica che la casella nella scheda Assistenti IA (MCP) sia selezionata e che il testo di configurazione sia stato aggiunto esattamente come copiato, poi riavvia l'assistente.</li>
+          <li><b>Qualsiasi altra cosa.</b> Scrivi a <a class="contact" href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a> indicando il sistema operativo, la versione mostrata in fondo al menu e ciò che hai visto. Se non riusciamo a far funzionare l'app sul tuo computer, ricevi un rimborso entro 14 giorni dall'acquisto.</li>
+        </ol>
+        <figure class="guide-clip"><video controls playsinline preload="none" poster="../assets/guide/troubleshooting.jpg"><source src="../assets/guide/troubleshooting.mp4" type="video/mp4"></video><figcaption>Risoluzione dei problemi: bloccata da un ad blocker</figcaption></figure>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+
+<footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="index.html"><img src="../assets/icon.png" alt="" width="32" height="32"><span>PrautoForge</span></a><p>Questionnaire Autopilot<br>Sicurezza, conformità e questionari, sul tuo computer.</p></div><div><p class="footer-label">Esplora</p><a href="workflow.html">Flusso di lavoro</a><a href="pricing.html">Prezzi e requisiti</a><a href="user-guide.html">Guida utente</a><a href="guides/index.html">Articoli e modello</a><a href="/it/changelog.html">Novità</a></div><div><p class="footer-label">Le nostre app</p><a href="/itsypetsy/">itsyPetsy: cura degli animali vicino a te</a><a href="/penble/">Penble: incontri e cene vere</a></div><div><p class="footer-label">Aiuto e policy</p><a href="support.html">Assistenza</a><a href="privacy.html">Privacy</a><a href="terms.html">Termini e rimborsi</a><a href="mailto:contactprautof@gmail.com">contactprautof@gmail.com</a></div><div class="footer-base"><nav class="footer-langs lang-switch" aria-label="Lingua"><a href="../user-guide.html" lang="en" hreflang="en">English</a><a href="../de/user-guide.html" lang="de" hreflang="de">Deutsch</a><a href="../fr/user-guide.html" lang="fr" hreflang="fr">Français</a><a href="../es/user-guide.html" lang="es" hreflang="es">Español</a><a href="../pt/user-guide.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="user-guide.html" lang="it" hreflang="it" aria-current="page">Italiano</a></nav><nav class="socials" aria-label="Social media"><a href="https://www.instagram.com/prautofautoq/" rel="me noopener" target="_blank" aria-label="PrautoForge su Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></nav><p class="copyright">© 2026 PrautoForge.</p></div></div></footer>
+</body>
+</html>

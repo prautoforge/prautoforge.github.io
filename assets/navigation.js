@@ -1,6 +1,14 @@
 /* Shared navigation; all links remain available without scripting. */
 (function () {
   "use strict";
+  // The language menu closes on Escape or a click elsewhere.
+  var langs = document.querySelector(".lang-pick");
+  if (langs) {
+    document.addEventListener("click", function (event) { if (!langs.contains(event.target)) langs.open = false; });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && langs.open) { langs.open = false; langs.querySelector("summary").focus(); }
+    });
+  }
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("primary-nav");

@@ -398,3 +398,25 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 .changelog-version li { line-height: 1.55; }
 .changelog-version code { font-size: .9em; }
 .eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+/* Language menu in the header (a details element, so it works without JavaScript) and the list in the footer */
+.lang-pick { position: relative; }
+.lang-pick summary { list-style: none; display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); font-size: .82rem; font-weight: 600; letter-spacing: .02em; cursor: pointer; }
+.lang-pick summary::-webkit-details-marker { display: none; }
+.lang-pick summary:hover, .lang-pick[open] summary { color: var(--heading); border-color: var(--rule-strong); }
+.lang-pick summary svg { width: 16px; height: 16px; }
+.lang-pick .lang-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 200px; display: grid; padding: 6px; background: var(--sheet); border: 1px solid var(--rule-strong); border-radius: 8px; box-shadow: 0 12px 32px rgb(0 0 0 / 14%); }
+.lang-pick .lang-list a { padding: 8px 10px; border-radius: 5px; color: var(--text); text-decoration: none; font-size: .9rem; }
+.lang-pick .lang-list a:hover { background: var(--sunk); color: var(--heading); }
+.lang-pick .lang-list a[aria-current="page"] { color: var(--heading); font-weight: 650; }
+.nav-cta + .lang-pick { margin-left: -14px; }
+.footer-langs { justify-content: center; }
+/* Translated pages: long compound words (Sicherheitsprogramm, Cyberversicherung) break with a hyphen instead of mid-word */
+html:not([lang="en"]) :is(h1, h2, h3, h4) { hyphens: auto; -webkit-hyphens: auto; }
+html:not([lang="en"]) .fw-band b { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; }
+@media (max-width: 860px) {
+  /* One header row on phones: brand, menu button, language, theme; the opened menu drops below them */
+  .nav-shell { gap: 10px; }
+  .nav-shell .main-nav { order: 10; }
+  .nav-cta + .lang-pick { margin-left: 0; }
+  .lang-pick summary { padding: 0 8px; }
+}
