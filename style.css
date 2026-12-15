@@ -352,7 +352,6 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
   .footer-grid > .footer-base { flex-direction: column; align-items: flex-start; }
   .footer-grid > div:nth-child(4) { grid-column: 1 / -1; }
   .copyright { order: 10; margin: 0 !important; }
-  .footer-grid .footer-langs { justify-content: flex-start; }
   .fw-band .shell { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fw-band div:nth-child(odd) { border-left: 1px solid var(--rule); }
   .fw-band div { border-bottom: 1px solid var(--rule); }
@@ -380,18 +379,12 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 @media (max-width: 560px) { .ec-form { flex-direction: column; } .ec-head { padding: 14px 16px; } .ec-row { padding: 10px 16px; grid-template-columns: 44px minmax(0, 1fr); } }
 
 /* Localized landing pages (site/src/<lang>/) */
-.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font-size: .9rem; }
-.nav-shell .lang-switch { margin-left: auto; margin-right: 18px; }
-.lang-switch a { color: var(--muted); text-decoration: none; }
-.lang-switch a:hover { color: var(--heading); }
-.lang-switch a[aria-current="page"] { color: var(--heading); font-weight: 650; }
-.footer-grid .lang-switch { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .local-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; padding-block: 24px 64px; }
 .local-features article { padding: 26px; border: 1px solid var(--rule); margin-left: -1px; }
 .local-features h3 { margin: 0 0 8px; }
 .local-features p { margin: 0; color: var(--muted); }
 .local-band { grid-template-columns: minmax(0, 1fr); padding-block: 0 72px; }
-@media (max-width: 860px) { .local-features { grid-template-columns: minmax(0, 1fr); } .nav-shell .lang-switch { display: none; } }
+@media (max-width: 860px) { .local-features { grid-template-columns: minmax(0, 1fr); } }
 .hero h1 { overflow-wrap: break-word; hyphens: auto; }
 :lang(ja) .hero h1 { line-break: strict; word-break: normal; }
 
@@ -405,7 +398,7 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 .changelog-version li { line-height: 1.55; }
 .changelog-version code { font-size: .9em; }
 .eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-/* Language menu in the header (a details element, so it works without JavaScript) and the list in the footer */
+/* Language menu in the header (a details element, so it works without JavaScript): the only language list */
 .lang-pick { position: relative; }
 .lang-pick summary { list-style: none; display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); font-size: .82rem; font-weight: 600; letter-spacing: .02em; cursor: pointer; }
 .lang-pick summary::-webkit-details-marker { display: none; }
@@ -416,8 +409,8 @@ code { font: 500 .86em var(--mono); background: var(--sunk); border: 1px solid v
 .lang-pick .lang-list a:hover { background: var(--sunk); color: var(--heading); }
 .lang-pick .lang-list a[aria-current="page"] { color: var(--heading); font-weight: 650; }
 .nav-cta + .lang-pick { margin-left: -14px; }
-.footer-langs { justify-content: flex-end; }
-.footer-langs a { font-size: .85rem; }
+.local-head .nav-cta { margin-left: auto; }
+.local-head .lang-pick { margin-left: 0; }
 /* Translated pages: long compound words (Sicherheitsprogramm, Cyberversicherung) break with a hyphen instead of mid-word */
 html:not([lang="en"]) :is(h1, h2, h3, h4) { hyphens: auto; -webkit-hyphens: auto; }
 html:not([lang="en"]) .fw-band b { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; }
@@ -427,4 +420,5 @@ html:not([lang="en"]) .fw-band b { hyphens: auto; -webkit-hyphens: auto; overflo
   .nav-shell .main-nav { order: 10; }
   .nav-cta + .lang-pick { margin-left: 0; }
   .lang-pick summary { padding: 0 8px; }
+  .local-head .nav-cta { display: inline-flex; }
 }
