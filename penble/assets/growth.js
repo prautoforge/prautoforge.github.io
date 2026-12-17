@@ -1,6 +1,6 @@
 (function(){'use strict';
-var sources=['website','youtube','instagram','app_store','play_store','table_invite','share_card','venue','club','press'];
-var query=new URLSearchParams(location.search),tag=query.get('source')||query.get('utm_source'),source=sources.indexOf(tag)>=0?tag:'website';
+var sources=['website','youtube','instagram','app_store','play_store','table_invite','share_card','venue','club','press','five_link'];
+var query=new URLSearchParams(location.search),tag=query.get('source')||query.get('utm_source'),source=sources.indexOf(tag)>=0?tag:(query.get('c')&&location.pathname.indexOf('/penble/five/')===0?'five_link':'website');
 var invite=query.get('invite');if(!/^[A-Za-z0-9_-]{24,64}$/.test(invite||''))invite=null;
 function count(event){fetch('https://penble-api.duckdns.org/api/growth/events',{method:'POST',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({source:source,event:event})}).catch(function(){})}
 count('visit');
