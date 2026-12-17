@@ -33,6 +33,7 @@
   <url><loc>https://prautoforge.com/de/support.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/de/terms.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/de/tools/email-security-check.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/de/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/de/user-guide.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/de/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/es/changelog.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -65,6 +66,7 @@
   <url><loc>https://prautoforge.com/es/support.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/es/terms.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/es/tools/email-security-check.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/es/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/es/user-guide.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/es/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/fr/changelog.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -97,6 +99,7 @@
   <url><loc>https://prautoforge.com/fr/support.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/fr/terms.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/fr/tools/email-security-check.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/fr/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/fr/user-guide.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/fr/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/guides/answer-do-you-have-a-soc-2-report.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -107,8 +110,8 @@
   <url><loc>https://prautoforge.com/guides/essential-eight-explained.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/guides/gdpr-article-30-record-of-processing.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/guides/hipaa-security-rule-risk-analysis.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://prautoforge.com/guides/incident-notification-deadlines.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://prautoforge.com/guides/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://prautoforge.com/guides/incident-notification-deadlines.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/guides/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/guides/iso-27001-2022-annex-a-controls.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/guides/nis2-does-it-apply-to-your-company.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/guides/nist-csf-2-govern-function.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -153,6 +156,7 @@
   <url><loc>https://prautoforge.com/it/support.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/it/terms.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/it/tools/email-security-check.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/it/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/it/user-guide.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/it/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/itsypetsy/ar/</loc><lastmod>2026-12-15</lastmod></url>
@@ -238,7 +242,7 @@
   <url><loc>https://prautoforge.com/penble/zh-Hans/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://prautoforge.com/penble/zh-Hant/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://prautoforge.com/pricing.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://prautoforge.com/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://prautoforge.com/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/changelog.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/guides/answer-do-you-have-a-soc-2-report.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/guides/answer-library-template.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -269,11 +273,13 @@
   <url><loc>https://prautoforge.com/pt/support.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/terms.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/tools/email-security-check.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://prautoforge.com/pt/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/user-guide.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/pt/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/support.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/terms.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://prautoforge.com/tools/email-security-check.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://prautoforge.com/tools/incident-deadline-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://prautoforge.com/user-guide.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://prautoforge.com/workflow.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
