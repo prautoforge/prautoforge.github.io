@@ -2,6 +2,10 @@
    (from a fixed list) and what was clicked. No cookies, nothing stored on the device, nothing about the visitor. */
 (function () {
   "use strict";
+  // Automated browsers are not visitors: search engine renderers, link previews and our own page checks
+  // (23 Dec 2026: 161 of 168 "visits" in a week came with no referrer, mostly these).
+  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|bingpreview/i
+    .test(navigator.userAgent || "")) return;
   var API = "https://penble-api.duckdns.org/api/site/events";
   var KNOWN = ["google", "bing", "duckduckgo", "yahoo", "ecosia", "brave", "chatgpt", "perplexity", "alternativeto",
     "saashub", "producthunt", "github", "youtube", "instagram", "reddit", "linkedin", "x", "facebook"];
