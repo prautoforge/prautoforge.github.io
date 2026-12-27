@@ -127,3 +127,6 @@ table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:10px 8p
   .growth-intents a{width:100%;justify-content:space-between}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{header,footer,.get,.watch,.no-print{display:none!important}}
+.tool .five-turn{margin-top:16px}
+.ask-card img{display:block;width:100%;max-height:440px;object-fit:cover;border-radius:16px;margin:16px 0 0}.ask-card h2{margin:0 0 6px}.ask-card #picked{margin:16px 0 10px}.ask-card+.pair{margin-top:16px}#card .pair button{min-height:92px}
+.ask-foot{margin-top:18px}

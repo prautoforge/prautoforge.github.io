@@ -42,6 +42,7 @@
   }
   function result(r) {
     name = r.name; show("end");
+    $("their").textContent = name; $("make").hidden = true;
     $("title").textContent = r.score + " of " + r.asked.length;
     $("lede").textContent = r.score === r.asked.length ? "Every single one. You know " + name + " very well."
       : r.score >= 3 ? "You know " + name + " pretty well."
